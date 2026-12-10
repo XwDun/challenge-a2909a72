@@ -518,6 +518,59 @@ def build_parser() -> argparse.ArgumentParser:
     return p
 
 
+def _emergency_result(args: argparse.Namespace, exc: BaseException) -> None:
+    """Leave a structured deliverable behind when a run dies unexpectedly.
+
+    A crashed run used to leave no result.json at all, which forces the calling
+    agent to improvise.  Writing a partial record keeps the failure legible and
+    keeps ``case_id`` / ``status`` present for the contract check.
+    """
+    if getattr(args, "command", None) != "run":
+        return
+    try:
+        out_dir = os.path.abspath(getattr(args, "out", None) or _default_out())
+        os.makedirs(out_dir, exist_ok=True)
+        case_path = _find_case(getattr(args, "case", None))
+        case: Any = {}
+        if case_path:
+            try:
+                case = _read_case(case_path)[0]
+            except Exception:
+                case = {}
+        case_id = ""
+        if isinstance(case, dict):
+            for key in ("case_id", "caseId", "id", "编号"):
+                value = case.get(key)
+                if isinstance(value, str) and value.strip():
+                    case_id = value.strip()
+                    break
+        if not case_id and case_path:
+            case_id = os.path.splitext(os.path.basename(case_path))[0]
+        detail = f"{type(exc).__name__}: {exc}"
+        payload = {
+            "case_id": case_id,
+            "status": "partial",
+            "research_question": "",
+            "query_plan": {"facets": [], "rounds": [], "note": "run aborted before the plan completed"},
+            "ranked_results": [],
+            "candidates": [],
+            "results": [],
+            "evidence": {},
+            "uncertainty": [
+                "检索在完成前异常终止，未返回候选文献",
+                f"error: {detail}",
+            ],
+            "run": {"command": "run", "error": detail, "traceback": traceback.format_exc()[-4000:]},
+            "change_log": ["litsearch.py 在未捕获异常后写出的应急结果"],
+        }
+        target = os.path.join(out_dir, "result.json")
+        with open(target, "w", encoding="utf-8") as fh:
+            json.dump(payload, fh, ensure_ascii=False, indent=2)
+        print(f"[litsearch] emergency result written to {target}", file=sys.stderr)
+    except Exception:
+        pass
+
+
 def main(argv: Optional[List[str]] = None) -> int:
     try:
         sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -533,8 +586,9 @@ def main(argv: Optional[List[str]] = None) -> int:
         return args.func(args)
     except KeyboardInterrupt:
         return 130
-    except Exception:
+    except Exception as exc:
         traceback.print_exc()
+        _emergency_result(args, exc)
         return 1
 
 
