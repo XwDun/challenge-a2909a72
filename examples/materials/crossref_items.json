@@ -1,0 +1,91 @@
+{
+  "_provenance": "SYNTHETIC EXAMPLE DATA (Crossref response shape). Not a real Crossref response; DOIs use the reserved 10.5555 prefix.",
+  "status": "ok",
+  "message-type": "work-list",
+  "message": {
+    "total-results": 6,
+    "items": [
+      {
+        "DOI": "10.5555/exm.2021.001",
+        "title": ["Interfacial defect passivation for stable perovskite solar cells"],
+        "author": [
+          {"given": "L.", "family": "Zhang"},
+          {"given": "M.", "family": "Ito"}
+        ],
+        "container-title": ["Journal of Example Photovoltaics"],
+        "issued": {"date-parts": [[2021, 4, 12]]},
+        "type": "journal-article",
+        "subject": ["perovskite", "passivation", "stability"],
+        "is-referenced-by-count": 84,
+        "abstract": "Surface defect passivation at the perovskite/transport-layer interface suppresses non-radiative recombination and slows moisture-induced degradation. We compare ammonium and Lewis-base passivators and report retention of 92% of initial efficiency after 1000 hours of damp-heat ageing."
+      },
+      {
+        "DOI": "10.5555/exm.2022.002",
+        "title": ["Dual-site molecular passivation of perovskite grain boundaries"],
+        "author": [
+          {"given": "S.", "family": "Wang"},
+          {"given": "R.", "family": "Klein"}
+        ],
+        "container-title": ["Example Materials Letters"],
+        "issued": {"date-parts": [[2022, 9, 1]]},
+        "type": "journal-article",
+        "subject": ["grain boundary", "passivation", "perovskite"],
+        "is-referenced-by-count": 41,
+        "abstract": "A bifunctional molecule binds both under-coordinated lead and halide vacancies at grain boundaries. Devices retain 88% of their power-conversion efficiency after 500 hours at 85 degrees Celsius."
+      },
+      {
+        "DOI": "10.5555/exm.2023.003",
+        "title": ["Operando tracking of iodide migration at passivated perovskite interfaces"],
+        "author": [
+          {"given": "A.", "family": "Novak"},
+          {"given": "Y.", "family": "Chen"}
+        ],
+        "container-title": ["Example Energy Reviews"],
+        "issued": {"date-parts": [[2023, 2, 20]]},
+        "type": "journal-article",
+        "subject": ["iodide migration", "interface", "operando"],
+        "is-referenced-by-count": 27,
+        "abstract": "Operando photoluminescence mapping shows that interfacial passivation reduces iodide migration pathways, but the effect weakens above 65 degrees Celsius. The study links migration kinetics to long-term stability."
+      },
+      {
+        "DOI": "10.5555/exm.2020.004",
+        "title": ["Charge-carrier recombination at perovskite transport-layer interfaces"],
+        "author": [
+          {"given": "D.", "family": "Fischer"},
+          {"given": "K.", "family": "Mori"}
+        ],
+        "container-title": ["Journal of Example Semiconductors"],
+        "issued": {"date-parts": [[2020, 7, 3]]},
+        "type": "journal-article",
+        "subject": ["recombination", "interface", "charge transport"],
+        "is-referenced-by-count": 156,
+        "abstract": "Time-resolved photoluminescence quantifies interfacial recombination velocities for common transport layers. Passivation lowers the interface recombination velocity by up to a factor of five."
+      },
+      {
+        "DOI": "10.5555/exm.2024.005",
+        "title": ["Machine-learning screening of passivator molecules for halide perovskites"],
+        "author": [
+          {"given": "T.", "family": "Rahman"},
+          {"given": "J.", "family": "Silva"}
+        ],
+        "container-title": ["Example Computational Materials"],
+        "issued": {"date-parts": [[2024, 1, 15]]},
+        "type": "journal-article",
+        "subject": ["machine learning", "passivator", "screening"],
+        "is-referenced-by-count": 12,
+        "abstract": "A descriptor-based screening pipeline ranks 1200 candidate passivator molecules by binding energy to surface defects. Three top candidates are validated experimentally on 1.6 eV bandgap absorbers."
+      },
+      {
+        "DOI": "10.5555/exm.2018.006",
+        "title": ["A short history of thin-film photovoltaics"],
+        "author": [{"given": "P.", "family": "Anders"}],
+        "container-title": ["Example Solar History"],
+        "issued": {"date-parts": [[2018, 5, 5]]},
+        "type": "review-article",
+        "subject": ["thin film", "history"],
+        "is-referenced-by-count": 9,
+        "abstract": "A historical overview of thin-film photovoltaic technologies from 1975 to 2018, with no discussion of perovskite passivation."
+      }
+    ]
+  }
+}

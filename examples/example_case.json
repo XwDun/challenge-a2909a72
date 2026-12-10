@@ -1,0 +1,37 @@
+{
+  "_provenance": "SYNTHETIC EXAMPLE. Written by the skill author to exercise the interface. Do not cite these records: titles are illustrative and every DOI uses the reserved 10.5555 prefix.",
+  "case_id": "example-perovskite-001",
+  "task": "Minimal example case for litsearch. Replace with the real /input/case.json at grading time.",
+  "research_question": "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率与长期稳定性？请检索 2019-2025 年的相关研究，给出可追溯的候选文献。",
+  "constraints": {
+    "top_k": 8,
+    "year_from": 2019,
+    "year_to": 2025,
+    "language": "en"
+  },
+  "output_contract": {
+    "case_id": "string, the input case identifier",
+    "status": "string, completed | partial | empty",
+    "research_question": "string, the question as understood",
+    "query_plan": "object, facets, expansion terms and the rounds actually run",
+    "ranked_results": "list of candidate records with metadata, source locator and relevance evidence",
+    "evidence": "object, pointers to the query log and per-record provenance",
+    "uncertainty": "list of strings, explicit gaps and limitations"
+  },
+  "materials": {
+    "files": ["materials/crossref_items.json", "materials/europepmc_page.json", "materials/notes.md"]
+  },
+  "reference_graph": {
+    "nodes": [
+      {"id": "10.5555/exm.2021.001", "title": "Interfacial defect passivation for stable perovskite solar cells"},
+      {"id": "10.5555/exm.2022.002", "title": "Dual-site molecular passivation of perovskite grain boundaries"},
+      {"id": "10.5555/exm.2023.003", "title": "Operando tracking of iodide migration at passivated perovskite interfaces"},
+      {"id": "10.5555/exm.2020.004", "title": "Charge-carrier recombination at perovskite transport-layer interfaces"}
+    ],
+    "edges": [
+      {"source": "10.5555/exm.2022.002", "target": "10.5555/exm.2021.001", "type": "references"},
+      {"source": "10.5555/exm.2023.003", "target": "10.5555/exm.2022.002", "type": "references"},
+      {"source": "10.5555/exm.2023.003", "target": "10.5555/exm.2020.004", "type": "references"}
+    ]
+  }
+}
