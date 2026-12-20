@@ -1,3 +1,11 @@
+> **参赛作品信息 · 北大专场学术效率赛**
+>
+> - 作品名称：源约束文献检索（source-bound-literature-retrieval）
+> - 赛题：学术文献检索（challenge-a2909a72）
+> - 参评 Attempt ID：**154235**（平台独立评测 **77.00 / 100**）
+> - 作品版本：v1.4.0，对应本仓库标签 [`attempt-154235`](https://github.com/XwDun/challenge-a2909a72/tree/attempt-154235)，功能文件与提交 bundle 一致
+> - 实测材料：见 [`evaluation/`](evaluation/)，含 8 次提交记录、本地回归测试 T1–T8、示例运行结果
+
 # litsearch — source-bound academic literature retrieval
 
 A self-contained Skill for agent harnesses that turns a research question plus a

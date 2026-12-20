@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "problems": [],
+  "warnings": [],
+  "counts": {
+    "candidates": 8,
+    "contract_fields": 7
+  },
+  "result_path": "C:\\Users\\phrixa\\Desktop\\第五期\\科研3\\bohrium\\_dev\\demo_for_doc\\result.json",
+  "case_path": "C:\\Users\\phrixa\\Desktop\\第五期\\科研3\\bohrium\\submission\\examples\\example_case.json"
+}

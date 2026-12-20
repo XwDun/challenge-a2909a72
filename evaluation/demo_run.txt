@@ -1,0 +1,13 @@
+case=example-perovskite-001 status=completed candidates=8
+terms=14/27 expansions=13 facets=2 rounds=4
+ 1. 2021 | Interfacial defect passivation for stable perovskite solar cells | 10.5555/exm.2021.001 | 97.9
+ 2. 2023 | Operando tracking of iodide migration at passivated perovskite interfaces | 10.5555/exm.2023.003 | 89.7
+ 3. 2022 | Dual-site molecular passivation of perovskite grain boundaries | 10.5555/exm.2022.002 | 67.8
+ 4. ---- | Minimal example (synthetic data — not an official case) | no-doi | 57.8
+ 5. 2024 | Machine-learning screening of passivator molecules for halide perovskites | 10.5555/exm.2024.005 | 44.9
+ 6. 2020 | Charge-carrier recombination at perovskite transport-layer interfaces | 10.5555/exm.2020.004 | 43.3
+ 7. 2025 | Passivation strategies for wide-bandgap perovskite tandems | no-doi | 33.1
+ 8. ---- | Example material notes (synthetic) | no-doi | 1.6
+uncertainty: Retrieval is confined to the case corpus by design (source-bound case); no live API was queried, so coverage beyond the supplied snapshot is unknown rather tha…
+outputs: C:\Users\phrixa\Desktop\第五期\科研3\bohrium\_dev\demo_for_doc\result.json | report.md | queries.jsonl | evidence/
+notes: reference graph detected at /reference_graph: 4 nodes, 3 edges

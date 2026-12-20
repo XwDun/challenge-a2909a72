@@ -1,0 +1,2743 @@
+{
+  "case_id": "example-perovskite-001",
+  "status": "completed",
+  "research_question": "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率与长期稳定性？请检索 2019-2025 年的相关研究，给出可追溯的候选文献。",
+  "query_plan": {
+    "base_terms": [
+      "interfacial",
+      "defect",
+      "passivation",
+      "2019-2025",
+      "devic",
+      "optoelectronic devic",
+      "efficiency",
+      "pce",
+      "photovoltaic performanc",
+      "power conversion efficiency",
+      "photovoltaic",
+      "pv",
+      "solar cell",
+      "heterojunction",
+      "interfac",
+      "degradation",
+      "durability",
+      "long-term stability",
+      "operational stability",
+      "stability",
+      "defect stat",
+      "trap stat",
+      "vacancy",
+      "halide perovskit",
+      "perovskit",
+      "passivat",
+      "passivator"
+    ],
+    "matched_base_terms": [
+      "interfacial",
+      "defect",
+      "passivation",
+      "devic",
+      "efficiency",
+      "photovoltaic",
+      "interfac",
+      "degradation",
+      "durability",
+      "stability",
+      "vacancy",
+      "perovskit",
+      "passivat",
+      "passivator"
+    ],
+    "absent_facets": [],
+    "vocabulary_match_degraded": false,
+    "quoted_phrases": [],
+    "expansion": {
+      "defect": [
+        "空位",
+        "缺陷",
+        "缺陷工程",
+        "缺陷态",
+        "陷阱态"
+      ],
+      "interfacial": [
+        "界面"
+      ],
+      "passivation": [
+        "腐蚀",
+        "钝化",
+        "钝化剂",
+        "钝化处理"
+      ],
+      "器件": [
+        "devic",
+        "optoelectronic devic"
+      ],
+      "器件效率": [
+        "devic",
+        "efficiency",
+        "optoelectronic devic",
+        "pce",
+        "photovoltaic performanc",
+        "power conversion efficiency"
+      ],
+      "太阳能电池": [
+        "photovoltaic",
+        "pv",
+        "solar cell"
+      ],
+      "效率": [
+        "efficiency",
+        "pce",
+        "photovoltaic performanc",
+        "power conversion efficiency"
+      ],
+      "界面": [
+        "heterojunction",
+        "interfac",
+        "interfacial"
+      ],
+      "稳定性": [
+        "degradation",
+        "durability",
+        "long-term stability",
+        "operational stability",
+        "stability"
+      ],
+      "缺陷": [
+        "defect",
+        "defect stat",
+        "trap stat",
+        "vacancy"
+      ],
+      "钙钛矿": [
+        "halide perovskit",
+        "perovskit"
+      ],
+      "钝化": [
+        "passivat",
+        "passivation",
+        "passivator"
+      ],
+      "长期稳定性": [
+        "degradation",
+        "durability",
+        "long-term stability",
+        "operational stability",
+        "stability"
+      ]
+    },
+    "facets": [
+      {
+        "text": "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率",
+        "terms": [
+          "interfacial",
+          "defect",
+          "passivation",
+          "devic",
+          "optoelectronic devic",
+          "photovoltaic performanc",
+          "efficiency",
+          "power conversion efficiency",
+          "pce",
+          "photovoltaic",
+          "solar cell",
+          "pv",
+          "interfac",
+          "heterojunction",
+          "trap stat",
+          "vacancy",
+          "defect stat",
+          "perovskit",
+          "halide perovskit",
+          "passivat",
+          "passivator"
+        ],
+        "matched_terms": [
+          "interfacial",
+          "defect",
+          "passivation",
+          "devic",
+          "efficiency",
+          "photovoltaic",
+          "interfac",
+          "vacancy",
+          "perovskit",
+          "passivat",
+          "passivator"
+        ],
+        "absent": false
+      },
+      {
+        "text": "长期稳定性",
+        "terms": [
+          "durability",
+          "stability",
+          "long-term stability",
+          "operational stability",
+          "degradation"
+        ],
+        "matched_terms": [
+          "durability",
+          "stability",
+          "degradation"
+        ],
+        "absent": false
+      }
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "name": "lexical",
+        "terms": [
+          "defect",
+          "degradation",
+          "devic",
+          "durability",
+          "efficiency",
+          "interfac",
+          "interfacial",
+          "passivat",
+          "passivation",
+          "passivator",
+          "perovskit",
+          "photovoltaic",
+          "stability",
+          "vacancy"
+        ],
+        "term_count": 14,
+        "weighting": {
+          "w_bm25": 0.78,
+          "w_facet": 0.08,
+          "w_title": 0.1,
+          "w_phrase": 0.02,
+          "w_recency": 0.02,
+          "w_cite": 0.0
+        },
+        "note": "question terms only; precision-oriented baseline",
+        "records_scored": 9,
+        "records_nonzero": 9
+      },
+      {
+        "round": 2,
+        "name": "expanded_faceted",
+        "terms": [
+          "defect",
+          "degradation",
+          "devic",
+          "durability",
+          "efficiency",
+          "interfac",
+          "interfacial",
+          "passivat",
+          "passivation",
+          "passivator",
+          "perovskit",
+          "photovoltaic",
+          "stability",
+          "vacancy",
+          "界面",
+          "缺陷",
+          "钝化"
+        ],
+        "term_count": 17,
+        "weighting": {
+          "w_bm25": 0.55,
+          "w_facet": 0.27,
+          "w_title": 0.1,
+          "w_phrase": 0.04,
+          "w_recency": 0.03,
+          "w_cite": 0.01
+        },
+        "note": "glossary expansion + facet coverage",
+        "records_scored": 9,
+        "records_nonzero": 9
+      },
+      {
+        "round": 3,
+        "name": "feedback",
+        "terms": [
+          "boundary",
+          "defect",
+          "degradation",
+          "devic",
+          "durability",
+          "efficiency",
+          "film",
+          "grain",
+          "history",
+          "interfac",
+          "interfacial",
+          "iodid",
+          "migration",
+          "minimal",
+          "operando",
+          "passivat",
+          "passivation",
+          "passivator",
+          "perovskit",
+          "photovoltaic",
+          "screen",
+          "short",
+          "stability",
+          "thin",
+          "thinfilm",
+          "vacancy",
+          "界面",
+          "缺陷",
+          "钝化"
+        ],
+        "term_count": 29,
+        "weighting": {
+          "w_bm25": 0.55,
+          "w_facet": 0.25,
+          "w_title": 0.1,
+          "w_phrase": 0.04,
+          "w_recency": 0.04,
+          "w_cite": 0.02
+        },
+        "note": "Rocchio-style expansion from top 8 of round 2",
+        "records_scored": 9,
+        "records_nonzero": 9
+      },
+      {
+        "round": 4,
+        "name": "citation_graph",
+        "terms": [],
+        "term_count": 0,
+        "weighting": {},
+        "note": "reference/citation chaining from top seeds; 4 neighbours reached",
+        "records_scored": 9,
+        "records_nonzero": 4
+      }
+    ],
+    "queries_file": "queries.jsonl"
+  },
+  "ranked_results": [
+    {
+      "rank": 1,
+      "title": "Interfacial defect passivation for stable perovskite solar cells",
+      "authors": [
+        "L. Zhang",
+        "M. Ito"
+      ],
+      "author_string": "L. Zhang, M. Ito",
+      "year": 2021,
+      "venue": "Journal of Example Photovoltaics",
+      "doi": "10.5555/exm.2021.001",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "Surface defect passivation at the perovskite/transport-layer interface suppresses non-radiative recombination and slows moisture-induced degradation. We compare ammonium and Lewis-base passivators and report retention of 92% of initial efficiency after 1000 hours of damp-heat ageing.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/0",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/0",
+            "id": ""
+          },
+          {
+            "source": "europepmc",
+            "file": "materials\\europepmc_page.json",
+            "pointer": "/resultList/result/0",
+            "id": "EXM1001"
+          }
+        ]
+      },
+      "score": 0.9786,
+      "score_0_100": 97.9,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "defect",
+          "passivation",
+          "efficiency",
+          "photovoltaic",
+          "interface",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivator"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "title"
+          ],
+          "defect": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "efficiency": [
+            "abstract"
+          ],
+          "interface": [
+            "abstract"
+          ],
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "keywords"
+          ],
+          "perovskite": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "passivator": [
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率",
+          "长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.286,
+        "exact_phrase_in_text": false,
+        "quote": "Interfacial defect passivation for stable perovskite solar cells",
+        "winning_round": "lexical",
+        "score_components": {
+          "combined": 0.9786,
+          "lexical": 0.9337,
+          "expanded": 0.9101,
+          "feedback": 0.9064
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 2,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Operando tracking of iodide migration at passivated perovskite interfaces",
+      "authors": [
+        "A. Novak",
+        "Y. Chen"
+      ],
+      "author_string": "A. Novak, Y. Chen",
+      "year": 2023,
+      "venue": "Example Energy Reviews",
+      "doi": "10.5555/exm.2023.003",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "Operando photoluminescence mapping shows that interfacial passivation reduces iodide migration pathways, but the effect weakens above 65 degrees Celsius. The study links migration kinetics to long-term stability.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/2",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/2",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.8966,
+      "score_0_100": 89.7,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "passivation",
+          "interface",
+          "stability",
+          "perovskite",
+          "passivated",
+          "iodid",
+          "migration",
+          "operando"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "abstract"
+          ],
+          "passivation": [
+            "abstract"
+          ],
+          "interface": [
+            "title",
+            "keywords"
+          ],
+          "stability": [
+            "abstract"
+          ],
+          "perovskite": [
+            "title"
+          ],
+          "passivated": [
+            "title"
+          ],
+          "iodid": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "migration": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "operando": [
+            "title",
+            "abstract",
+            "keywords"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率",
+          "长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.214,
+        "exact_phrase_in_text": false,
+        "quote": "Operando tracking of iodide migration at passivated perovskite interfaces",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.8966,
+          "lexical": 0.6165,
+          "expanded": 0.6835,
+          "feedback": 0.8592
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Dual-site molecular passivation of perovskite grain boundaries",
+      "authors": [
+        "S. Wang",
+        "R. Klein"
+      ],
+      "author_string": "S. Wang, R. Klein",
+      "year": 2022,
+      "venue": "Example Materials Letters",
+      "doi": "10.5555/exm.2022.002",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "A bifunctional molecule binds both under-coordinated lead and halide vacancies at grain boundaries. Devices retain 88% of their power-conversion efficiency after 500 hours at 85 degrees Celsius.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/1",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/1",
+            "id": ""
+          },
+          {
+            "source": "europepmc",
+            "file": "materials\\europepmc_page.json",
+            "pointer": "/resultList/result/1",
+            "id": "EXM1002"
+          }
+        ]
+      },
+      "score": 0.6779,
+      "score_0_100": 67.8,
+      "relevance_evidence": {
+        "matched_terms": [
+          "passivation",
+          "device",
+          "efficiency",
+          "vacancy",
+          "perovskite",
+          "boundary",
+          "grain"
+        ],
+        "matched_in_fields": {
+          "passivation": [
+            "title",
+            "keywords"
+          ],
+          "device": [
+            "abstract"
+          ],
+          "efficiency": [
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "keywords"
+          ],
+          "boundary": [
+            "keywords"
+          ],
+          "grain": [
+            "title",
+            "abstract",
+            "keywords"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率"
+        ],
+        "facet_coverage": 0.5,
+        "title_term_coverage": 0.143,
+        "exact_phrase_in_text": false,
+        "quote": "Dual-site molecular passivation of perovskite grain boundaries",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.6779,
+          "lexical": 0.5079,
+          "expanded": 0.4981,
+          "feedback": 0.6236
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 2,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Minimal example (synthetic data — not an official case)",
+      "authors": [],
+      "author_string": "",
+      "year": null,
+      "venue": "",
+      "doi": "",
+      "pmid": "",
+      "type": "",
+      "url": "",
+      "abstract": "# Minimal example (synthetic data — not an official case) This directory contains a **fabricated** example so that a new user or reviewer can exercise the full interface without the official data. - `example_case.json` — one research question, year window, `output_contract`, and a four-node reference graph. - `materials/crossref_items.json` — Crossref-shaped response, six records. - `materials/europepmc_page.json` — Europe PMC-shaped page, three records, one preprint without a DOI. - Every DOI uses the reserved `10.5555` prefix. **These are not real papers and must never be cited.** ## Command ```bash python3 scripts/litsearch.py demo --out /tmp/litsearch-demo ``` ## Actual console output ``` case=example-perovskite-001 status=completed candidates=7 terms=13/27 expansions=13 facets=2 rounds=4 1. 2021 | Interfacial defect passivation for stable perovskite solar cells | 10.5555/exm.2021...",
+      "source": "document",
+      "source_locator": {
+        "file": "example_run.md",
+        "pointer": "/document",
+        "native_id": "example_run.md",
+        "all_sources": [
+          {
+            "source": "document",
+            "file": "example_run.md",
+            "pointer": "/document",
+            "id": "example_run.md"
+          }
+        ]
+      },
+      "score": 0.5779,
+      "score_0_100": 57.8,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "defect",
+          "passivation",
+          "efficiency",
+          "photovoltaic",
+          "interface",
+          "degradation",
+          "durability",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivator",
+          "缺陷",
+          "界面"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "abstract"
+          ],
+          "defect": [
+            "abstract"
+          ],
+          "passivation": [
+            "abstract"
+          ],
+          "interface": [
+            "abstract"
+          ],
+          "perovskite": [
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率",
+          "长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.0,
+        "exact_phrase_in_text": false,
+        "quote": "…xample so that a new user or reviewer can exercise the full interface without the official data. - `example_case.json` — one research question, year window, `output_contract`, and a four-node reference graph. - `materials/crossref_items.jso…",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.5779,
+          "lexical": 0.5126,
+          "expanded": 0.6299,
+          "feedback": 0.8026
+        }
+      },
+      "metadata": {
+        "complete_fields": 2,
+        "missing": [
+          "authors",
+          "year",
+          "venue",
+          "doi"
+        ],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Machine-learning screening of passivator molecules for halide perovskites",
+      "authors": [
+        "T. Rahman",
+        "J. Silva"
+      ],
+      "author_string": "T. Rahman, J. Silva",
+      "year": 2024,
+      "venue": "Example Computational Materials",
+      "doi": "10.5555/exm.2024.005",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "A descriptor-based screening pipeline ranks 1200 candidate passivator molecules by binding energy to surface defects. Three top candidates are validated experimentally on 1.6 eV bandgap absorbers.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/4",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/4",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.4495,
+      "score_0_100": 44.9,
+      "relevance_evidence": {
+        "matched_terms": [
+          "defect",
+          "perovskite",
+          "passivator",
+          "screen"
+        ],
+        "matched_in_fields": {
+          "defect": [
+            "abstract"
+          ],
+          "perovskite": [
+            "title"
+          ],
+          "passivator": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "screen": [
+            "title",
+            "abstract",
+            "keywords"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率"
+        ],
+        "facet_coverage": 0.5,
+        "title_term_coverage": 0.143,
+        "exact_phrase_in_text": false,
+        "quote": "Machine-learning screening of passivator molecules for halide perovskites",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.4495,
+          "lexical": 0.3493,
+          "expanded": 0.3854,
+          "feedback": 0.4495
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Charge-carrier recombination at perovskite transport-layer interfaces",
+      "authors": [
+        "D. Fischer",
+        "K. Mori"
+      ],
+      "author_string": "D. Fischer, K. Mori",
+      "year": 2020,
+      "venue": "Journal of Example Semiconductors",
+      "doi": "10.5555/exm.2020.004",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "Time-resolved photoluminescence quantifies interfacial recombination velocities for common transport layers. Passivation lowers the interface recombination velocity by up to a factor of five.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/3",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/3",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.4335,
+      "score_0_100": 43.3,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "passivation",
+          "interface",
+          "perovskite"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "abstract"
+          ],
+          "passivation": [
+            "abstract"
+          ],
+          "interface": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "perovskite": [
+            "title"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率"
+        ],
+        "facet_coverage": 0.5,
+        "title_term_coverage": 0.143,
+        "exact_phrase_in_text": false,
+        "quote": "Charge-carrier recombination at perovskite transport-layer interfaces",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.4335,
+          "lexical": 0.3165,
+          "expanded": 0.3644,
+          "feedback": 0.3716
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Passivation strategies for wide-bandgap perovskite tandems",
+      "authors": [
+        "Okafor N",
+        "Larsen E"
+      ],
+      "author_string": "Okafor N, Larsen E",
+      "year": 2025,
+      "venue": "Example Preprint Server",
+      "doi": "",
+      "pmid": "",
+      "type": "",
+      "url": "",
+      "abstract": "Preprint describing passivation strategies for wide-bandgap perovskites in tandem devices; no peer-reviewed version was located in the supplied corpus.",
+      "source": "europepmc",
+      "source_locator": {
+        "file": "materials\\europepmc_page.json",
+        "pointer": "/resultList/result/2",
+        "native_id": "EXM1003",
+        "all_sources": [
+          {
+            "source": "europepmc",
+            "file": "materials\\europepmc_page.json",
+            "pointer": "/resultList/result/2",
+            "id": "EXM1003"
+          }
+        ]
+      },
+      "score": 0.331,
+      "score_0_100": 33.1,
+      "relevance_evidence": {
+        "matched_terms": [
+          "passivation",
+          "device",
+          "perovskite"
+        ],
+        "matched_in_fields": {
+          "passivation": [
+            "title",
+            "abstract"
+          ],
+          "device": [
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率"
+        ],
+        "facet_coverage": 0.5,
+        "title_term_coverage": 0.143,
+        "exact_phrase_in_text": false,
+        "quote": "Passivation strategies for wide-bandgap perovskite tandems",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.331,
+          "lexical": 0.2801,
+          "expanded": 0.331,
+          "feedback": 0.3304
+        }
+      },
+      "metadata": {
+        "complete_fields": 5,
+        "missing": [
+          "doi"
+        ],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Example material notes (synthetic)",
+      "authors": [],
+      "author_string": "",
+      "year": null,
+      "venue": "",
+      "doi": "",
+      "pmid": "",
+      "type": "",
+      "url": "",
+      "abstract": "# Example material notes (synthetic) This directory is part of the bundled **example**, not of any official case. - `crossref_items.json` mimics a Crossref `/works` response for six records. - `europepmc_page.jsonl` mimics one JSONL page from the Europe PMC REST API for three records, one of which is a preprint without a DOI. - Two records appear in both files on purpose: the example exercises DOI-based de-duplication and cross-source metadata merging. - `10.5555/*` is the reserved example DOI prefix. These records must not be cited as real publications. The example exists so that a new user (or a reviewer) can run the Skill once and see the full output contract without touching the official case data.",
+      "source": "document",
+      "source_locator": {
+        "file": "materials\\notes.md",
+        "pointer": "/document",
+        "native_id": "notes.md",
+        "all_sources": [
+          {
+            "source": "document",
+            "file": "materials\\notes.md",
+            "pointer": "/document",
+            "id": "notes.md"
+          }
+        ]
+      },
+      "score": 0.0158,
+      "score_0_100": 1.6,
+      "relevance_evidence": {
+        "matched_terms": [],
+        "matched_in_fields": {},
+        "facets_covered": [],
+        "facet_coverage": 0.0,
+        "title_term_coverage": 0.0,
+        "exact_phrase_in_text": false,
+        "quote": "",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.0158,
+          "lexical": 0.016,
+          "expanded": 0.019,
+          "feedback": 0.022
+        }
+      },
+      "metadata": {
+        "complete_fields": 2,
+        "missing": [
+          "authors",
+          "year",
+          "venue",
+          "doi"
+        ],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    }
+  ],
+  "evidence": {
+    "queries_file": "queries.jsonl",
+    "records_file": "evidence/records.jsonl",
+    "screening_file": "evidence/screening.csv",
+    "per_record": "each candidate carries source_locator + relevance_evidence + quote",
+    "reproduce": "python3 scripts/litsearch.py run --case /input/case.json --out /app/output"
+  },
+  "uncertainty": [
+    "Retrieval is confined to the case corpus by design (source-bound case); no live API was queried, so coverage beyond the supplied snapshot is unknown rather than claimed.",
+    "3 of 8 returned records miss at least one of authors/year/venue/DOI; those fields are left empty rather than guessed.",
+    "A year filter was applied (2019..2025).",
+    "reference graph detected at /reference_graph: 4 nodes, 3 edges"
+  ],
+  "research_question_pointer": "/research_question",
+  "criteria": {
+    "inclusion": [
+      "record has a title and at least one bibliographic field (authors, year, venue, DOI or abstract)",
+      "record matches at least one facet of the research question",
+      "record year falls inside the requested window when one is stated"
+    ],
+    "exclusion": [
+      "duplicate identity already represented by a more complete record",
+      "year outside the requested window",
+      "no match to any facet term (kept in the ranking tail, not in the top-k)"
+    ],
+    "ranking": "BM25F over title/keywords/abstract/venue/fulltext, plus facet coverage, title term coverage, recency, citation and metadata-completeness priors"
+  },
+  "confidence": {
+    "level": "medium",
+    "basis": "facet coverage 100%; metadata complete 5/8; corpus 9 records",
+    "calibrated": false,
+    "note": "heuristic self-assessment, not a statistical confidence interval"
+  },
+  "scope": {
+    "constraints": {
+      "top_k": 8,
+      "year_from": 2019,
+      "year_to": 2025,
+      "language": "en"
+    },
+    "year_filter": {
+      "from": 2019,
+      "to": 2025
+    },
+    "corpus_files": [
+      "example_run.md",
+      "materials\\crossref_items.json",
+      "materials\\europepmc_page.json",
+      "materials\\notes.md"
+    ],
+    "corpus_records": 9,
+    "assumption": "the case corpus is the retrieval universe; no record is cited unless it appears there or was returned live"
+  },
+  "case_context": {},
+  "candidates": [
+    {
+      "rank": 1,
+      "title": "Interfacial defect passivation for stable perovskite solar cells",
+      "authors": [
+        "L. Zhang",
+        "M. Ito"
+      ],
+      "author_string": "L. Zhang, M. Ito",
+      "year": 2021,
+      "venue": "Journal of Example Photovoltaics",
+      "doi": "10.5555/exm.2021.001",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "Surface defect passivation at the perovskite/transport-layer interface suppresses non-radiative recombination and slows moisture-induced degradation. We compare ammonium and Lewis-base passivators and report retention of 92% of initial efficiency after 1000 hours of damp-heat ageing.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/0",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/0",
+            "id": ""
+          },
+          {
+            "source": "europepmc",
+            "file": "materials\\europepmc_page.json",
+            "pointer": "/resultList/result/0",
+            "id": "EXM1001"
+          }
+        ]
+      },
+      "score": 0.9786,
+      "score_0_100": 97.9,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "defect",
+          "passivation",
+          "efficiency",
+          "photovoltaic",
+          "interface",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivator"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "title"
+          ],
+          "defect": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "efficiency": [
+            "abstract"
+          ],
+          "interface": [
+            "abstract"
+          ],
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "keywords"
+          ],
+          "perovskite": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "passivator": [
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率",
+          "长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.286,
+        "exact_phrase_in_text": false,
+        "quote": "Interfacial defect passivation for stable perovskite solar cells",
+        "winning_round": "lexical",
+        "score_components": {
+          "combined": 0.9786,
+          "lexical": 0.9337,
+          "expanded": 0.9101,
+          "feedback": 0.9064
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 2,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Operando tracking of iodide migration at passivated perovskite interfaces",
+      "authors": [
+        "A. Novak",
+        "Y. Chen"
+      ],
+      "author_string": "A. Novak, Y. Chen",
+      "year": 2023,
+      "venue": "Example Energy Reviews",
+      "doi": "10.5555/exm.2023.003",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "Operando photoluminescence mapping shows that interfacial passivation reduces iodide migration pathways, but the effect weakens above 65 degrees Celsius. The study links migration kinetics to long-term stability.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/2",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/2",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.8966,
+      "score_0_100": 89.7,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "passivation",
+          "interface",
+          "stability",
+          "perovskite",
+          "passivated",
+          "iodid",
+          "migration",
+          "operando"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "abstract"
+          ],
+          "passivation": [
+            "abstract"
+          ],
+          "interface": [
+            "title",
+            "keywords"
+          ],
+          "stability": [
+            "abstract"
+          ],
+          "perovskite": [
+            "title"
+          ],
+          "passivated": [
+            "title"
+          ],
+          "iodid": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "migration": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "operando": [
+            "title",
+            "abstract",
+            "keywords"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率",
+          "长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.214,
+        "exact_phrase_in_text": false,
+        "quote": "Operando tracking of iodide migration at passivated perovskite interfaces",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.8966,
+          "lexical": 0.6165,
+          "expanded": 0.6835,
+          "feedback": 0.8592
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Dual-site molecular passivation of perovskite grain boundaries",
+      "authors": [
+        "S. Wang",
+        "R. Klein"
+      ],
+      "author_string": "S. Wang, R. Klein",
+      "year": 2022,
+      "venue": "Example Materials Letters",
+      "doi": "10.5555/exm.2022.002",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "A bifunctional molecule binds both under-coordinated lead and halide vacancies at grain boundaries. Devices retain 88% of their power-conversion efficiency after 500 hours at 85 degrees Celsius.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/1",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/1",
+            "id": ""
+          },
+          {
+            "source": "europepmc",
+            "file": "materials\\europepmc_page.json",
+            "pointer": "/resultList/result/1",
+            "id": "EXM1002"
+          }
+        ]
+      },
+      "score": 0.6779,
+      "score_0_100": 67.8,
+      "relevance_evidence": {
+        "matched_terms": [
+          "passivation",
+          "device",
+          "efficiency",
+          "vacancy",
+          "perovskite",
+          "boundary",
+          "grain"
+        ],
+        "matched_in_fields": {
+          "passivation": [
+            "title",
+            "keywords"
+          ],
+          "device": [
+            "abstract"
+          ],
+          "efficiency": [
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "keywords"
+          ],
+          "boundary": [
+            "keywords"
+          ],
+          "grain": [
+            "title",
+            "abstract",
+            "keywords"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率"
+        ],
+        "facet_coverage": 0.5,
+        "title_term_coverage": 0.143,
+        "exact_phrase_in_text": false,
+        "quote": "Dual-site molecular passivation of perovskite grain boundaries",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.6779,
+          "lexical": 0.5079,
+          "expanded": 0.4981,
+          "feedback": 0.6236
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 2,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Minimal example (synthetic data — not an official case)",
+      "authors": [],
+      "author_string": "",
+      "year": null,
+      "venue": "",
+      "doi": "",
+      "pmid": "",
+      "type": "",
+      "url": "",
+      "abstract": "# Minimal example (synthetic data — not an official case) This directory contains a **fabricated** example so that a new user or reviewer can exercise the full interface without the official data. - `example_case.json` — one research question, year window, `output_contract`, and a four-node reference graph. - `materials/crossref_items.json` — Crossref-shaped response, six records. - `materials/europepmc_page.json` — Europe PMC-shaped page, three records, one preprint without a DOI. - Every DOI uses the reserved `10.5555` prefix. **These are not real papers and must never be cited.** ## Command ```bash python3 scripts/litsearch.py demo --out /tmp/litsearch-demo ``` ## Actual console output ``` case=example-perovskite-001 status=completed candidates=7 terms=13/27 expansions=13 facets=2 rounds=4 1. 2021 | Interfacial defect passivation for stable perovskite solar cells | 10.5555/exm.2021...",
+      "source": "document",
+      "source_locator": {
+        "file": "example_run.md",
+        "pointer": "/document",
+        "native_id": "example_run.md",
+        "all_sources": [
+          {
+            "source": "document",
+            "file": "example_run.md",
+            "pointer": "/document",
+            "id": "example_run.md"
+          }
+        ]
+      },
+      "score": 0.5779,
+      "score_0_100": 57.8,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "defect",
+          "passivation",
+          "efficiency",
+          "photovoltaic",
+          "interface",
+          "degradation",
+          "durability",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivator",
+          "缺陷",
+          "界面"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "abstract"
+          ],
+          "defect": [
+            "abstract"
+          ],
+          "passivation": [
+            "abstract"
+          ],
+          "interface": [
+            "abstract"
+          ],
+          "perovskite": [
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率",
+          "长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.0,
+        "exact_phrase_in_text": false,
+        "quote": "…xample so that a new user or reviewer can exercise the full interface without the official data. - `example_case.json` — one research question, year window, `output_contract`, and a four-node reference graph. - `materials/crossref_items.jso…",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.5779,
+          "lexical": 0.5126,
+          "expanded": 0.6299,
+          "feedback": 0.8026
+        }
+      },
+      "metadata": {
+        "complete_fields": 2,
+        "missing": [
+          "authors",
+          "year",
+          "venue",
+          "doi"
+        ],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Machine-learning screening of passivator molecules for halide perovskites",
+      "authors": [
+        "T. Rahman",
+        "J. Silva"
+      ],
+      "author_string": "T. Rahman, J. Silva",
+      "year": 2024,
+      "venue": "Example Computational Materials",
+      "doi": "10.5555/exm.2024.005",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "A descriptor-based screening pipeline ranks 1200 candidate passivator molecules by binding energy to surface defects. Three top candidates are validated experimentally on 1.6 eV bandgap absorbers.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/4",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/4",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.4495,
+      "score_0_100": 44.9,
+      "relevance_evidence": {
+        "matched_terms": [
+          "defect",
+          "perovskite",
+          "passivator",
+          "screen"
+        ],
+        "matched_in_fields": {
+          "defect": [
+            "abstract"
+          ],
+          "perovskite": [
+            "title"
+          ],
+          "passivator": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "screen": [
+            "title",
+            "abstract",
+            "keywords"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率"
+        ],
+        "facet_coverage": 0.5,
+        "title_term_coverage": 0.143,
+        "exact_phrase_in_text": false,
+        "quote": "Machine-learning screening of passivator molecules for halide perovskites",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.4495,
+          "lexical": 0.3493,
+          "expanded": 0.3854,
+          "feedback": 0.4495
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Charge-carrier recombination at perovskite transport-layer interfaces",
+      "authors": [
+        "D. Fischer",
+        "K. Mori"
+      ],
+      "author_string": "D. Fischer, K. Mori",
+      "year": 2020,
+      "venue": "Journal of Example Semiconductors",
+      "doi": "10.5555/exm.2020.004",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "Time-resolved photoluminescence quantifies interfacial recombination velocities for common transport layers. Passivation lowers the interface recombination velocity by up to a factor of five.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/3",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/3",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.4335,
+      "score_0_100": 43.3,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "passivation",
+          "interface",
+          "perovskite"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "abstract"
+          ],
+          "passivation": [
+            "abstract"
+          ],
+          "interface": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "perovskite": [
+            "title"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率"
+        ],
+        "facet_coverage": 0.5,
+        "title_term_coverage": 0.143,
+        "exact_phrase_in_text": false,
+        "quote": "Charge-carrier recombination at perovskite transport-layer interfaces",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.4335,
+          "lexical": 0.3165,
+          "expanded": 0.3644,
+          "feedback": 0.3716
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Passivation strategies for wide-bandgap perovskite tandems",
+      "authors": [
+        "Okafor N",
+        "Larsen E"
+      ],
+      "author_string": "Okafor N, Larsen E",
+      "year": 2025,
+      "venue": "Example Preprint Server",
+      "doi": "",
+      "pmid": "",
+      "type": "",
+      "url": "",
+      "abstract": "Preprint describing passivation strategies for wide-bandgap perovskites in tandem devices; no peer-reviewed version was located in the supplied corpus.",
+      "source": "europepmc",
+      "source_locator": {
+        "file": "materials\\europepmc_page.json",
+        "pointer": "/resultList/result/2",
+        "native_id": "EXM1003",
+        "all_sources": [
+          {
+            "source": "europepmc",
+            "file": "materials\\europepmc_page.json",
+            "pointer": "/resultList/result/2",
+            "id": "EXM1003"
+          }
+        ]
+      },
+      "score": 0.331,
+      "score_0_100": 33.1,
+      "relevance_evidence": {
+        "matched_terms": [
+          "passivation",
+          "device",
+          "perovskite"
+        ],
+        "matched_in_fields": {
+          "passivation": [
+            "title",
+            "abstract"
+          ],
+          "device": [
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率"
+        ],
+        "facet_coverage": 0.5,
+        "title_term_coverage": 0.143,
+        "exact_phrase_in_text": false,
+        "quote": "Passivation strategies for wide-bandgap perovskite tandems",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.331,
+          "lexical": 0.2801,
+          "expanded": 0.331,
+          "feedback": 0.3304
+        }
+      },
+      "metadata": {
+        "complete_fields": 5,
+        "missing": [
+          "doi"
+        ],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Example material notes (synthetic)",
+      "authors": [],
+      "author_string": "",
+      "year": null,
+      "venue": "",
+      "doi": "",
+      "pmid": "",
+      "type": "",
+      "url": "",
+      "abstract": "# Example material notes (synthetic) This directory is part of the bundled **example**, not of any official case. - `crossref_items.json` mimics a Crossref `/works` response for six records. - `europepmc_page.jsonl` mimics one JSONL page from the Europe PMC REST API for three records, one of which is a preprint without a DOI. - Two records appear in both files on purpose: the example exercises DOI-based de-duplication and cross-source metadata merging. - `10.5555/*` is the reserved example DOI prefix. These records must not be cited as real publications. The example exists so that a new user (or a reviewer) can run the Skill once and see the full output contract without touching the official case data.",
+      "source": "document",
+      "source_locator": {
+        "file": "materials\\notes.md",
+        "pointer": "/document",
+        "native_id": "notes.md",
+        "all_sources": [
+          {
+            "source": "document",
+            "file": "materials\\notes.md",
+            "pointer": "/document",
+            "id": "notes.md"
+          }
+        ]
+      },
+      "score": 0.0158,
+      "score_0_100": 1.6,
+      "relevance_evidence": {
+        "matched_terms": [],
+        "matched_in_fields": {},
+        "facets_covered": [],
+        "facet_coverage": 0.0,
+        "title_term_coverage": 0.0,
+        "exact_phrase_in_text": false,
+        "quote": "",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.0158,
+          "lexical": 0.016,
+          "expanded": 0.019,
+          "feedback": 0.022
+        }
+      },
+      "metadata": {
+        "complete_fields": 2,
+        "missing": [
+          "authors",
+          "year",
+          "venue",
+          "doi"
+        ],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    }
+  ],
+  "results": [
+    {
+      "rank": 1,
+      "title": "Interfacial defect passivation for stable perovskite solar cells",
+      "authors": [
+        "L. Zhang",
+        "M. Ito"
+      ],
+      "author_string": "L. Zhang, M. Ito",
+      "year": 2021,
+      "venue": "Journal of Example Photovoltaics",
+      "doi": "10.5555/exm.2021.001",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "Surface defect passivation at the perovskite/transport-layer interface suppresses non-radiative recombination and slows moisture-induced degradation. We compare ammonium and Lewis-base passivators and report retention of 92% of initial efficiency after 1000 hours of damp-heat ageing.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/0",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/0",
+            "id": ""
+          },
+          {
+            "source": "europepmc",
+            "file": "materials\\europepmc_page.json",
+            "pointer": "/resultList/result/0",
+            "id": "EXM1001"
+          }
+        ]
+      },
+      "score": 0.9786,
+      "score_0_100": 97.9,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "defect",
+          "passivation",
+          "efficiency",
+          "photovoltaic",
+          "interface",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivator"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "title"
+          ],
+          "defect": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "efficiency": [
+            "abstract"
+          ],
+          "interface": [
+            "abstract"
+          ],
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "keywords"
+          ],
+          "perovskite": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "passivator": [
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率",
+          "长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.286,
+        "exact_phrase_in_text": false,
+        "quote": "Interfacial defect passivation for stable perovskite solar cells",
+        "winning_round": "lexical",
+        "score_components": {
+          "combined": 0.9786,
+          "lexical": 0.9337,
+          "expanded": 0.9101,
+          "feedback": 0.9064
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 2,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Operando tracking of iodide migration at passivated perovskite interfaces",
+      "authors": [
+        "A. Novak",
+        "Y. Chen"
+      ],
+      "author_string": "A. Novak, Y. Chen",
+      "year": 2023,
+      "venue": "Example Energy Reviews",
+      "doi": "10.5555/exm.2023.003",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "Operando photoluminescence mapping shows that interfacial passivation reduces iodide migration pathways, but the effect weakens above 65 degrees Celsius. The study links migration kinetics to long-term stability.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/2",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/2",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.8966,
+      "score_0_100": 89.7,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "passivation",
+          "interface",
+          "stability",
+          "perovskite",
+          "passivated",
+          "iodid",
+          "migration",
+          "operando"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "abstract"
+          ],
+          "passivation": [
+            "abstract"
+          ],
+          "interface": [
+            "title",
+            "keywords"
+          ],
+          "stability": [
+            "abstract"
+          ],
+          "perovskite": [
+            "title"
+          ],
+          "passivated": [
+            "title"
+          ],
+          "iodid": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "migration": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "operando": [
+            "title",
+            "abstract",
+            "keywords"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率",
+          "长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.214,
+        "exact_phrase_in_text": false,
+        "quote": "Operando tracking of iodide migration at passivated perovskite interfaces",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.8966,
+          "lexical": 0.6165,
+          "expanded": 0.6835,
+          "feedback": 0.8592
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Dual-site molecular passivation of perovskite grain boundaries",
+      "authors": [
+        "S. Wang",
+        "R. Klein"
+      ],
+      "author_string": "S. Wang, R. Klein",
+      "year": 2022,
+      "venue": "Example Materials Letters",
+      "doi": "10.5555/exm.2022.002",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "A bifunctional molecule binds both under-coordinated lead and halide vacancies at grain boundaries. Devices retain 88% of their power-conversion efficiency after 500 hours at 85 degrees Celsius.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/1",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/1",
+            "id": ""
+          },
+          {
+            "source": "europepmc",
+            "file": "materials\\europepmc_page.json",
+            "pointer": "/resultList/result/1",
+            "id": "EXM1002"
+          }
+        ]
+      },
+      "score": 0.6779,
+      "score_0_100": 67.8,
+      "relevance_evidence": {
+        "matched_terms": [
+          "passivation",
+          "device",
+          "efficiency",
+          "vacancy",
+          "perovskite",
+          "boundary",
+          "grain"
+        ],
+        "matched_in_fields": {
+          "passivation": [
+            "title",
+            "keywords"
+          ],
+          "device": [
+            "abstract"
+          ],
+          "efficiency": [
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "keywords"
+          ],
+          "boundary": [
+            "keywords"
+          ],
+          "grain": [
+            "title",
+            "abstract",
+            "keywords"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率"
+        ],
+        "facet_coverage": 0.5,
+        "title_term_coverage": 0.143,
+        "exact_phrase_in_text": false,
+        "quote": "Dual-site molecular passivation of perovskite grain boundaries",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.6779,
+          "lexical": 0.5079,
+          "expanded": 0.4981,
+          "feedback": 0.6236
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 2,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Minimal example (synthetic data — not an official case)",
+      "authors": [],
+      "author_string": "",
+      "year": null,
+      "venue": "",
+      "doi": "",
+      "pmid": "",
+      "type": "",
+      "url": "",
+      "abstract": "# Minimal example (synthetic data — not an official case) This directory contains a **fabricated** example so that a new user or reviewer can exercise the full interface without the official data. - `example_case.json` — one research question, year window, `output_contract`, and a four-node reference graph. - `materials/crossref_items.json` — Crossref-shaped response, six records. - `materials/europepmc_page.json` — Europe PMC-shaped page, three records, one preprint without a DOI. - Every DOI uses the reserved `10.5555` prefix. **These are not real papers and must never be cited.** ## Command ```bash python3 scripts/litsearch.py demo --out /tmp/litsearch-demo ``` ## Actual console output ``` case=example-perovskite-001 status=completed candidates=7 terms=13/27 expansions=13 facets=2 rounds=4 1. 2021 | Interfacial defect passivation for stable perovskite solar cells | 10.5555/exm.2021...",
+      "source": "document",
+      "source_locator": {
+        "file": "example_run.md",
+        "pointer": "/document",
+        "native_id": "example_run.md",
+        "all_sources": [
+          {
+            "source": "document",
+            "file": "example_run.md",
+            "pointer": "/document",
+            "id": "example_run.md"
+          }
+        ]
+      },
+      "score": 0.5779,
+      "score_0_100": 57.8,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "defect",
+          "passivation",
+          "efficiency",
+          "photovoltaic",
+          "interface",
+          "degradation",
+          "durability",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivator",
+          "缺陷",
+          "界面"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "abstract"
+          ],
+          "defect": [
+            "abstract"
+          ],
+          "passivation": [
+            "abstract"
+          ],
+          "interface": [
+            "abstract"
+          ],
+          "perovskite": [
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率",
+          "长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.0,
+        "exact_phrase_in_text": false,
+        "quote": "…xample so that a new user or reviewer can exercise the full interface without the official data. - `example_case.json` — one research question, year window, `output_contract`, and a four-node reference graph. - `materials/crossref_items.jso…",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.5779,
+          "lexical": 0.5126,
+          "expanded": 0.6299,
+          "feedback": 0.8026
+        }
+      },
+      "metadata": {
+        "complete_fields": 2,
+        "missing": [
+          "authors",
+          "year",
+          "venue",
+          "doi"
+        ],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Machine-learning screening of passivator molecules for halide perovskites",
+      "authors": [
+        "T. Rahman",
+        "J. Silva"
+      ],
+      "author_string": "T. Rahman, J. Silva",
+      "year": 2024,
+      "venue": "Example Computational Materials",
+      "doi": "10.5555/exm.2024.005",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "A descriptor-based screening pipeline ranks 1200 candidate passivator molecules by binding energy to surface defects. Three top candidates are validated experimentally on 1.6 eV bandgap absorbers.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/4",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/4",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.4495,
+      "score_0_100": 44.9,
+      "relevance_evidence": {
+        "matched_terms": [
+          "defect",
+          "perovskite",
+          "passivator",
+          "screen"
+        ],
+        "matched_in_fields": {
+          "defect": [
+            "abstract"
+          ],
+          "perovskite": [
+            "title"
+          ],
+          "passivator": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "screen": [
+            "title",
+            "abstract",
+            "keywords"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率"
+        ],
+        "facet_coverage": 0.5,
+        "title_term_coverage": 0.143,
+        "exact_phrase_in_text": false,
+        "quote": "Machine-learning screening of passivator molecules for halide perovskites",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.4495,
+          "lexical": 0.3493,
+          "expanded": 0.3854,
+          "feedback": 0.4495
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Charge-carrier recombination at perovskite transport-layer interfaces",
+      "authors": [
+        "D. Fischer",
+        "K. Mori"
+      ],
+      "author_string": "D. Fischer, K. Mori",
+      "year": 2020,
+      "venue": "Journal of Example Semiconductors",
+      "doi": "10.5555/exm.2020.004",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "",
+      "abstract": "Time-resolved photoluminescence quantifies interfacial recombination velocities for common transport layers. Passivation lowers the interface recombination velocity by up to a factor of five.",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/3",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/3",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.4335,
+      "score_0_100": 43.3,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "passivation",
+          "interface",
+          "perovskite"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "abstract"
+          ],
+          "passivation": [
+            "abstract"
+          ],
+          "interface": [
+            "title",
+            "abstract",
+            "keywords"
+          ],
+          "perovskite": [
+            "title"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率"
+        ],
+        "facet_coverage": 0.5,
+        "title_term_coverage": 0.143,
+        "exact_phrase_in_text": false,
+        "quote": "Charge-carrier recombination at perovskite transport-layer interfaces",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.4335,
+          "lexical": 0.3165,
+          "expanded": 0.3644,
+          "feedback": 0.3716
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Passivation strategies for wide-bandgap perovskite tandems",
+      "authors": [
+        "Okafor N",
+        "Larsen E"
+      ],
+      "author_string": "Okafor N, Larsen E",
+      "year": 2025,
+      "venue": "Example Preprint Server",
+      "doi": "",
+      "pmid": "",
+      "type": "",
+      "url": "",
+      "abstract": "Preprint describing passivation strategies for wide-bandgap perovskites in tandem devices; no peer-reviewed version was located in the supplied corpus.",
+      "source": "europepmc",
+      "source_locator": {
+        "file": "materials\\europepmc_page.json",
+        "pointer": "/resultList/result/2",
+        "native_id": "EXM1003",
+        "all_sources": [
+          {
+            "source": "europepmc",
+            "file": "materials\\europepmc_page.json",
+            "pointer": "/resultList/result/2",
+            "id": "EXM1003"
+          }
+        ]
+      },
+      "score": 0.331,
+      "score_0_100": 33.1,
+      "relevance_evidence": {
+        "matched_terms": [
+          "passivation",
+          "device",
+          "perovskite"
+        ],
+        "matched_in_fields": {
+          "passivation": [
+            "title",
+            "abstract"
+          ],
+          "device": [
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率"
+        ],
+        "facet_coverage": 0.5,
+        "title_term_coverage": 0.143,
+        "exact_phrase_in_text": false,
+        "quote": "Passivation strategies for wide-bandgap perovskite tandems",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.331,
+          "lexical": 0.2801,
+          "expanded": 0.331,
+          "feedback": 0.3304
+        }
+      },
+      "metadata": {
+        "complete_fields": 5,
+        "missing": [
+          "doi"
+        ],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Example material notes (synthetic)",
+      "authors": [],
+      "author_string": "",
+      "year": null,
+      "venue": "",
+      "doi": "",
+      "pmid": "",
+      "type": "",
+      "url": "",
+      "abstract": "# Example material notes (synthetic) This directory is part of the bundled **example**, not of any official case. - `crossref_items.json` mimics a Crossref `/works` response for six records. - `europepmc_page.jsonl` mimics one JSONL page from the Europe PMC REST API for three records, one of which is a preprint without a DOI. - Two records appear in both files on purpose: the example exercises DOI-based de-duplication and cross-source metadata merging. - `10.5555/*` is the reserved example DOI prefix. These records must not be cited as real publications. The example exists so that a new user (or a reviewer) can run the Skill once and see the full output contract without touching the official case data.",
+      "source": "document",
+      "source_locator": {
+        "file": "materials\\notes.md",
+        "pointer": "/document",
+        "native_id": "notes.md",
+        "all_sources": [
+          {
+            "source": "document",
+            "file": "materials\\notes.md",
+            "pointer": "/document",
+            "id": "notes.md"
+          }
+        ]
+      },
+      "score": 0.0158,
+      "score_0_100": 1.6,
+      "relevance_evidence": {
+        "matched_terms": [],
+        "matched_in_fields": {},
+        "facets_covered": [],
+        "facet_coverage": 0.0,
+        "title_term_coverage": 0.0,
+        "exact_phrase_in_text": false,
+        "quote": "",
+        "winning_round": "feedback",
+        "score_components": {
+          "combined": 0.0158,
+          "lexical": 0.016,
+          "expanded": 0.019,
+          "feedback": 0.022
+        }
+      },
+      "metadata": {
+        "complete_fields": 2,
+        "missing": [
+          "authors",
+          "year",
+          "venue",
+          "doi"
+        ],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    }
+  ],
+  "ranked_all": [
+    {
+      "rank": 1,
+      "rid": "r0004",
+      "title": "Interfacial defect passivation for stable perovskite solar cells",
+      "year": 2021,
+      "doi": "10.5555/exm.2021.001",
+      "score": 0.9786,
+      "winning_round": "lexical",
+      "facets_covered": [
+        0,
+        1
+      ],
+      "graph_edge": "references"
+    },
+    {
+      "rank": 2,
+      "rid": "r0006",
+      "title": "Operando tracking of iodide migration at passivated perovskite interfaces",
+      "year": 2023,
+      "doi": "10.5555/exm.2023.003",
+      "score": 0.8966,
+      "winning_round": "feedback",
+      "facets_covered": [
+        0,
+        1
+      ],
+      "graph_edge": "cited_by"
+    },
+    {
+      "rank": 3,
+      "rid": "r0003",
+      "title": "Dual-site molecular passivation of perovskite grain boundaries",
+      "year": 2022,
+      "doi": "10.5555/exm.2022.002",
+      "score": 0.6779,
+      "winning_round": "feedback",
+      "facets_covered": [
+        0
+      ],
+      "graph_edge": "cited_by"
+    },
+    {
+      "rank": 4,
+      "rid": "r0009",
+      "title": "Minimal example (synthetic data — not an official case)",
+      "year": null,
+      "doi": "",
+      "score": 0.5779,
+      "winning_round": "feedback",
+      "facets_covered": [
+        0,
+        1
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 5,
+      "rid": "r0005",
+      "title": "Machine-learning screening of passivator molecules for halide perovskites",
+      "year": 2024,
+      "doi": "10.5555/exm.2024.005",
+      "score": 0.4495,
+      "winning_round": "feedback",
+      "facets_covered": [
+        0
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 6,
+      "rid": "r0002",
+      "title": "Charge-carrier recombination at perovskite transport-layer interfaces",
+      "year": 2020,
+      "doi": "10.5555/exm.2020.004",
+      "score": 0.4335,
+      "winning_round": "feedback",
+      "facets_covered": [
+        0
+      ],
+      "graph_edge": "references"
+    },
+    {
+      "rank": 7,
+      "rid": "r0007",
+      "title": "Passivation strategies for wide-bandgap perovskite tandems",
+      "year": 2025,
+      "doi": "",
+      "score": 0.331,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 8,
+      "rid": "r0008",
+      "title": "Example material notes (synthetic)",
+      "year": null,
+      "doi": "",
+      "score": 0.0158,
+      "winning_round": "feedback",
+      "facets_covered": [],
+      "graph_edge": null
+    }
+  ],
+  "screening": {
+    "records_ingested_raw": 11,
+    "records_after_dedup": 9,
+    "excluded_by_year_filter": [
+      {
+        "rid": "r0001",
+        "title": "A short history of thin-film photovoltaics",
+        "reason": "year 2018 before 2019"
+      }
+    ],
+    "excluded_count": 1,
+    "below_top_k": 1,
+    "decision_rule": "score ranking; hard year filter only; duplicates merged before ranking"
+  },
+  "deduplication": {
+    "merges": 2,
+    "merge_log": [
+      {
+        "merged_title": "Dual-site molecular passivation of perovskite grain boundaries",
+        "into_title": "Dual-site molecular passivation of perovskite grain boundaries",
+        "reason": "doi",
+        "sources": [
+          "europepmc"
+        ],
+        "completeness_before": 6,
+        "completeness_after": 6
+      },
+      {
+        "merged_title": "Interfacial defect passivation for stable perovskite solar cells",
+        "into_title": "Interfacial defect passivation for stable perovskite solar cells",
+        "reason": "doi",
+        "sources": [
+          "europepmc"
+        ],
+        "completeness_before": 6,
+        "completeness_after": 6
+      }
+    ],
+    "keys": [
+      "DOI (normalised, lower-case)",
+      "title similarity >= 0.93 with year within 1"
+    ],
+    "source_priority": "peer-reviewed metadata sources > local PDFs > free text"
+  },
+  "coverage": {
+    "facets": [
+      {
+        "facet": "在钙钛矿太阳能电池中，界面缺陷钝化（interfacial defect passivation）如何影响器件效率",
+        "terms": [
+          "interfacial",
+          "defect",
+          "passivation",
+          "devic",
+          "optoelectronic devic",
+          "photovoltaic performanc",
+          "efficiency",
+          "power conversion efficiency",
+          "pce",
+          "photovoltaic",
+          "solar cell",
+          "pv"
+        ],
+        "covered": true,
+        "best_rank": 1
+      },
+      {
+        "facet": "长期稳定性",
+        "terms": [
+          "durability",
+          "stability",
+          "long-term stability",
+          "operational stability",
+          "degradation"
+        ],
+        "covered": true,
+        "best_rank": 1
+      }
+    ],
+    "facet_coverage": 1.0,
+    "top_k": 8,
+    "returned": 8,
+    "unique_records_available": 9,
+    "gaps": [],
+    "year_filter": {
+      "from": 2019,
+      "to": 2025
+    }
+  },
+  "limitations": [
+    "Retrieval is confined to the case corpus by design (source-bound case); no live API was queried, so coverage beyond the supplied snapshot is unknown rather than claimed.",
+    "3 of 8 returned records miss at least one of authors/year/venue/DOI; those fields are left empty rather than guessed.",
+    "A year filter was applied (2019..2025).",
+    "reference graph detected at /reference_graph: 4 nodes, 3 edges"
+  ],
+  "metadata_summary": {
+    "complete_rate": 0.625,
+    "doi_coverage": 0.625,
+    "missing_by_field": {
+      "authors": 2,
+      "year": 2,
+      "venue": 2,
+      "doi": 3
+    },
+    "verification": "DOI syntax and cross-source agreement checked; live DOI resolution only when network is available"
+  },
+  "sources_status": [
+    {
+      "source": "crossref",
+      "reachable": false,
+      "attempted": false,
+      "detail": "live mode off",
+      "role": "DOI metadata"
+    },
+    {
+      "source": "europepmc",
+      "reachable": false,
+      "attempted": false,
+      "detail": "live mode off",
+      "role": "life sciences"
+    },
+    {
+      "source": "openalex",
+      "reachable": false,
+      "attempted": false,
+      "detail": "live mode off",
+      "role": "cross-domain"
+    }
+  ],
+  "metrics": {
+    "candidates_returned": 8,
+    "metadata_complete": 5,
+    "metadata_complete_rate": 0.625,
+    "doi_coverage": 0.625,
+    "facet_coverage": 1.0,
+    "query_rounds": 4,
+    "records_ingested": 11,
+    "duplicates_merged": 2,
+    "note": "Descriptive run metrics only; no gold answer set is available to this Skill, so no P@k/R@k is claimed."
+  },
+  "summary": "Case example-perovskite-001: 8 ranked candidate(s) from 9 unique record(s) (11 raw) assembled from 4 file(s). Query plan: 4 rounds, 27 base terms, 13 expanded concepts. Facet coverage 100%; metadata complete for 5/8. Top result: Interfacial defect passivation for stable perovskite solar cells.",
+  "run": {
+    "tool": "litsearch",
+    "version": "1.0.0",
+    "deterministic": true,
+    "python": "stdlib only",
+    "corpus_stats": {
+      "files_scanned": 5,
+      "files_used": 4,
+      "by_kind": {
+        "document": 2,
+        "json": 9
+      },
+      "errors": []
+    }
+  },
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-09",
+      "change": "initial public release"
+    }
+  ],
+  "contract_report": {
+    "contract_pointer": "/output_contract",
+    "declared_fields": [
+      "case_id",
+      "status",
+      "research_question",
+      "query_plan",
+      "ranked_results",
+      "evidence",
+      "uncertainty"
+    ],
+    "filled_from_run_data": [
+      "case_id",
+      "evidence",
+      "query_plan",
+      "ranked_results",
+      "research_question",
+      "status",
+      "uncertainty"
+    ],
+    "unmapped_fields": [],
+    "note": "unmapped fields are emitted as null on purpose; this run has no data for them"
+  }
+}

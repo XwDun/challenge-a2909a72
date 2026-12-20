@@ -1,0 +1,34 @@
+root: C:\Users\phrixa\Desktop\第五期\科研3\bohrium\_dev\case_tmp
+
+[T1] exit 0 status completed n 3
+    1 Graph neural networks for molecular property prediction 10.5555/t1.001 97.7
+    2 Message passing networks for drug discovery 10.5555/t1.002 80.3
+    3 A survey of deep learning in chemistry 10.5555/t1.003 49.3
+   contract keys: ['case_id', 'status', 'results', 'query_plan', 'evidence', 'research_question', 'research_question_pointer', 'criteria']
+   unmapped: []
+   stderr: 
+
+[T2] exit 0 status empty candidates 0
+   uncertainty: ['Retrieval is confined to the case corpus by design (source-bound case); no live API was queried, so coverage beyond the supplied snapshot is unknown rather than claimed.', 'Facet coverage is 0%: at least one sub-question has no clearly matching record.', 'corpus is empty: no bibliographic record could be read from the case files']
+
+[T3] exit 0 status completed n 3
+   novelty_score: None | unmapped: ['novelty_score']
+   first: Retrieval-augmented generation for biomedical question answering 2023
+
+[T4] deterministic: True 66772 bytes
+
+[T5] exit 0 status partial n 1
+    Solid electrolyte interphases in lithium metal batteries | None | pdf
+   errors: []
+
+[T6] exit 0 elapsed 2.67s status completed n 10
+   top: graph neural network study number 1015: methods and applications
+   metrics: {'records_ingested': 1500, 'duplicates_merged': 0, 'query_rounds': 3}
+
+[T7] exit 0 status partial n 2
+   degraded: True | uncertainty: ['The question vocabulary barely overlaps the corpus vocabulary; the ranking falls back to metadata completeness, recency and citation priors. Treat the ordering as low-confidence.', 'Retrieval is confined to the case corpus by design (source-bound case); no live API was queried, so coverage beyond the supplied snapshot is unknown rather than claimed.']
+
+[T8] exit 0 status partial n 2
+   titles: ['Passivation of perovskite solar cells with ammonium salts', 'Stability of perovskite solar cells under damp heat']
+
+done
