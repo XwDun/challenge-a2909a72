@@ -71,7 +71,7 @@
 | `assets/glossary.json` | 155 组中英术语/缩写对照 |
 | `references/`、`examples/` | 方法、接口、运维、评测说明；合成示例（DOI 前缀 10.5555） |
 
-**怎么用。** 两种方式：
+**怎么用。** 安装就是把整个目录复制到 harness 的 skills 目录（例如 `~/.claude/skills/source-bound-literature-retrieval/`，评测环境为 `/skills/weekly-skill/`），不需要装任何依赖。之后有两种用法：
 
 ```bash
 # 1) 有 case.json 的环境（评测、批处理）
@@ -126,6 +126,8 @@ resolved 10/10
 | `evidence/corpus_index.json` | 30,814 B | 语料索引（rid、标题、来源、指针） |
 | `run_manifest.json` | 1,504 B | 输入哈希、耗时（0.2 秒）、计数 |
 
+（`result.json` 与 `run_manifest.json` 里的 `version` 字段是结果 schema 的版本 1.0.0；Skill 包的版本见 `CHANGELOG.md`，当前为 1.5.0。）
+
 **结果长什么样。** `report.md` 里的候选表（前 3 行）：
 
 | # | year | first author | title | venue | DOI | score |
@@ -156,6 +158,17 @@ resolved 10/10
 ```
 
 打开 `materials/openalex_page.json`，按 `/results/23` 取到的就是这条记录；`verify_artifacts.py` 对 10 条逐一做了这个动作，返回 `resolved 10/10`。
+
+**Agent 最后会给用户这样一段话**（数字取自本次运行）：
+
+> 从 100 条记录里筛出 2019–2024 年范围内的 61 条（合并了 12 条跨库重复，排除了 26 条年份不符和 1 条期号封面），最相关的 10 篇如下：
+>
+> 1. Enhanced Thermal Stability of Planar Perovskite Solar Cells Through Triphenylphosphine Interface Passivation — ChemSusChem, 2022, 10.1002/cssc.202102189
+> 2. ITIC-based bulk heterojunction perovskite film boosting the power conversion efficiency and stability of the perovskite solar cell — Solar Energy, 2019, 10.1016/j.solener.2018.12.014
+> 3. Synergistic Passivation of Bulk and Interfacial Defects Improves Efficiency and Stability of Inverted Perovskite Solar Cells — Solar RRL, 2024, 10.1002/solr.202400658
+> ……
+>
+> 每条的依据都在 `report.md` 里：命中了哪些词、在标题还是摘要、引用的原话，以及它在 `materials/` 中的位置（例如第 1 条在 `openalex_page.json` 的 `/results/23`）。这次只在给定的 100 条记录里检索，语料之外的文献没有覆盖。
 
 ![图 1：这个任务从输入到产物经过的步骤](figures/fig1_pipeline.png)
 
@@ -194,7 +207,7 @@ resolved 10/10
 | 带逐字引用 | 0/10 | 10/10 |
 | 与另一份前 10 的重合 | 与 Skill 前 10 只重合 2 条 | — |
 | 独立脚本回查 | — | 10/10 一致 |
-| 运行时间 | < 0.1 秒 | 0.2 秒 |
+| 运行时间（含 Python 启动） | 0.45 秒 | 0.8 秒（脚本内部 0.2 秒） |
 
 ![图 2：同一个任务，裸检索与加载 Skill 的结果对比](figures/fig2_effect.png)
 
@@ -220,7 +233,7 @@ resolved 10/10
 | 原始产物或链接 | 仓库标签 `attempt-154235`；`evaluation/` 含 `attempts.md`、回归测试原始输出、示例结果 | — |
 | 耗时、Token 消耗 | 脚本侧 0.2 秒 / 案例；模型侧 Token 平台未回传 | 未获取 |
 
-v1.5.0 已提交为 Attempt 172726，截至本文写作时仍在排队；出分后补在表下。相对 v1.4.0，v1.5.0 的改动是四类过滤/清洗（期号封面、分句、来源词、重跑自我摄取，见第五节 4–8）和一个 `ask` 入口，命令行接口与 `result.json` 的 schema 未变。参评版本 v1.4.0 的历次提交与得分为：152774（v1.0.0）64.33、153774（v1.1.0）72.67、153848（v1.1.0 + PDF 回退）64.67、153932（v1.2.0）63.67、153990（v1.3.0）72.33、154235（v1.4.0）77.00。其中 153932 与 153990 的功能代码只差一个 `GITHUB_URL.txt`，得分相差 8.66，说明平台得分存在明显的运行期波动，单次分数不宜当作能力刻度。
+v1.5.0 已提交为 Attempt 172726，截至本文写作时仍在排队；出分后补在表下。相对 v1.4.0，v1.5.0 的改动是四类过滤/清洗（期号封面、分句、来源词、重跑自我摄取，见第五节 4–7）、一个跨进程确定性修复（第五节 8）和一个 `ask` 入口，命令行接口与 `result.json` 的 schema 未变。该题历次提交与得分为：152774（v1.0.0）64.33、153774（v1.1.0）72.67、153848（v1.1.0 + PDF 回退）64.67、153932（v1.2.0）63.67、153990（v1.3.0）72.33、154235（v1.4.0）77.00。其中 153932 与 153990 的功能代码只差一个 `GITHUB_URL.txt`，得分相差 8.66，说明平台得分存在明显的运行期波动，单次分数不宜当作能力刻度。
 
 #### 3.2 亮点是什么？
 
@@ -230,7 +243,7 @@ v1.5.0 已提交为 Attempt 172726，截至本文写作时仍在排队；出分�
 
 **第三，把“排除了什么、缺什么”写进结果。** 27 条被排除的记录逐条有原因，3 个子问题逐一标注覆盖情况，语料之外的文献不会假装检索过。一个会给答案、也会说边界的工具，才适合放进科研流程。
 
-**第四，是在真实材料上改出来的。** 用这 100 条真实记录一跑，暴露了四个以前测试没发现的问题：一条期号封面排进了前 10；分句把“请从 Crossref 与 OpenAlex 检索结果中……”当成了子问题；“crossref / openalex / 2019 / 10”混进了查询词；重跑时把上一次的 `result.json` 当成了语料。这些问题都在 v1.5.0 修掉并写进了回归测试。第五节的记录比任何设计说明都更能说明这个方法是怎么变好的。
+**第四，是在真实材料上改出来的。** 用这 100 条真实记录一跑，暴露了五个以前测试没发现的问题：一条期号封面排进了前 10；分句把“请从 Crossref 与 OpenAlex 检索结果中……”当成了子问题；“crossref / openalex / 2019 / 10”混进了查询词；重跑时把上一次的 `result.json` 当成了语料；同样输入两次运行，facet 扩展词的顺序会随进程变化。这些问题都在 v1.5.0 修掉并写进了回归测试。第五节的记录比任何设计说明都更能说明这个方法是怎么变好的。
 
 #### 3.3 遗憾是什么？
 
@@ -290,10 +303,10 @@ v1.5.0 已提交为 Attempt 172726，截至本文写作时仍在排队；出分�
 
 **A. 附件与链接**
 
-- Skill 压缩包：`source-bound-literature-retrieval-v1.5.0.zip`（23 个文件，241,292 字节，含 `SKILL.md`、`scripts/`、`assets/`、`references/`、`examples/`）
+- Skill 压缩包：`source-bound-literature-retrieval-v1.5.0.zip`（23 个文件，解压后 241,292 字节，压缩包 84,914 字节，含 `SKILL.md`、`scripts/`、`assets/`、`references/`、`examples/`）
 - GitHub 仓库：<https://github.com/XwDun/challenge-a2909a72>
   - 平台评测版本：<https://github.com/XwDun/challenge-a2909a72/tree/attempt-154235>
-  - 本次提交版本：`v1.5.0` 标签
+  - 本次提交版本：<https://github.com/XwDun/challenge-a2909a72/tree/v1.5.0>
 - 真实任务：`tasks/perovskite-passivation/`（`task.md`、`case.json`、`materials/`）
 - 运行记录：`runs/perovskite-passivation/`（`skill/` 与 `baseline/`）
 - 复核与对照脚本：`tools/verify_artifacts.py`、`tools/baseline_naive.py`、`tools/fetch_snapshot.mjs`
