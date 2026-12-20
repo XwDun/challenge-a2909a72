@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.4.0 — 2026-12-10
+
+- An unhandled exception during `run` now writes a structured `result.json`
+  (`status: partial`, `case_id`, error summary, traceback) instead of leaving
+  no deliverable behind.
+- Submitted with playground CLI 0.1.61; platform score 77.00 (attempt 154235).
+
+## 1.3.0 — 2026-12-10
+
+- `GITHUB_URL.txt` with the public repository link, as required for the bonus item.
+
+## 1.2.0 — 2026-12-10
+
+- Publisher landing pages (`.html`/`.htm`) are parsed through `citation_*` meta
+  tags; JATS XML articles are mapped to the same record shape.
+- PDF text extraction adds `pdf-text`, `pdftext`, `mutool` and a built-in
+  zlib-stream decoder as further fallbacks.
+
 ## 1.1.0 — 2026-12-10
 
 - `scripts/run_case.py`: zero-argument entry point for harnesses that give the
