@@ -1,5 +1,23 @@
 # Changelog
 
+## 1.5.0 — 2026-12-20
+
+- `litsearch.py ask --question ... --roots DIR [DIR ...] --out DIR`: ad-hoc
+  question over a folder of records or PDFs, no `case.json` required. Same
+  pipeline, same result schema as `run`.
+- Coverage facets no longer treat request wording ("please pick the 10 most
+  relevant papers from the Crossref/OpenAlex results") as a sub-question.
+- Source names, file names and bare numbers are no longer used as query terms.
+- Issue covers and errata (titles ending with an issue marker such as
+  "(Adv. Mater. Interfaces 9/2021)" and without an abstract) are excluded and
+  listed in `screening` with a reason.
+- A case whose output directory sits inside the case tree no longer ingests its
+  own earlier `result.json`: directories carrying a litsearch `run_manifest.json`
+  are treated as output.
+- Repo-only demo: `tasks/perovskite-passivation` (real Crossref + OpenAlex
+  responses), `tools/baseline_naive.py`, `tools/verify_artifacts.py`,
+  `runs/perovskite-passivation/`.
+
 ## 1.4.0 — 2026-12-10
 
 - An unhandled exception during `run` now writes a structured `result.json`

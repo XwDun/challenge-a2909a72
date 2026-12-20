@@ -1,0 +1,46 @@
+﻿== run ==
+case=perovskite-passivation-2019-2024 status=completed candidates=10
+terms=11/15 expansions=6 facets=3 rounds=3
+ 1. 2022 | Enhanced Thermal Stability of Planar Perovskite Solar Cells Through Triphenylphosphine Interfac… | 10.1002/cssc.202102189 | 93.5
+ 2. 2019 | ITIC-based bulk heterojunction perovskite film boosting the power conversion efficiency and sta… | 10.1016/j.solener.2018.12.014 | 92.6
+ 3. 2024 | Synergistic Passivation of Bulk and Interfacial Defects Improves Efficiency and Stability of In… | 10.1002/solr.202400658 | 89.1
+ 4. 2024 | Ligand Assisted Hydrogen Bonding: A Game‐Changer in Lead Passivation and Stability in Perovskit… | 10.1002/anie.202418763 | 68.7
+ 5. 2023 | Double‐Side Passivation of Perovskite Solar Cells for High Performance and Stability | 10.1002/adfm.202307640 | 64.3
+ 6. 2021 | Interfacial defect passivation and stress release by multifunctional KPF6 modification for plan… | 10.1016/j.cej.2021.129375 | 64.3
+ 7. 2022 | Improving the Performance and Stability of Perovskite Solar Cells through Buried Interface Pass… | 10.1021/acsaem.1c03402 | 64.2
+ 8. 2022 | Enhanced Perovskite Solar Cell Stability and Efficiency via Multi‐Functional Quaternary Ammoniu… | 10.1002/admi.202201497 | 60.9
+... 2 more in result.json
+uncertainty: Retrieval is confined to the case corpus by design (source-bound case); no live API was queried, so coverage beyond the supplied snapshot is unknown rather tha…
+status=completed metrics={"candidates_returned": 10, "metadata_complete": 10, "metadata_complete_rate": 1.0, "doi_coverage": 1.0, "facet_coverage": 1.0, "query_rounds": 3, "records_ingested": 100, "duplicates_merged": 12, "note": "Descriptive run metrics only; no gold answer set is available to this Skill, so no P@k/R@k is claimed."}
+
+== verify ==
+ 1 OK  openalex_page.json     /results/23            Enhanced Thermal Stability of Planar Perovskite Solar Cells 
+ 2 OK  crossref_items.json    /message/items/25      ITIC-based bulk heterojunction perovskite film boosting the 
+ 3 OK  crossref_items.json    /message/items/4       Synergistic Passivation of Bulk and Interfacial Defects Impr
+ 4 OK  openalex_page.json     /results/19            Ligand Assisted Hydrogen Bonding: A Game‐Changer in Lead Pas
+ 5 OK  crossref_items.json    /message/items/48      Double‐Side Passivation of Perovskite Solar Cells for High P
+ 6 OK  openalex_page.json     /results/12            Interfacial defect passivation and stress release by multifu
+ 7 OK  openalex_page.json     /results/46            Improving the Performance and Stability of Perovskite Solar 
+ 8 OK  crossref_items.json    /message/items/5       Enhanced Perovskite Solar Cell Stability and Efficiency via 
+ 9 OK  openalex_page.json     /results/38            Dimensionality-Controlled Surface Passivation for Enhancing 
+10 OK  openalex_page.json     /results/39            Enhancing Efficiency and Stability of Hot Casting p–i–n Pero
+resolved 10/10
+
+== baseline ==
+raw records: 100
+literal Chinese keyword hits: 0
+records containing the Chinese terms: 0
+after year filter + keyword rule: 69
+naive top-10 duplicates by DOI: 0
+naive top-10 metadata complete: 10 / 10
+ 1 2023 crossref  10.1002/solr.202300163           Improve Perovskite Solar Cell Stability and Efficiency via Multifuncti
+ 2 2021 crossref  10.1016/j.solmat.2021.111119     Construction of 1D perovskite nanowires by Urotropin passivation towar
+ 3 2024 crossref  10.1002/solr.202400658           Synergistic Passivation of Bulk and Interfacial Defects Improves Effic
+ 4 2022 crossref  10.1002/admi.202201497           Enhanced Perovskite Solar Cell Stability and Efficiency via Multi‐Func
+ 5 2023 crossref  10.1016/j.rio.2023.100461        Improving the efficiency and stability in a MAPbI3 perovskite solar ce
+ 6 2022 crossref  10.1016/j.solmat.2022.112011     Improving the efficiency and stability of perovskite solar cell throug
+ 7 2021 crossref  10.1016/j.solmat.2021.111242     Carboxyl functional group-assisted defects passivation strategy for ef
+ 8 2021 crossref  10.1016/j.solener.2021.10.074    Enhancing the performance and stability of carbon-based CsPbI2Br perov
+ 9 2021 crossref  10.1016/j.matchemphys.2020.123798 Graphene dispersion as a passivation layer for the enhancement of pero
+10 2022 crossref  10.1002/solr.202200487           High Moisture Stability for Enhanced Quality Perovskite Solar Cells In
+stats: {'records': 100, 'literal_zh_hits': 0, 'kept_after_filter': 69, 'top_k': 10, 'duplicate_dois': 0, 'metadata_complete': 10}

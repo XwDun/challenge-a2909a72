@@ -1,0 +1,4349 @@
+{
+  "case_id": "perovskite-passivation-2019-2024",
+  "status": "completed",
+  "research_question": "我在写一篇关于钙钛矿太阳电池界面钝化与长期稳定性的综述，请从随附的 Crossref 与 OpenAlex 检索结果中，找出 2019–2024 年发表、与界面钝化或器件长期稳定性直接相关的论文，给出最相关的 10 篇，按相关性排序，并说明排序依据。",
+  "query_plan": {
+    "base_terms": [
+      "devic",
+      "optoelectronic devic",
+      "heterojunction",
+      "interfac",
+      "interfacial",
+      "degradation",
+      "durability",
+      "long-term stability",
+      "operational stability",
+      "stability",
+      "halide perovskit",
+      "perovskit",
+      "passivat",
+      "passivation",
+      "passivator"
+    ],
+    "matched_base_terms": [
+      "devic",
+      "heterojunction",
+      "interfac",
+      "interfacial",
+      "degradation",
+      "durability",
+      "stability",
+      "perovskit",
+      "passivat",
+      "passivation",
+      "passivator"
+    ],
+    "absent_facets": [],
+    "vocabulary_match_degraded": false,
+    "quoted_phrases": [],
+    "expansion": {
+      "器件": [
+        "devic",
+        "optoelectronic devic"
+      ],
+      "界面": [
+        "heterojunction",
+        "interfac",
+        "interfacial"
+      ],
+      "稳定性": [
+        "degradation",
+        "durability",
+        "long-term stability",
+        "operational stability",
+        "stability"
+      ],
+      "钙钛矿": [
+        "halide perovskit",
+        "perovskit"
+      ],
+      "钝化": [
+        "passivat",
+        "passivation",
+        "passivator"
+      ],
+      "长期稳定性": [
+        "degradation",
+        "durability",
+        "long-term stability",
+        "operational stability",
+        "stability"
+      ]
+    },
+    "facets": [
+      {
+        "text": "钙钛矿太阳电池界面钝化",
+        "terms": [
+          "heterojunction",
+          "interfac",
+          "interfacial",
+          "halide perovskit",
+          "perovskit",
+          "passivat",
+          "passivation",
+          "passivator"
+        ],
+        "matched_terms": [
+          "heterojunction",
+          "interfac",
+          "interfacial",
+          "perovskit",
+          "passivat",
+          "passivation",
+          "passivator"
+        ],
+        "absent": false
+      },
+      {
+        "text": "长期稳定性",
+        "terms": [
+          "degradation",
+          "durability",
+          "long-term stability",
+          "operational stability",
+          "stability"
+        ],
+        "matched_terms": [
+          "degradation",
+          "durability",
+          "stability"
+        ],
+        "absent": false
+      },
+      {
+        "text": "界面钝化或器件长期稳定性",
+        "terms": [
+          "devic",
+          "optoelectronic devic",
+          "heterojunction",
+          "interfac",
+          "interfacial",
+          "degradation",
+          "durability",
+          "long-term stability",
+          "operational stability",
+          "stability",
+          "passivat",
+          "passivation",
+          "passivator"
+        ],
+        "matched_terms": [
+          "devic",
+          "heterojunction",
+          "interfac",
+          "interfacial",
+          "degradation",
+          "durability",
+          "stability",
+          "passivat",
+          "passivation",
+          "passivator"
+        ],
+        "absent": false
+      }
+    ],
+    "rounds": [
+      {
+        "round": 1,
+        "name": "lexical",
+        "terms": [
+          "degradation",
+          "devic",
+          "durability",
+          "heterojunction",
+          "interfac",
+          "interfacial",
+          "passivat",
+          "passivation",
+          "passivator",
+          "perovskit",
+          "stability"
+        ],
+        "term_count": 11,
+        "weighting": {
+          "w_bm25": 0.78,
+          "w_facet": 0.08,
+          "w_title": 0.1,
+          "w_phrase": 0.02,
+          "w_recency": 0.02,
+          "w_cite": 0.0
+        },
+        "note": "question terms only; precision-oriented baseline",
+        "records_scored": 88,
+        "records_nonzero": 88
+      },
+      {
+        "round": 2,
+        "name": "expanded_faceted",
+        "terms": [
+          "degradation",
+          "devic",
+          "durability",
+          "heterojunction",
+          "interfac",
+          "interfacial",
+          "passivat",
+          "passivation",
+          "passivator",
+          "perovskit",
+          "stability"
+        ],
+        "term_count": 11,
+        "weighting": {
+          "w_bm25": 0.55,
+          "w_facet": 0.27,
+          "w_title": 0.1,
+          "w_phrase": 0.04,
+          "w_recency": 0.03,
+          "w_cite": 0.01
+        },
+        "note": "glossary expansion + facet coverage",
+        "records_scored": 88,
+        "records_nonzero": 88
+      },
+      {
+        "round": 3,
+        "name": "feedback",
+        "terms": [
+          "ammonium",
+          "biopolymer",
+          "boost",
+          "bulk",
+          "degradation",
+          "derivativ",
+          "devic",
+          "durability",
+          "enhanc",
+          "heparin",
+          "heterojunction",
+          "interfac",
+          "interfacial",
+          "itic",
+          "passivat",
+          "passivation",
+          "passivator",
+          "perovskit",
+          "phthalocyanin",
+          "sodium",
+          "stability",
+          "sulfonium",
+          "triphenylphosphin"
+        ],
+        "term_count": 23,
+        "weighting": {
+          "w_bm25": 0.55,
+          "w_facet": 0.25,
+          "w_title": 0.1,
+          "w_phrase": 0.04,
+          "w_recency": 0.04,
+          "w_cite": 0.02
+        },
+        "note": "Rocchio-style expansion from top 8 of round 2",
+        "records_scored": 88,
+        "records_nonzero": 88
+      }
+    ],
+    "queries_file": "queries.jsonl"
+  },
+  "ranked_results": [
+    {
+      "rank": 1,
+      "title": "Enhanced Thermal Stability of Planar Perovskite Solar Cells Through Triphenylphosphine Interface Passivation",
+      "authors": [
+        "Mariyappan Thambidurai",
+        "Mohamed I. Omer",
+        "Shini Foo",
+        "Herlina Arianita Dewi",
+        "Nur Fadilah Jamaludin",
+        "Teck Ming Koh",
+        "Xiaohong Tang",
+        "Nripan Mathews",
+        "Cuong Dang"
+      ],
+      "author_string": "Mariyappan Thambidurai, Mohamed I. Omer, Shini Foo, Herlina Arianita Dewi, Nur Fadilah Jamaludin, Teck Ming Koh, Xiaohong Tang, Nripan Mathews, Cuong Dang",
+      "year": 2022,
+      "venue": "ChemSusChem",
+      "doi": "10.1002/cssc.202102189",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "While extensive research has driven the rapid efficiency trajectory noted to date for organic-inorganic perovskite solar cells (PSCs), their thermal stability remains one of the key issues hindering their commercialization. Herein, a significant reduction in surface defects (a precursor to perovskite instability) could be attained by introducing triphenylphosphine (TPP), an effective Lewis base passivator, to the vulnerable perovskite/spiro-OMeTAD interface. Not only did TPP passivation enable a high power conversion efficiency (PCE) of 20.22 % to be achieved, these devices also exhibited superior ambient and thermal stability. Unlike the pristine device, which exhibited a sharp descend to 16 % of its initial PCE on storing in relative humidity of 10 %, at 85 °C for more than 720 h, the TPP-passivated devices retained 71 % of its initial PCE. Hence, this study presents a facile yet ex...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/23",
+        "native_id": "https://openalex.org/W4220946023",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/23",
+            "id": "https://openalex.org/W4220946023"
+          }
+        ]
+      },
+      "score": 0.9348,
+      "score_0_100": 93.5,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "interface",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation",
+          "passivator"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "interface": [
+            "title",
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivated": [
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ],
+          "passivator": [
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.364,
+        "exact_phrase_in_text": false,
+        "quote": "Enhanced Thermal Stability of Planar Perovskite Solar Cells Through Triphenylphosphine Interface Passivation",
+        "winning_round": "lexical",
+        "score_components": {
+          "combined": 0.9348,
+          "lexical": 0.9348,
+          "expanded": 0.9104,
+          "feedback": 0.7342
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "ITIC-based bulk heterojunction perovskite film boosting the power conversion efficiency and stability of the perovskite solar cell",
+      "authors": [
+        "Ranbir Singh",
+        "Vivek Kumar Shukla"
+      ],
+      "author_string": "Ranbir Singh, Vivek Kumar Shukla",
+      "year": 2019,
+      "venue": "Solar Energy",
+      "doi": "10.1016/j.solener.2018.12.014",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1016/j.solener.2018.12.014",
+      "abstract": "",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/25",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/25",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.9258,
+      "score_0_100": 92.6,
+      "relevance_evidence": {
+        "matched_terms": [
+          "heterojunction",
+          "stability",
+          "perovskite"
+        ],
+        "matched_in_fields": {
+          "heterojunction": [
+            "title"
+          ],
+          "stability": [
+            "title"
+          ],
+          "perovskite": [
+            "title"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "ITIC-based bulk heterojunction perovskite film boosting the power conversion efficiency and stability of the perovskite solar cell",
+        "winning_round": "lexical",
+        "score_components": {
+          "combined": 0.9258,
+          "lexical": 0.9258,
+          "expanded": 0.8986,
+          "feedback": 0.8542
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Synergistic Passivation of Bulk and Interfacial Defects Improves Efficiency and Stability of Inverted Perovskite Solar Cells",
+      "authors": [
+        "Saikiran S. Khamgaonkar",
+        "Anny Leudjo Taka",
+        "Vivek Maheshwari"
+      ],
+      "author_string": "Saikiran S. Khamgaonkar, Anny Leudjo Taka, Vivek Maheshwari",
+      "year": 2024,
+      "venue": "Solar RRL",
+      "doi": "10.1002/solr.202400658",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1002/solr.202400658",
+      "abstract": "Defects both in bulk and at the interfaces serve as charge trapping sites for nonradiative recombination and as ion migration pathways, resulting in degradation of perovskite solar cell efficiency and stability. In this work, a strategy for simultaneous passivation of both bulk and interfacial defects is reported. For bulk passivation polystyrene (PS) is used as an additive in the perovskite precursor which reduces the structural defects by forming larger defect‐free grains. While the F‐PEAI cation is used to passivate the interfacial defects, present at both perovskite HTL/ETL interfaces. Furthermore, by conducting control measurements with just bulk modification (PS), just interface modification (F‐PEAI), and a combination of both, the role of individual defect passivation strategies is decoupled. As a result of simultaneous bulk as well as interfacial passivation, the modified pero...",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/4",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/4",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.8907,
+      "score_0_100": 89.1,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interface",
+          "interfacial",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "interface": [
+            "abstract"
+          ],
+          "interfacial": [
+            "title",
+            "abstract"
+          ],
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.364,
+        "exact_phrase_in_text": false,
+        "quote": "Synergistic Passivation of Bulk and Interfacial Defects Improves Efficiency and Stability of Inverted Perovskite Solar Cells",
+        "winning_round": "lexical",
+        "score_components": {
+          "combined": 0.8907,
+          "lexical": 0.8907,
+          "expanded": 0.88,
+          "feedback": 0.6567
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Ligand Assisted Hydrogen Bonding: A Game‐Changer in Lead Passivation and Stability in Perovskite Solar Cells",
+      "authors": [
+        "Rida Ahmed",
+        "Sajid Ur Rehman",
+        "Zhiliang Chen",
+        "Feihong Ye",
+        "Xingang Ren"
+      ],
+      "author_string": "Rida Ahmed, Sajid Ur Rehman, Zhiliang Chen, Feihong Ye, Xingang Ren",
+      "year": 2024,
+      "venue": "Angewandte Chemie International Edition",
+      "doi": "10.1002/anie.202418763",
+      "pmid": "",
+      "type": "review",
+      "url": "",
+      "abstract": "Lead halide perovskite solar cells (PSCs) have demonstrated power conversion efficiencies comparable to silicon-based solar cells, yet their instability under environmental stressors, such as humidity, heat, and light, remains a significant barrier to commercialization. A primary cause of this instability is the uncoordinated lead ions (Pb2+), which accelerates the degradation of PSCs and pose environmental concerns due to potential lead leakage. Recently, the introduction of ligands into PSCs has shown promise in mitigating lead toxicity through effective passivation, primarily by forming hydrogen bonds (H-bonds) between functional groups of the ligands and the perovskite structure. In this minireview, we explore the critical role of H-bonds in stabilizing PSCs by enhancing the structural integrity of the perovskite layer and reducing lead leakage. Furthermore, we discuss the contrib...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/19",
+        "native_id": "https://openalex.org/W4403843987",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/19",
+            "id": "https://openalex.org/W4403843987"
+          }
+        ]
+      },
+      "score": 0.6873,
+      "score_0_100": 68.7,
+      "relevance_evidence": {
+        "matched_terms": [
+          "degradation",
+          "durability",
+          "stability",
+          "perovskite",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "degradation": [
+            "abstract"
+          ],
+          "durability": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Ligand Assisted Hydrogen Bonding: A Game‐Changer in Lead Passivation and Stability in Perovskite Solar Cells",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6873,
+          "lexical": 0.6187,
+          "expanded": 0.6873,
+          "feedback": 0.5189
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Double‐Side Passivation of Perovskite Solar Cells for High Performance and Stability",
+      "authors": [
+        "Beomsoo Kim",
+        "Bumjin Gil",
+        "Seokjoo Ryu",
+        "Jinhyun Kim",
+        "Byungwoo Park"
+      ],
+      "author_string": "Beomsoo Kim, Bumjin Gil, Seokjoo Ryu, Jinhyun Kim, Byungwoo Park",
+      "year": 2023,
+      "venue": "Advanced Functional Materials",
+      "doi": "10.1002/adfm.202307640",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1002/adfm.202307640",
+      "abstract": "Abstract Perovskite solar cells (PSCs) are in the spotlight as promising renewable energy devices by their appealing properties. However, they face challenges both in power conversion efficiency (PCE) and long‐term stability. The presence of surface defects in the PSCs is a significant obstacle to achieving both high efficiency and stability, as these defects cause nonradiative recombination and degradation. Herein, a novel double‐side surface passivation method using phenyltrimethylammonium iodide (PTMAI) salt is applied to remove electronic defects effectively. Furthermore, double‐side passivation with PTMAI contributes to the enhancement of the perovskite crystallinity with the relaxed non‐uniform distribution of local strains. Finally, the efficiency of PSC is significantly improved by double‐side passivation with PTMAI, achieving a PCE of 21.87%. Furthermore, the passivated cell...",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/48",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/48",
+            "id": ""
+          },
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/10",
+            "id": "https://openalex.org/W4386646928"
+          }
+        ]
+      },
+      "score": 0.6434,
+      "score_0_100": 64.3,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivated": [
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Double‐Side Passivation of Perovskite Solar Cells for High Performance and Stability",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6434,
+          "lexical": 0.5586,
+          "expanded": 0.6434,
+          "feedback": 0.4968
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 2,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Interfacial defect passivation and stress release by multifunctional KPF6 modification for planar perovskite solar cells with enhanced efficiency and stability",
+      "authors": [
+        "Hua̅n Bì",
+        "Baibai Liu",
+        "Dongmei He",
+        "Le Bai",
+        "Wenqi Wang",
+        "Zhigang Zang",
+        "Jiangzhao Chen"
+      ],
+      "author_string": "Hua̅n Bì, Baibai Liu, Dongmei He, Le Bai, Wenqi Wang, Zhigang Zang, Jiangzhao Chen",
+      "year": 2021,
+      "venue": "Chemical Engineering Journal",
+      "doi": "10.1016/j.cej.2021.129375",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/12",
+        "native_id": "https://openalex.org/W3136324095",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/12",
+            "id": "https://openalex.org/W3136324095"
+          }
+        ]
+      },
+      "score": 0.6426,
+      "score_0_100": 64.3,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "stability",
+          "perovskite",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "title"
+          ],
+          "stability": [
+            "title"
+          ],
+          "perovskite": [
+            "title"
+          ],
+          "passivation": [
+            "title"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.364,
+        "exact_phrase_in_text": false,
+        "quote": "Interfacial defect passivation and stress release by multifunctional KPF6 modification for planar perovskite solar cells with enhanced efficiency and stability",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6426,
+          "lexical": 0.5524,
+          "expanded": 0.6426,
+          "feedback": 0.5109
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Improving the Performance and Stability of Perovskite Solar Cells through Buried Interface Passivation Using Potassium Hydroxide",
+      "authors": [
+        "Jiuyao Du",
+        "Jifeng Yuan",
+        "Hui Wang",
+        "Fei Huang",
+        "Jianjun Tian"
+      ],
+      "author_string": "Jiuyao Du, Jifeng Yuan, Hui Wang, Fei Huang, Jianjun Tian",
+      "year": 2022,
+      "venue": "ACS Applied Energy Materials",
+      "doi": "10.1021/acsaem.1c03402",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "Charge carrier recombination caused by the buried interface defects in perovskite solar cells is widely accepted as a challenge that seriously degrades device performance and stability. Herein, we devise a facile method to passivate the buried titanium dioxide (TiO 2 )/perovskite interface using potassium hydroxide (KOH) through a wet chemical process. OH – and K + can coordinate with the undercoordinated Ti and O on the TiO 2 surface, respectively. Meanwhile, due to the strong interaction between K + and Br –, Br – in the MAPbI 2.85 Br 0.15 perovskite would be attracted and thus migrate toward the TiO 2 /perovskite interface during the formation process. Hence, KOH can not only passivate the interface but also effectively glue the TiO 2 electron transfer layer and the perovskite layer together to generate a tightly integrated interface, which effectively reduces interface defects. Mo...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/46",
+        "native_id": "https://openalex.org/W4211111665",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/46",
+            "id": "https://openalex.org/W4211111665"
+          }
+        ]
+      },
+      "score": 0.6421,
+      "score_0_100": 64.2,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "interface",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "interface": [
+            "title",
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.364,
+        "exact_phrase_in_text": false,
+        "quote": "Improving the Performance and Stability of Perovskite Solar Cells through Buried Interface Passivation Using Potassium Hydroxide",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6421,
+          "lexical": 0.5536,
+          "expanded": 0.6421,
+          "feedback": 0.4903
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Enhanced Perovskite Solar Cell Stability and Efficiency via Multi‐Functional Quaternary Ammonium Bromide Passivation",
+      "authors": [
+        "Yunjuan Niu",
+        "Dingchao He",
+        "Xianxi Zhang",
+        "Linhua Hu",
+        "Yang Huang"
+      ],
+      "author_string": "Yunjuan Niu, Dingchao He, Xianxi Zhang, Linhua Hu, Yang Huang",
+      "year": 2022,
+      "venue": "Advanced Materials Interfaces",
+      "doi": "10.1002/admi.202201497",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1002/admi.202201497",
+      "abstract": "Abstract The Achilles heel of the perovskite solar cells (PSCs) is the long‐term stability under working condition which restricts the commercialization. There are many causes for the poor stability including intrinsic defects in perovskite and humidity‐induced degradation. This work systematically investigates the synergistic working mechanism of defect passivation and humidity erosion protection on organic‐inorganic metal‐halide perovskite with benzyldodecyldimethylammonium bromide (BDDAB). The functionalized parts of halogen anions (Br − ) can simultaneously passivate defects and improve the resistance of the humidity erosion by repairing [PbI 6 ] 4− octahedron defects as well as providing hydrophobicity. Moreover, the benzene ring in BDDAB tends to form π–π stacking with the benzene ring in the hole transport layer, which increases the intermolecular interaction. Thus, the highest...",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/5",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/5",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.6086,
+      "score_0_100": 60.9,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interface",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Enhanced Perovskite Solar Cell Stability and Efficiency via Multi‐Functional Quaternary Ammonium Bromide Passivation",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6086,
+          "lexical": 0.5119,
+          "expanded": 0.6086,
+          "feedback": 0.5586
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Dimensionality-Controlled Surface Passivation for Enhancing Performance and Stability of Perovskite Solar Cells via Triethylenetetramine Vapor",
+      "authors": [
+        "Disheng Yao",
+        "Xin Mao",
+        "Xiaoxiang Wang",
+        "Yang Yang",
+        "Ngoc Duy Pham",
+        "Aijun Du",
+        "Peng Chen",
+        "Lianzhou Wang",
+        "Gregory J. Wilson",
+        "Hongxia Wang"
+      ],
+      "author_string": "Disheng Yao, Xin Mao, Xiaoxiang Wang, Yang Yang, Ngoc Duy Pham, Aijun Du, Peng Chen, Lianzhou Wang, Gregory J. Wilson, Hongxia Wang",
+      "year": 2020,
+      "venue": "ACS Applied Materials & Interfaces",
+      "doi": "10.1021/acsami.9b19908",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "Perovskite solar cells (PSCs) have achieved unprecedented progress in terms of enhancement of power conversion efficiency (PCE). Nevertheless, device stability is still an obstacle to the commercialization of this emerging photovoltaic technology. Though strategies such as compositional management and ligand engineering have been reported to tackle this critical issue, these methods often have drawbacks such as compromised device performance. Herein, we propose an approach combining material dimensionality control and interfacial passivation by a post-device treatment via triethylenetetramine (TETA) vapor to enhance both efficiency and stability of Cs0.05FA0.79MA0.16PbI2.5Br0.5-based PSCs. Results of X-ray diffraction and scanning electron microscopy show the formation of low-dimensional perovskites at the interface between the perovskite film and the hole transporting layer after the...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/38",
+        "native_id": "https://openalex.org/W2999400559",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/38",
+            "id": "https://openalex.org/W2999400559"
+          }
+        ]
+      },
+      "score": 0.6086,
+      "score_0_100": 60.9,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "interface",
+          "interfacial",
+          "stability",
+          "perovskite",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "interface": [
+            "abstract"
+          ],
+          "interfacial": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Dimensionality-Controlled Surface Passivation for Enhancing Performance and Stability of Perovskite Solar Cells via Triethylenetetramine Vapor",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6086,
+          "lexical": 0.5112,
+          "expanded": 0.6086,
+          "feedback": 0.4843
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Enhancing Efficiency and Stability of Hot Casting p–i–n Perovskite Solar Cell via Dipolar Ion Passivation",
+      "authors": [
+        "Kai‐Chi Hsiao",
+        "Meng‐Huan Jao",
+        "Bo‐Ting Li",
+        "Ting‐Han Lin",
+        "Stan Hsueh-Chung Liao",
+        "Ming‐Chung Wu",
+        "Wei‐Fang Su"
+      ],
+      "author_string": "Kai‐Chi Hsiao, Meng‐Huan Jao, Bo‐Ting Li, Ting‐Han Lin, Stan Hsueh-Chung Liao, Ming‐Chung Wu, Wei‐Fang Su",
+      "year": 2019,
+      "venue": "ACS Applied Energy Materials",
+      "doi": "10.1021/acsaem.9b00486",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "Anionic and cationic defects are considered as one of the crucial factors that affect carrier transport property and degradation of perovskite photovoltaic materials. Herein, we demonstrate a simple passivation of hot casted perovskite film in air by a dipolar ion, 2-thiophene ethylammonium chloride (TEACl), showing enhanced power conversion efficiency (PCE) of solar cell from 15.44% to 18.84% with increased open circuit voltage ( V oc ) by 50 mV. The dipolar ion of TEACl can simultaneously passivate both cationic and anionic defects. Space charge limited current model, Urbach energy analysis, and photoluminescence spectroscopy were conducted and revealed that the defects passivated by TEACl reduced the defects density of perovskite films, nonradiative recombination, and electronic disorder. In addition, the device with TEACl passivation exhibited outstanding stability of power output...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/39",
+        "native_id": "https://openalex.org/W2954389124",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/39",
+            "id": "https://openalex.org/W2954389124"
+          }
+        ]
+      },
+      "score": 0.5943,
+      "score_0_100": 59.4,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivated": [
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Enhancing Efficiency and Stability of Hot Casting p–i–n Perovskite Solar Cell via Dipolar Ion Passivation",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.5943,
+          "lexical": 0.4905,
+          "expanded": 0.5943,
+          "feedback": 0.4781
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    }
+  ],
+  "evidence": {
+    "queries_file": "queries.jsonl",
+    "records_file": "evidence/records.jsonl",
+    "screening_file": "evidence/screening.csv",
+    "per_record": "each candidate carries source_locator + relevance_evidence + quote",
+    "reproduce": "python3 scripts/litsearch.py run --case /input/case.json --out /app/output"
+  },
+  "uncertainty": [
+    "Retrieval is confined to the case corpus by design (source-bound case); no live API was queried, so coverage beyond the supplied snapshot is unknown rather than claimed.",
+    "A year filter was applied (2019..2024)."
+  ],
+  "research_question_pointer": "/question",
+  "criteria": {
+    "inclusion": [
+      "record has a title and at least one bibliographic field (authors, year, venue, DOI or abstract)",
+      "record matches at least one facet of the research question",
+      "record year falls inside the requested window when one is stated"
+    ],
+    "exclusion": [
+      "duplicate identity already represented by a more complete record",
+      "year outside the requested window",
+      "no match to any facet term (kept in the ranking tail, not in the top-k)"
+    ],
+    "ranking": "BM25F over title/keywords/abstract/venue/fulltext, plus facet coverage, title term coverage, recency, citation and metadata-completeness priors"
+  },
+  "confidence": {
+    "level": "high",
+    "basis": "facet coverage 100%; metadata complete 10/10; corpus 88 records",
+    "calibrated": false,
+    "note": "heuristic self-assessment, not a statistical confidence interval"
+  },
+  "scope": {
+    "constraints": {
+      "year_from": 2019,
+      "year_to": 2024,
+      "top_k": 10
+    },
+    "year_filter": {
+      "from": 2019,
+      "to": 2024
+    },
+    "corpus_files": [
+      "materials\\crossref_items.json",
+      "materials\\openalex_page.json"
+    ],
+    "corpus_records": 88,
+    "assumption": "the case corpus is the retrieval universe; no record is cited unless it appears there or was returned live"
+  },
+  "case_context": {},
+  "candidates": [
+    {
+      "rank": 1,
+      "title": "Enhanced Thermal Stability of Planar Perovskite Solar Cells Through Triphenylphosphine Interface Passivation",
+      "authors": [
+        "Mariyappan Thambidurai",
+        "Mohamed I. Omer",
+        "Shini Foo",
+        "Herlina Arianita Dewi",
+        "Nur Fadilah Jamaludin",
+        "Teck Ming Koh",
+        "Xiaohong Tang",
+        "Nripan Mathews",
+        "Cuong Dang"
+      ],
+      "author_string": "Mariyappan Thambidurai, Mohamed I. Omer, Shini Foo, Herlina Arianita Dewi, Nur Fadilah Jamaludin, Teck Ming Koh, Xiaohong Tang, Nripan Mathews, Cuong Dang",
+      "year": 2022,
+      "venue": "ChemSusChem",
+      "doi": "10.1002/cssc.202102189",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "While extensive research has driven the rapid efficiency trajectory noted to date for organic-inorganic perovskite solar cells (PSCs), their thermal stability remains one of the key issues hindering their commercialization. Herein, a significant reduction in surface defects (a precursor to perovskite instability) could be attained by introducing triphenylphosphine (TPP), an effective Lewis base passivator, to the vulnerable perovskite/spiro-OMeTAD interface. Not only did TPP passivation enable a high power conversion efficiency (PCE) of 20.22 % to be achieved, these devices also exhibited superior ambient and thermal stability. Unlike the pristine device, which exhibited a sharp descend to 16 % of its initial PCE on storing in relative humidity of 10 %, at 85 °C for more than 720 h, the TPP-passivated devices retained 71 % of its initial PCE. Hence, this study presents a facile yet ex...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/23",
+        "native_id": "https://openalex.org/W4220946023",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/23",
+            "id": "https://openalex.org/W4220946023"
+          }
+        ]
+      },
+      "score": 0.9348,
+      "score_0_100": 93.5,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "interface",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation",
+          "passivator"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "interface": [
+            "title",
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivated": [
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ],
+          "passivator": [
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.364,
+        "exact_phrase_in_text": false,
+        "quote": "Enhanced Thermal Stability of Planar Perovskite Solar Cells Through Triphenylphosphine Interface Passivation",
+        "winning_round": "lexical",
+        "score_components": {
+          "combined": 0.9348,
+          "lexical": 0.9348,
+          "expanded": 0.9104,
+          "feedback": 0.7342
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "ITIC-based bulk heterojunction perovskite film boosting the power conversion efficiency and stability of the perovskite solar cell",
+      "authors": [
+        "Ranbir Singh",
+        "Vivek Kumar Shukla"
+      ],
+      "author_string": "Ranbir Singh, Vivek Kumar Shukla",
+      "year": 2019,
+      "venue": "Solar Energy",
+      "doi": "10.1016/j.solener.2018.12.014",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1016/j.solener.2018.12.014",
+      "abstract": "",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/25",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/25",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.9258,
+      "score_0_100": 92.6,
+      "relevance_evidence": {
+        "matched_terms": [
+          "heterojunction",
+          "stability",
+          "perovskite"
+        ],
+        "matched_in_fields": {
+          "heterojunction": [
+            "title"
+          ],
+          "stability": [
+            "title"
+          ],
+          "perovskite": [
+            "title"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "ITIC-based bulk heterojunction perovskite film boosting the power conversion efficiency and stability of the perovskite solar cell",
+        "winning_round": "lexical",
+        "score_components": {
+          "combined": 0.9258,
+          "lexical": 0.9258,
+          "expanded": 0.8986,
+          "feedback": 0.8542
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Synergistic Passivation of Bulk and Interfacial Defects Improves Efficiency and Stability of Inverted Perovskite Solar Cells",
+      "authors": [
+        "Saikiran S. Khamgaonkar",
+        "Anny Leudjo Taka",
+        "Vivek Maheshwari"
+      ],
+      "author_string": "Saikiran S. Khamgaonkar, Anny Leudjo Taka, Vivek Maheshwari",
+      "year": 2024,
+      "venue": "Solar RRL",
+      "doi": "10.1002/solr.202400658",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1002/solr.202400658",
+      "abstract": "Defects both in bulk and at the interfaces serve as charge trapping sites for nonradiative recombination and as ion migration pathways, resulting in degradation of perovskite solar cell efficiency and stability. In this work, a strategy for simultaneous passivation of both bulk and interfacial defects is reported. For bulk passivation polystyrene (PS) is used as an additive in the perovskite precursor which reduces the structural defects by forming larger defect‐free grains. While the F‐PEAI cation is used to passivate the interfacial defects, present at both perovskite HTL/ETL interfaces. Furthermore, by conducting control measurements with just bulk modification (PS), just interface modification (F‐PEAI), and a combination of both, the role of individual defect passivation strategies is decoupled. As a result of simultaneous bulk as well as interfacial passivation, the modified pero...",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/4",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/4",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.8907,
+      "score_0_100": 89.1,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interface",
+          "interfacial",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "interface": [
+            "abstract"
+          ],
+          "interfacial": [
+            "title",
+            "abstract"
+          ],
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.364,
+        "exact_phrase_in_text": false,
+        "quote": "Synergistic Passivation of Bulk and Interfacial Defects Improves Efficiency and Stability of Inverted Perovskite Solar Cells",
+        "winning_round": "lexical",
+        "score_components": {
+          "combined": 0.8907,
+          "lexical": 0.8907,
+          "expanded": 0.88,
+          "feedback": 0.6567
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Ligand Assisted Hydrogen Bonding: A Game‐Changer in Lead Passivation and Stability in Perovskite Solar Cells",
+      "authors": [
+        "Rida Ahmed",
+        "Sajid Ur Rehman",
+        "Zhiliang Chen",
+        "Feihong Ye",
+        "Xingang Ren"
+      ],
+      "author_string": "Rida Ahmed, Sajid Ur Rehman, Zhiliang Chen, Feihong Ye, Xingang Ren",
+      "year": 2024,
+      "venue": "Angewandte Chemie International Edition",
+      "doi": "10.1002/anie.202418763",
+      "pmid": "",
+      "type": "review",
+      "url": "",
+      "abstract": "Lead halide perovskite solar cells (PSCs) have demonstrated power conversion efficiencies comparable to silicon-based solar cells, yet their instability under environmental stressors, such as humidity, heat, and light, remains a significant barrier to commercialization. A primary cause of this instability is the uncoordinated lead ions (Pb2+), which accelerates the degradation of PSCs and pose environmental concerns due to potential lead leakage. Recently, the introduction of ligands into PSCs has shown promise in mitigating lead toxicity through effective passivation, primarily by forming hydrogen bonds (H-bonds) between functional groups of the ligands and the perovskite structure. In this minireview, we explore the critical role of H-bonds in stabilizing PSCs by enhancing the structural integrity of the perovskite layer and reducing lead leakage. Furthermore, we discuss the contrib...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/19",
+        "native_id": "https://openalex.org/W4403843987",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/19",
+            "id": "https://openalex.org/W4403843987"
+          }
+        ]
+      },
+      "score": 0.6873,
+      "score_0_100": 68.7,
+      "relevance_evidence": {
+        "matched_terms": [
+          "degradation",
+          "durability",
+          "stability",
+          "perovskite",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "degradation": [
+            "abstract"
+          ],
+          "durability": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Ligand Assisted Hydrogen Bonding: A Game‐Changer in Lead Passivation and Stability in Perovskite Solar Cells",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6873,
+          "lexical": 0.6187,
+          "expanded": 0.6873,
+          "feedback": 0.5189
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Double‐Side Passivation of Perovskite Solar Cells for High Performance and Stability",
+      "authors": [
+        "Beomsoo Kim",
+        "Bumjin Gil",
+        "Seokjoo Ryu",
+        "Jinhyun Kim",
+        "Byungwoo Park"
+      ],
+      "author_string": "Beomsoo Kim, Bumjin Gil, Seokjoo Ryu, Jinhyun Kim, Byungwoo Park",
+      "year": 2023,
+      "venue": "Advanced Functional Materials",
+      "doi": "10.1002/adfm.202307640",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1002/adfm.202307640",
+      "abstract": "Abstract Perovskite solar cells (PSCs) are in the spotlight as promising renewable energy devices by their appealing properties. However, they face challenges both in power conversion efficiency (PCE) and long‐term stability. The presence of surface defects in the PSCs is a significant obstacle to achieving both high efficiency and stability, as these defects cause nonradiative recombination and degradation. Herein, a novel double‐side surface passivation method using phenyltrimethylammonium iodide (PTMAI) salt is applied to remove electronic defects effectively. Furthermore, double‐side passivation with PTMAI contributes to the enhancement of the perovskite crystallinity with the relaxed non‐uniform distribution of local strains. Finally, the efficiency of PSC is significantly improved by double‐side passivation with PTMAI, achieving a PCE of 21.87%. Furthermore, the passivated cell...",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/48",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/48",
+            "id": ""
+          },
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/10",
+            "id": "https://openalex.org/W4386646928"
+          }
+        ]
+      },
+      "score": 0.6434,
+      "score_0_100": 64.3,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivated": [
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Double‐Side Passivation of Perovskite Solar Cells for High Performance and Stability",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6434,
+          "lexical": 0.5586,
+          "expanded": 0.6434,
+          "feedback": 0.4968
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 2,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Interfacial defect passivation and stress release by multifunctional KPF6 modification for planar perovskite solar cells with enhanced efficiency and stability",
+      "authors": [
+        "Hua̅n Bì",
+        "Baibai Liu",
+        "Dongmei He",
+        "Le Bai",
+        "Wenqi Wang",
+        "Zhigang Zang",
+        "Jiangzhao Chen"
+      ],
+      "author_string": "Hua̅n Bì, Baibai Liu, Dongmei He, Le Bai, Wenqi Wang, Zhigang Zang, Jiangzhao Chen",
+      "year": 2021,
+      "venue": "Chemical Engineering Journal",
+      "doi": "10.1016/j.cej.2021.129375",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/12",
+        "native_id": "https://openalex.org/W3136324095",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/12",
+            "id": "https://openalex.org/W3136324095"
+          }
+        ]
+      },
+      "score": 0.6426,
+      "score_0_100": 64.3,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "stability",
+          "perovskite",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "title"
+          ],
+          "stability": [
+            "title"
+          ],
+          "perovskite": [
+            "title"
+          ],
+          "passivation": [
+            "title"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.364,
+        "exact_phrase_in_text": false,
+        "quote": "Interfacial defect passivation and stress release by multifunctional KPF6 modification for planar perovskite solar cells with enhanced efficiency and stability",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6426,
+          "lexical": 0.5524,
+          "expanded": 0.6426,
+          "feedback": 0.5109
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Improving the Performance and Stability of Perovskite Solar Cells through Buried Interface Passivation Using Potassium Hydroxide",
+      "authors": [
+        "Jiuyao Du",
+        "Jifeng Yuan",
+        "Hui Wang",
+        "Fei Huang",
+        "Jianjun Tian"
+      ],
+      "author_string": "Jiuyao Du, Jifeng Yuan, Hui Wang, Fei Huang, Jianjun Tian",
+      "year": 2022,
+      "venue": "ACS Applied Energy Materials",
+      "doi": "10.1021/acsaem.1c03402",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "Charge carrier recombination caused by the buried interface defects in perovskite solar cells is widely accepted as a challenge that seriously degrades device performance and stability. Herein, we devise a facile method to passivate the buried titanium dioxide (TiO 2 )/perovskite interface using potassium hydroxide (KOH) through a wet chemical process. OH – and K + can coordinate with the undercoordinated Ti and O on the TiO 2 surface, respectively. Meanwhile, due to the strong interaction between K + and Br –, Br – in the MAPbI 2.85 Br 0.15 perovskite would be attracted and thus migrate toward the TiO 2 /perovskite interface during the formation process. Hence, KOH can not only passivate the interface but also effectively glue the TiO 2 electron transfer layer and the perovskite layer together to generate a tightly integrated interface, which effectively reduces interface defects. Mo...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/46",
+        "native_id": "https://openalex.org/W4211111665",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/46",
+            "id": "https://openalex.org/W4211111665"
+          }
+        ]
+      },
+      "score": 0.6421,
+      "score_0_100": 64.2,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "interface",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "interface": [
+            "title",
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.364,
+        "exact_phrase_in_text": false,
+        "quote": "Improving the Performance and Stability of Perovskite Solar Cells through Buried Interface Passivation Using Potassium Hydroxide",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6421,
+          "lexical": 0.5536,
+          "expanded": 0.6421,
+          "feedback": 0.4903
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Enhanced Perovskite Solar Cell Stability and Efficiency via Multi‐Functional Quaternary Ammonium Bromide Passivation",
+      "authors": [
+        "Yunjuan Niu",
+        "Dingchao He",
+        "Xianxi Zhang",
+        "Linhua Hu",
+        "Yang Huang"
+      ],
+      "author_string": "Yunjuan Niu, Dingchao He, Xianxi Zhang, Linhua Hu, Yang Huang",
+      "year": 2022,
+      "venue": "Advanced Materials Interfaces",
+      "doi": "10.1002/admi.202201497",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1002/admi.202201497",
+      "abstract": "Abstract The Achilles heel of the perovskite solar cells (PSCs) is the long‐term stability under working condition which restricts the commercialization. There are many causes for the poor stability including intrinsic defects in perovskite and humidity‐induced degradation. This work systematically investigates the synergistic working mechanism of defect passivation and humidity erosion protection on organic‐inorganic metal‐halide perovskite with benzyldodecyldimethylammonium bromide (BDDAB). The functionalized parts of halogen anions (Br − ) can simultaneously passivate defects and improve the resistance of the humidity erosion by repairing [PbI 6 ] 4− octahedron defects as well as providing hydrophobicity. Moreover, the benzene ring in BDDAB tends to form π–π stacking with the benzene ring in the hole transport layer, which increases the intermolecular interaction. Thus, the highest...",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/5",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/5",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.6086,
+      "score_0_100": 60.9,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interface",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Enhanced Perovskite Solar Cell Stability and Efficiency via Multi‐Functional Quaternary Ammonium Bromide Passivation",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6086,
+          "lexical": 0.5119,
+          "expanded": 0.6086,
+          "feedback": 0.5586
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Dimensionality-Controlled Surface Passivation for Enhancing Performance and Stability of Perovskite Solar Cells via Triethylenetetramine Vapor",
+      "authors": [
+        "Disheng Yao",
+        "Xin Mao",
+        "Xiaoxiang Wang",
+        "Yang Yang",
+        "Ngoc Duy Pham",
+        "Aijun Du",
+        "Peng Chen",
+        "Lianzhou Wang",
+        "Gregory J. Wilson",
+        "Hongxia Wang"
+      ],
+      "author_string": "Disheng Yao, Xin Mao, Xiaoxiang Wang, Yang Yang, Ngoc Duy Pham, Aijun Du, Peng Chen, Lianzhou Wang, Gregory J. Wilson, Hongxia Wang",
+      "year": 2020,
+      "venue": "ACS Applied Materials & Interfaces",
+      "doi": "10.1021/acsami.9b19908",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "Perovskite solar cells (PSCs) have achieved unprecedented progress in terms of enhancement of power conversion efficiency (PCE). Nevertheless, device stability is still an obstacle to the commercialization of this emerging photovoltaic technology. Though strategies such as compositional management and ligand engineering have been reported to tackle this critical issue, these methods often have drawbacks such as compromised device performance. Herein, we propose an approach combining material dimensionality control and interfacial passivation by a post-device treatment via triethylenetetramine (TETA) vapor to enhance both efficiency and stability of Cs0.05FA0.79MA0.16PbI2.5Br0.5-based PSCs. Results of X-ray diffraction and scanning electron microscopy show the formation of low-dimensional perovskites at the interface between the perovskite film and the hole transporting layer after the...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/38",
+        "native_id": "https://openalex.org/W2999400559",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/38",
+            "id": "https://openalex.org/W2999400559"
+          }
+        ]
+      },
+      "score": 0.6086,
+      "score_0_100": 60.9,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "interface",
+          "interfacial",
+          "stability",
+          "perovskite",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "interface": [
+            "abstract"
+          ],
+          "interfacial": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Dimensionality-Controlled Surface Passivation for Enhancing Performance and Stability of Perovskite Solar Cells via Triethylenetetramine Vapor",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6086,
+          "lexical": 0.5112,
+          "expanded": 0.6086,
+          "feedback": 0.4843
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Enhancing Efficiency and Stability of Hot Casting p–i–n Perovskite Solar Cell via Dipolar Ion Passivation",
+      "authors": [
+        "Kai‐Chi Hsiao",
+        "Meng‐Huan Jao",
+        "Bo‐Ting Li",
+        "Ting‐Han Lin",
+        "Stan Hsueh-Chung Liao",
+        "Ming‐Chung Wu",
+        "Wei‐Fang Su"
+      ],
+      "author_string": "Kai‐Chi Hsiao, Meng‐Huan Jao, Bo‐Ting Li, Ting‐Han Lin, Stan Hsueh-Chung Liao, Ming‐Chung Wu, Wei‐Fang Su",
+      "year": 2019,
+      "venue": "ACS Applied Energy Materials",
+      "doi": "10.1021/acsaem.9b00486",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "Anionic and cationic defects are considered as one of the crucial factors that affect carrier transport property and degradation of perovskite photovoltaic materials. Herein, we demonstrate a simple passivation of hot casted perovskite film in air by a dipolar ion, 2-thiophene ethylammonium chloride (TEACl), showing enhanced power conversion efficiency (PCE) of solar cell from 15.44% to 18.84% with increased open circuit voltage ( V oc ) by 50 mV. The dipolar ion of TEACl can simultaneously passivate both cationic and anionic defects. Space charge limited current model, Urbach energy analysis, and photoluminescence spectroscopy were conducted and revealed that the defects passivated by TEACl reduced the defects density of perovskite films, nonradiative recombination, and electronic disorder. In addition, the device with TEACl passivation exhibited outstanding stability of power output...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/39",
+        "native_id": "https://openalex.org/W2954389124",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/39",
+            "id": "https://openalex.org/W2954389124"
+          }
+        ]
+      },
+      "score": 0.5943,
+      "score_0_100": 59.4,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivated": [
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Enhancing Efficiency and Stability of Hot Casting p–i–n Perovskite Solar Cell via Dipolar Ion Passivation",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.5943,
+          "lexical": 0.4905,
+          "expanded": 0.5943,
+          "feedback": 0.4781
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    }
+  ],
+  "results": [
+    {
+      "rank": 1,
+      "title": "Enhanced Thermal Stability of Planar Perovskite Solar Cells Through Triphenylphosphine Interface Passivation",
+      "authors": [
+        "Mariyappan Thambidurai",
+        "Mohamed I. Omer",
+        "Shini Foo",
+        "Herlina Arianita Dewi",
+        "Nur Fadilah Jamaludin",
+        "Teck Ming Koh",
+        "Xiaohong Tang",
+        "Nripan Mathews",
+        "Cuong Dang"
+      ],
+      "author_string": "Mariyappan Thambidurai, Mohamed I. Omer, Shini Foo, Herlina Arianita Dewi, Nur Fadilah Jamaludin, Teck Ming Koh, Xiaohong Tang, Nripan Mathews, Cuong Dang",
+      "year": 2022,
+      "venue": "ChemSusChem",
+      "doi": "10.1002/cssc.202102189",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "While extensive research has driven the rapid efficiency trajectory noted to date for organic-inorganic perovskite solar cells (PSCs), their thermal stability remains one of the key issues hindering their commercialization. Herein, a significant reduction in surface defects (a precursor to perovskite instability) could be attained by introducing triphenylphosphine (TPP), an effective Lewis base passivator, to the vulnerable perovskite/spiro-OMeTAD interface. Not only did TPP passivation enable a high power conversion efficiency (PCE) of 20.22 % to be achieved, these devices also exhibited superior ambient and thermal stability. Unlike the pristine device, which exhibited a sharp descend to 16 % of its initial PCE on storing in relative humidity of 10 %, at 85 °C for more than 720 h, the TPP-passivated devices retained 71 % of its initial PCE. Hence, this study presents a facile yet ex...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/23",
+        "native_id": "https://openalex.org/W4220946023",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/23",
+            "id": "https://openalex.org/W4220946023"
+          }
+        ]
+      },
+      "score": 0.9348,
+      "score_0_100": 93.5,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "interface",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation",
+          "passivator"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "interface": [
+            "title",
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivated": [
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ],
+          "passivator": [
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.364,
+        "exact_phrase_in_text": false,
+        "quote": "Enhanced Thermal Stability of Planar Perovskite Solar Cells Through Triphenylphosphine Interface Passivation",
+        "winning_round": "lexical",
+        "score_components": {
+          "combined": 0.9348,
+          "lexical": 0.9348,
+          "expanded": 0.9104,
+          "feedback": 0.7342
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 2,
+      "title": "ITIC-based bulk heterojunction perovskite film boosting the power conversion efficiency and stability of the perovskite solar cell",
+      "authors": [
+        "Ranbir Singh",
+        "Vivek Kumar Shukla"
+      ],
+      "author_string": "Ranbir Singh, Vivek Kumar Shukla",
+      "year": 2019,
+      "venue": "Solar Energy",
+      "doi": "10.1016/j.solener.2018.12.014",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1016/j.solener.2018.12.014",
+      "abstract": "",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/25",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/25",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.9258,
+      "score_0_100": 92.6,
+      "relevance_evidence": {
+        "matched_terms": [
+          "heterojunction",
+          "stability",
+          "perovskite"
+        ],
+        "matched_in_fields": {
+          "heterojunction": [
+            "title"
+          ],
+          "stability": [
+            "title"
+          ],
+          "perovskite": [
+            "title"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "ITIC-based bulk heterojunction perovskite film boosting the power conversion efficiency and stability of the perovskite solar cell",
+        "winning_round": "lexical",
+        "score_components": {
+          "combined": 0.9258,
+          "lexical": 0.9258,
+          "expanded": 0.8986,
+          "feedback": 0.8542
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 3,
+      "title": "Synergistic Passivation of Bulk and Interfacial Defects Improves Efficiency and Stability of Inverted Perovskite Solar Cells",
+      "authors": [
+        "Saikiran S. Khamgaonkar",
+        "Anny Leudjo Taka",
+        "Vivek Maheshwari"
+      ],
+      "author_string": "Saikiran S. Khamgaonkar, Anny Leudjo Taka, Vivek Maheshwari",
+      "year": 2024,
+      "venue": "Solar RRL",
+      "doi": "10.1002/solr.202400658",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1002/solr.202400658",
+      "abstract": "Defects both in bulk and at the interfaces serve as charge trapping sites for nonradiative recombination and as ion migration pathways, resulting in degradation of perovskite solar cell efficiency and stability. In this work, a strategy for simultaneous passivation of both bulk and interfacial defects is reported. For bulk passivation polystyrene (PS) is used as an additive in the perovskite precursor which reduces the structural defects by forming larger defect‐free grains. While the F‐PEAI cation is used to passivate the interfacial defects, present at both perovskite HTL/ETL interfaces. Furthermore, by conducting control measurements with just bulk modification (PS), just interface modification (F‐PEAI), and a combination of both, the role of individual defect passivation strategies is decoupled. As a result of simultaneous bulk as well as interfacial passivation, the modified pero...",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/4",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/4",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.8907,
+      "score_0_100": 89.1,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interface",
+          "interfacial",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "interface": [
+            "abstract"
+          ],
+          "interfacial": [
+            "title",
+            "abstract"
+          ],
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.364,
+        "exact_phrase_in_text": false,
+        "quote": "Synergistic Passivation of Bulk and Interfacial Defects Improves Efficiency and Stability of Inverted Perovskite Solar Cells",
+        "winning_round": "lexical",
+        "score_components": {
+          "combined": 0.8907,
+          "lexical": 0.8907,
+          "expanded": 0.88,
+          "feedback": 0.6567
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 4,
+      "title": "Ligand Assisted Hydrogen Bonding: A Game‐Changer in Lead Passivation and Stability in Perovskite Solar Cells",
+      "authors": [
+        "Rida Ahmed",
+        "Sajid Ur Rehman",
+        "Zhiliang Chen",
+        "Feihong Ye",
+        "Xingang Ren"
+      ],
+      "author_string": "Rida Ahmed, Sajid Ur Rehman, Zhiliang Chen, Feihong Ye, Xingang Ren",
+      "year": 2024,
+      "venue": "Angewandte Chemie International Edition",
+      "doi": "10.1002/anie.202418763",
+      "pmid": "",
+      "type": "review",
+      "url": "",
+      "abstract": "Lead halide perovskite solar cells (PSCs) have demonstrated power conversion efficiencies comparable to silicon-based solar cells, yet their instability under environmental stressors, such as humidity, heat, and light, remains a significant barrier to commercialization. A primary cause of this instability is the uncoordinated lead ions (Pb2+), which accelerates the degradation of PSCs and pose environmental concerns due to potential lead leakage. Recently, the introduction of ligands into PSCs has shown promise in mitigating lead toxicity through effective passivation, primarily by forming hydrogen bonds (H-bonds) between functional groups of the ligands and the perovskite structure. In this minireview, we explore the critical role of H-bonds in stabilizing PSCs by enhancing the structural integrity of the perovskite layer and reducing lead leakage. Furthermore, we discuss the contrib...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/19",
+        "native_id": "https://openalex.org/W4403843987",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/19",
+            "id": "https://openalex.org/W4403843987"
+          }
+        ]
+      },
+      "score": 0.6873,
+      "score_0_100": 68.7,
+      "relevance_evidence": {
+        "matched_terms": [
+          "degradation",
+          "durability",
+          "stability",
+          "perovskite",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "degradation": [
+            "abstract"
+          ],
+          "durability": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Ligand Assisted Hydrogen Bonding: A Game‐Changer in Lead Passivation and Stability in Perovskite Solar Cells",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6873,
+          "lexical": 0.6187,
+          "expanded": 0.6873,
+          "feedback": 0.5189
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 5,
+      "title": "Double‐Side Passivation of Perovskite Solar Cells for High Performance and Stability",
+      "authors": [
+        "Beomsoo Kim",
+        "Bumjin Gil",
+        "Seokjoo Ryu",
+        "Jinhyun Kim",
+        "Byungwoo Park"
+      ],
+      "author_string": "Beomsoo Kim, Bumjin Gil, Seokjoo Ryu, Jinhyun Kim, Byungwoo Park",
+      "year": 2023,
+      "venue": "Advanced Functional Materials",
+      "doi": "10.1002/adfm.202307640",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1002/adfm.202307640",
+      "abstract": "Abstract Perovskite solar cells (PSCs) are in the spotlight as promising renewable energy devices by their appealing properties. However, they face challenges both in power conversion efficiency (PCE) and long‐term stability. The presence of surface defects in the PSCs is a significant obstacle to achieving both high efficiency and stability, as these defects cause nonradiative recombination and degradation. Herein, a novel double‐side surface passivation method using phenyltrimethylammonium iodide (PTMAI) salt is applied to remove electronic defects effectively. Furthermore, double‐side passivation with PTMAI contributes to the enhancement of the perovskite crystallinity with the relaxed non‐uniform distribution of local strains. Finally, the efficiency of PSC is significantly improved by double‐side passivation with PTMAI, achieving a PCE of 21.87%. Furthermore, the passivated cell...",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/48",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/48",
+            "id": ""
+          },
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/10",
+            "id": "https://openalex.org/W4386646928"
+          }
+        ]
+      },
+      "score": 0.6434,
+      "score_0_100": 64.3,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivated": [
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Double‐Side Passivation of Perovskite Solar Cells for High Performance and Stability",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6434,
+          "lexical": 0.5586,
+          "expanded": 0.6434,
+          "feedback": 0.4968
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 2,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 6,
+      "title": "Interfacial defect passivation and stress release by multifunctional KPF6 modification for planar perovskite solar cells with enhanced efficiency and stability",
+      "authors": [
+        "Hua̅n Bì",
+        "Baibai Liu",
+        "Dongmei He",
+        "Le Bai",
+        "Wenqi Wang",
+        "Zhigang Zang",
+        "Jiangzhao Chen"
+      ],
+      "author_string": "Hua̅n Bì, Baibai Liu, Dongmei He, Le Bai, Wenqi Wang, Zhigang Zang, Jiangzhao Chen",
+      "year": 2021,
+      "venue": "Chemical Engineering Journal",
+      "doi": "10.1016/j.cej.2021.129375",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/12",
+        "native_id": "https://openalex.org/W3136324095",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/12",
+            "id": "https://openalex.org/W3136324095"
+          }
+        ]
+      },
+      "score": 0.6426,
+      "score_0_100": 64.3,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interfacial",
+          "stability",
+          "perovskite",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "interfacial": [
+            "title"
+          ],
+          "stability": [
+            "title"
+          ],
+          "perovskite": [
+            "title"
+          ],
+          "passivation": [
+            "title"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.364,
+        "exact_phrase_in_text": false,
+        "quote": "Interfacial defect passivation and stress release by multifunctional KPF6 modification for planar perovskite solar cells with enhanced efficiency and stability",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6426,
+          "lexical": 0.5524,
+          "expanded": 0.6426,
+          "feedback": 0.5109
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 7,
+      "title": "Improving the Performance and Stability of Perovskite Solar Cells through Buried Interface Passivation Using Potassium Hydroxide",
+      "authors": [
+        "Jiuyao Du",
+        "Jifeng Yuan",
+        "Hui Wang",
+        "Fei Huang",
+        "Jianjun Tian"
+      ],
+      "author_string": "Jiuyao Du, Jifeng Yuan, Hui Wang, Fei Huang, Jianjun Tian",
+      "year": 2022,
+      "venue": "ACS Applied Energy Materials",
+      "doi": "10.1021/acsaem.1c03402",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "Charge carrier recombination caused by the buried interface defects in perovskite solar cells is widely accepted as a challenge that seriously degrades device performance and stability. Herein, we devise a facile method to passivate the buried titanium dioxide (TiO 2 )/perovskite interface using potassium hydroxide (KOH) through a wet chemical process. OH – and K + can coordinate with the undercoordinated Ti and O on the TiO 2 surface, respectively. Meanwhile, due to the strong interaction between K + and Br –, Br – in the MAPbI 2.85 Br 0.15 perovskite would be attracted and thus migrate toward the TiO 2 /perovskite interface during the formation process. Hence, KOH can not only passivate the interface but also effectively glue the TiO 2 electron transfer layer and the perovskite layer together to generate a tightly integrated interface, which effectively reduces interface defects. Mo...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/46",
+        "native_id": "https://openalex.org/W4211111665",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/46",
+            "id": "https://openalex.org/W4211111665"
+          }
+        ]
+      },
+      "score": 0.6421,
+      "score_0_100": 64.2,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "interface",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "interface": [
+            "title",
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.364,
+        "exact_phrase_in_text": false,
+        "quote": "Improving the Performance and Stability of Perovskite Solar Cells through Buried Interface Passivation Using Potassium Hydroxide",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6421,
+          "lexical": 0.5536,
+          "expanded": 0.6421,
+          "feedback": 0.4903
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 8,
+      "title": "Enhanced Perovskite Solar Cell Stability and Efficiency via Multi‐Functional Quaternary Ammonium Bromide Passivation",
+      "authors": [
+        "Yunjuan Niu",
+        "Dingchao He",
+        "Xianxi Zhang",
+        "Linhua Hu",
+        "Yang Huang"
+      ],
+      "author_string": "Yunjuan Niu, Dingchao He, Xianxi Zhang, Linhua Hu, Yang Huang",
+      "year": 2022,
+      "venue": "Advanced Materials Interfaces",
+      "doi": "10.1002/admi.202201497",
+      "pmid": "",
+      "type": "journal-article",
+      "url": "https://doi.org/10.1002/admi.202201497",
+      "abstract": "Abstract The Achilles heel of the perovskite solar cells (PSCs) is the long‐term stability under working condition which restricts the commercialization. There are many causes for the poor stability including intrinsic defects in perovskite and humidity‐induced degradation. This work systematically investigates the synergistic working mechanism of defect passivation and humidity erosion protection on organic‐inorganic metal‐halide perovskite with benzyldodecyldimethylammonium bromide (BDDAB). The functionalized parts of halogen anions (Br − ) can simultaneously passivate defects and improve the resistance of the humidity erosion by repairing [PbI 6 ] 4− octahedron defects as well as providing hydrophobicity. Moreover, the benzene ring in BDDAB tends to form π–π stacking with the benzene ring in the hole transport layer, which increases the intermolecular interaction. Thus, the highest...",
+      "source": "crossref",
+      "source_locator": {
+        "file": "materials\\crossref_items.json",
+        "pointer": "/message/items/5",
+        "native_id": "",
+        "all_sources": [
+          {
+            "source": "crossref",
+            "file": "materials\\crossref_items.json",
+            "pointer": "/message/items/5",
+            "id": ""
+          }
+        ]
+      },
+      "score": 0.6086,
+      "score_0_100": 60.9,
+      "relevance_evidence": {
+        "matched_terms": [
+          "interface",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Enhanced Perovskite Solar Cell Stability and Efficiency via Multi‐Functional Quaternary Ammonium Bromide Passivation",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6086,
+          "lexical": 0.5119,
+          "expanded": 0.6086,
+          "feedback": 0.5586
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 9,
+      "title": "Dimensionality-Controlled Surface Passivation for Enhancing Performance and Stability of Perovskite Solar Cells via Triethylenetetramine Vapor",
+      "authors": [
+        "Disheng Yao",
+        "Xin Mao",
+        "Xiaoxiang Wang",
+        "Yang Yang",
+        "Ngoc Duy Pham",
+        "Aijun Du",
+        "Peng Chen",
+        "Lianzhou Wang",
+        "Gregory J. Wilson",
+        "Hongxia Wang"
+      ],
+      "author_string": "Disheng Yao, Xin Mao, Xiaoxiang Wang, Yang Yang, Ngoc Duy Pham, Aijun Du, Peng Chen, Lianzhou Wang, Gregory J. Wilson, Hongxia Wang",
+      "year": 2020,
+      "venue": "ACS Applied Materials & Interfaces",
+      "doi": "10.1021/acsami.9b19908",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "Perovskite solar cells (PSCs) have achieved unprecedented progress in terms of enhancement of power conversion efficiency (PCE). Nevertheless, device stability is still an obstacle to the commercialization of this emerging photovoltaic technology. Though strategies such as compositional management and ligand engineering have been reported to tackle this critical issue, these methods often have drawbacks such as compromised device performance. Herein, we propose an approach combining material dimensionality control and interfacial passivation by a post-device treatment via triethylenetetramine (TETA) vapor to enhance both efficiency and stability of Cs0.05FA0.79MA0.16PbI2.5Br0.5-based PSCs. Results of X-ray diffraction and scanning electron microscopy show the formation of low-dimensional perovskites at the interface between the perovskite film and the hole transporting layer after the...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/38",
+        "native_id": "https://openalex.org/W2999400559",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/38",
+            "id": "https://openalex.org/W2999400559"
+          }
+        ]
+      },
+      "score": 0.6086,
+      "score_0_100": 60.9,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "interface",
+          "interfacial",
+          "stability",
+          "perovskite",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "interface": [
+            "abstract"
+          ],
+          "interfacial": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Dimensionality-Controlled Surface Passivation for Enhancing Performance and Stability of Perovskite Solar Cells via Triethylenetetramine Vapor",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.6086,
+          "lexical": 0.5112,
+          "expanded": 0.6086,
+          "feedback": 0.4843
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    },
+    {
+      "rank": 10,
+      "title": "Enhancing Efficiency and Stability of Hot Casting p–i–n Perovskite Solar Cell via Dipolar Ion Passivation",
+      "authors": [
+        "Kai‐Chi Hsiao",
+        "Meng‐Huan Jao",
+        "Bo‐Ting Li",
+        "Ting‐Han Lin",
+        "Stan Hsueh-Chung Liao",
+        "Ming‐Chung Wu",
+        "Wei‐Fang Su"
+      ],
+      "author_string": "Kai‐Chi Hsiao, Meng‐Huan Jao, Bo‐Ting Li, Ting‐Han Lin, Stan Hsueh-Chung Liao, Ming‐Chung Wu, Wei‐Fang Su",
+      "year": 2019,
+      "venue": "ACS Applied Energy Materials",
+      "doi": "10.1021/acsaem.9b00486",
+      "pmid": "",
+      "type": "article",
+      "url": "",
+      "abstract": "Anionic and cationic defects are considered as one of the crucial factors that affect carrier transport property and degradation of perovskite photovoltaic materials. Herein, we demonstrate a simple passivation of hot casted perovskite film in air by a dipolar ion, 2-thiophene ethylammonium chloride (TEACl), showing enhanced power conversion efficiency (PCE) of solar cell from 15.44% to 18.84% with increased open circuit voltage ( V oc ) by 50 mV. The dipolar ion of TEACl can simultaneously passivate both cationic and anionic defects. Space charge limited current model, Urbach energy analysis, and photoluminescence spectroscopy were conducted and revealed that the defects passivated by TEACl reduced the defects density of perovskite films, nonradiative recombination, and electronic disorder. In addition, the device with TEACl passivation exhibited outstanding stability of power output...",
+      "source": "openalex",
+      "source_locator": {
+        "file": "materials\\openalex_page.json",
+        "pointer": "/results/39",
+        "native_id": "https://openalex.org/W2954389124",
+        "all_sources": [
+          {
+            "source": "openalex",
+            "file": "materials\\openalex_page.json",
+            "pointer": "/results/39",
+            "id": "https://openalex.org/W2954389124"
+          }
+        ]
+      },
+      "score": 0.5943,
+      "score_0_100": 59.4,
+      "relevance_evidence": {
+        "matched_terms": [
+          "device",
+          "degradation",
+          "stability",
+          "perovskite",
+          "passivated",
+          "passivation"
+        ],
+        "matched_in_fields": {
+          "device": [
+            "abstract"
+          ],
+          "degradation": [
+            "abstract"
+          ],
+          "stability": [
+            "title",
+            "abstract"
+          ],
+          "perovskite": [
+            "title",
+            "abstract"
+          ],
+          "passivated": [
+            "abstract"
+          ],
+          "passivation": [
+            "title",
+            "abstract"
+          ]
+        },
+        "facets_covered": [
+          "钙钛矿太阳电池界面钝化",
+          "长期稳定性",
+          "界面钝化或器件长期稳定性"
+        ],
+        "facet_coverage": 1.0,
+        "title_term_coverage": 0.273,
+        "exact_phrase_in_text": false,
+        "quote": "Enhancing Efficiency and Stability of Hot Casting p–i–n Perovskite Solar Cell via Dipolar Ion Passivation",
+        "winning_round": "expanded_faceted",
+        "score_components": {
+          "combined": 0.5943,
+          "lexical": 0.4905,
+          "expanded": 0.5943,
+          "feedback": 0.4781
+        }
+      },
+      "metadata": {
+        "complete_fields": 6,
+        "missing": [],
+        "duplicate_records_merged": 1,
+        "conflicts": [],
+        "doi_verified_online": null,
+        "doi_note": "DOI syntax checked locally; live resolution not attempted offline"
+      }
+    }
+  ],
+  "ranked_all": [
+    {
+      "rank": 1,
+      "rid": "r0062",
+      "title": "Enhanced Thermal Stability of Planar Perovskite Solar Cells Through Triphenylphosphine Interface Passivation",
+      "year": 2022,
+      "doi": "10.1002/cssc.202102189",
+      "score": 0.9348,
+      "winning_round": "lexical",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 2,
+      "rid": "r0041",
+      "title": "ITIC-based bulk heterojunction perovskite film boosting the power conversion efficiency and stability of the perovskite solar cell",
+      "year": 2019,
+      "doi": "10.1016/j.solener.2018.12.014",
+      "score": 0.9258,
+      "winning_round": "lexical",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 3,
+      "rid": "r0019",
+      "title": "Synergistic Passivation of Bulk and Interfacial Defects Improves Efficiency and Stability of Inverted Perovskite Solar Cells",
+      "year": 2024,
+      "doi": "10.1002/solr.202400658",
+      "score": 0.8907,
+      "winning_round": "lexical",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 4,
+      "rid": "r0076",
+      "title": "Ligand Assisted Hydrogen Bonding: A Game‐Changer in Lead Passivation and Stability in Perovskite Solar Cells",
+      "year": 2024,
+      "doi": "10.1002/anie.202418763",
+      "score": 0.6873,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 5,
+      "rid": "r0002",
+      "title": "Double‐Side Passivation of Perovskite Solar Cells for High Performance and Stability",
+      "year": 2023,
+      "doi": "10.1002/adfm.202307640",
+      "score": 0.6434,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 6,
+      "rid": "r0088",
+      "title": "Interfacial defect passivation and stress release by multifunctional KPF6 modification for planar perovskite solar cells with enhanced efficiency and stability",
+      "year": 2021,
+      "doi": "10.1016/j.cej.2021.129375",
+      "score": 0.6426,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 7,
+      "rid": "r0073",
+      "title": "Improving the Performance and Stability of Perovskite Solar Cells through Buried Interface Passivation Using Potassium Hydroxide",
+      "year": 2022,
+      "doi": "10.1021/acsaem.1c03402",
+      "score": 0.6421,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 8,
+      "rid": "r0004",
+      "title": "Enhanced Perovskite Solar Cell Stability and Efficiency via Multi‐Functional Quaternary Ammonium Bromide Passivation",
+      "year": 2022,
+      "doi": "10.1002/admi.202201497",
+      "score": 0.6086,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 9,
+      "rid": "r0056",
+      "title": "Dimensionality-Controlled Surface Passivation for Enhancing Performance and Stability of Perovskite Solar Cells via Triethylenetetramine Vapor",
+      "year": 2020,
+      "doi": "10.1021/acsami.9b19908",
+      "score": 0.6086,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 10,
+      "rid": "r0063",
+      "title": "Enhancing Efficiency and Stability of Hot Casting p–i–n Perovskite Solar Cell via Dipolar Ion Passivation",
+      "year": 2019,
+      "doi": "10.1021/acsaem.9b00486",
+      "score": 0.5943,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 11,
+      "rid": "r0018",
+      "title": "Surface Passivation of Perovskite Solar Cells with Oxalic Acid: Increased Efficiency and Device Stability",
+      "year": 2023,
+      "doi": "10.1002/cplu.202300367",
+      "score": 0.5846,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 12,
+      "rid": "r0013",
+      "title": "In Situ Ethanolamine ZnO Nanoparticle Passivation for Perovskite Interface Stability and Highly Efficient Solar Cells",
+      "year": 2022,
+      "doi": "10.3390/nano12050823",
+      "score": 0.5848,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 13,
+      "rid": "r0068",
+      "title": "Fluoroethylamine Engineering for Effective Passivation to Attain 23.4% Efficiency Perovskite Solar Cells with Superior Stability",
+      "year": 2021,
+      "doi": "10.1002/aenm.202101454",
+      "score": 0.5758,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 14,
+      "rid": "r0054",
+      "title": "Defect Passivation in Perovskite Solar Cells by Cyano‐Based π‐Conjugated Molecules for Improved Performance and Stability",
+      "year": 2020,
+      "doi": "10.1002/adfm.202002861",
+      "score": 0.5817,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 15,
+      "rid": "r0080",
+      "title": "Surface Passivation of Perovskite Solar Cells Toward Improved Efficiency and Stability",
+      "year": 2019,
+      "doi": "10.1007/s40820-019-0282-0",
+      "score": 0.5889,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 16,
+      "rid": "r0079",
+      "title": "Surface ion exchange and targeted passivation with cesium fluoride for enhancing the efficiency and stability of perovskite solar cells",
+      "year": 2022,
+      "doi": "10.1063/5.0097939",
+      "score": 0.5663,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 17,
+      "rid": "r0047",
+      "title": "RETRACTED: Interfacial passivation by Mono-ethanolamine in planar perovskite solar-cell",
+      "year": 2023,
+      "doi": "10.1016/j.matlet.2023.134689",
+      "score": 0.5294,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 18,
+      "rid": "r0012",
+      "title": "Improving Stability and Efficiency of Perovskite Solar Cells with Creatine-Based Passivation Methods",
+      "year": 2024,
+      "doi": "10.1149/ma2024-02191758mtgabs",
+      "score": 0.5389,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 19,
+      "rid": "r0014",
+      "title": "Interface passivation strategy improves the efficiency and stability of organic–inorganic hybrid metal halide perovskite solar cells",
+      "year": 2020,
+      "doi": "10.1557/jmr.2020.202",
+      "score": 0.5294,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 20,
+      "rid": "r0057",
+      "title": "Dual Defect‐Passivation Using Phthalocyanine for Enhanced Efficiency and Stability of Perovskite Solar Cells",
+      "year": 2020,
+      "doi": "10.1002/smll.202005216",
+      "score": 0.5278,
+      "winning_round": "feedback",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 21,
+      "rid": "r0078",
+      "title": "Stability and efficiency improvement of perovskite solar cells by surface hydroxyl defect passivation of SnO 2 layer with 4-fluorothiophenol",
+      "year": 2023,
+      "doi": "10.1039/d2ta08488k",
+      "score": 0.5227,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 22,
+      "rid": "r0087",
+      "title": "Interface Passivation Strategy: Improving the Stability of Perovskite Solar Cells",
+      "year": 2020,
+      "doi": "10.7536/pc190603",
+      "score": 0.5318,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 23,
+      "rid": "r0015",
+      "title": "Passivation Effect of CsPbI3 Quantum Dots on the Performance and Stability of Perovskite Solar Cells",
+      "year": 2021,
+      "doi": "10.3390/photonics9010003",
+      "score": 0.5159,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 24,
+      "rid": "r0058",
+      "title": "Dual-Passivation Strategy for Improved Ambient Stability of Perovskite Solar Cells",
+      "year": 2021,
+      "doi": "10.1021/acsaem.1c01973",
+      "score": 0.519,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 25,
+      "rid": "r0051",
+      "title": "2D Cs2PbI2Cl2 Nanosheets for Holistic Passivation of Inorganic CsPbI2Br Perovskite Solar Cells for Improved Efficiency and Stability",
+      "year": 2020,
+      "doi": "10.1002/aenm.202002882",
+      "score": 0.51,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 26,
+      "rid": "r0083",
+      "title": "Ultrathin Plasma Polymer Passivation of Perovskite Solar Cells for Improved Stability and Reproducibility",
+      "year": 2022,
+      "doi": "10.1002/aenm.202200812",
+      "score": 0.5061,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 27,
+      "rid": "r0011",
+      "title": "Improving Performance and Stability of Planar Perovskite Solar Cells Through Passivation Effect with Green Additives",
+      "year": 2021,
+      "doi": "10.1002/solr.202000732",
+      "score": 0.5037,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 28,
+      "rid": "r0060",
+      "title": "Enhanced Efficiency and Stability of All‐Inorganic CsPbI 2 Br Perovskite Solar Cells by Organic and Ionic Mixed Passivation",
+      "year": 2021,
+      "doi": "10.1002/advs.202101367",
+      "score": 0.4978,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 29,
+      "rid": "r0055",
+      "title": "Defect‐Passivation Using Organic Dyes for Enhanced Efficiency and Stability of Perovskite Solar Cells",
+      "year": 2020,
+      "doi": "10.1002/solr.201900529",
+      "score": 0.5232,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 30,
+      "rid": "r0009",
+      "title": "Improve Perovskite Solar Cell Stability and Efficiency via Multifunctional Multiple‐Ring Aromatic Dopant Passivation",
+      "year": 2023,
+      "doi": "10.1002/solr.202300163",
+      "score": 0.4999,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 31,
+      "rid": "r0053",
+      "title": "Crystallization control and multisite passivation of perovskites with amino acid to boost the efficiency and stability of perovskite solar cells",
+      "year": 2020,
+      "doi": "10.1039/d0tc04186f",
+      "score": 0.487,
+      "winning_round": "feedback",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 32,
+      "rid": "r0065",
+      "title": "Enhancing Performance and Stability of Perovskite Solar Cells through Surface Defect Passivation with Organic Bidentate Lewis Bases",
+      "year": 2022,
+      "doi": "10.1021/acsomega.2c03802",
+      "score": 0.4786,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 33,
+      "rid": "r0074",
+      "title": "In Situ Defect Passivation with Silica Oligomer for Enhanced Performance and Stability of Perovskite Solar Cells",
+      "year": 2019,
+      "doi": "10.1002/admi.201901716",
+      "score": 0.467,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 34,
+      "rid": "r0072",
+      "title": "Improving Performance and Stability of Planar Perovskite Solar Cells through Grain Boundary Passivation with Block Copolymers",
+      "year": 2019,
+      "doi": "10.1002/solr.201900078",
+      "score": 0.4526,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 35,
+      "rid": "r0027",
+      "title": "Defect Passivation through (α-Methylguanido)acetic Acid in Perovskite Solar Cell for High Operational Stability",
+      "year": 2022,
+      "doi": "10.1021/acsami.2c00231",
+      "score": 0.4256,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 36,
+      "rid": "r0040",
+      "title": "Interface passivation for perovskite solar cell: A good or bad strategy?",
+      "year": 2022,
+      "doi": "10.1016/j.matt.2022.05.039",
+      "score": 0.4153,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 37,
+      "rid": "r0023",
+      "title": "An extensive study of the impact of graphene passivation on HTLs (PTAA and NiO) in MAPBI3 and Cs3Bi2I9-based inverted perovskite solar cells for thermal stability in SCAPS 1D framework",
+      "year": 2024,
+      "doi": "10.1016/j.solener.2024.113043",
+      "score": 0.3816,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 38,
+      "rid": "r0024",
+      "title": "Carboxyl functional group-assisted defects passivation strategy for efficient air-processed perovskite solar cells with excellent ambient stability",
+      "year": 2021,
+      "doi": "10.1016/j.solmat.2021.111242",
+      "score": 0.3811,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 39,
+      "rid": "r0010",
+      "title": "Improved efficiency and stability of inverse perovskite solar cells via passivation cleaning",
+      "year": 2024,
+      "doi": "10.1088/1674-4926/24040033",
+      "score": 0.4023,
+      "winning_round": "feedback",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 40,
+      "rid": "r0037",
+      "title": "Improving the efficiency and stability in a MAPbI3 perovskite solar cell using dimensionally engineered PbS quantum dot passivation layer",
+      "year": 2023,
+      "doi": "10.1016/j.rio.2023.100461",
+      "score": 0.3821,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 41,
+      "rid": "r0077",
+      "title": "Passivation and process engineering approaches of halide perovskite films for high efficiency and stability perovskite solar cells",
+      "year": 2021,
+      "doi": "10.1039/d1ee00062d",
+      "score": 0.3907,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 42,
+      "rid": "r0085",
+      "title": "Enhanced efficiency and stability in Sn-based perovskite solar cells by trimethylsilyl halide surface passivation",
+      "year": 2022,
+      "doi": "10.1016/j.jechem.2022.03.028",
+      "score": 0.3827,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 43,
+      "rid": "r0067",
+      "title": "Film-forming polymer nanoparticle strategy for improving the passivation and stability of perovskite solar cells",
+      "year": 2024,
+      "doi": "10.1039/d4ee01073f",
+      "score": 0.3905,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 44,
+      "rid": "r0042",
+      "title": "Naphthylmethylamine post-treatment of MAPbI3 perovskite solar cells with simultaneous defect passivation and stability improvement",
+      "year": 2021,
+      "doi": "10.1016/j.solener.2021.03.016",
+      "score": 0.3801,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 45,
+      "rid": "r0035",
+      "title": "Graphene dispersion as a passivation layer for the enhancement of perovskite solar cell stability",
+      "year": 2021,
+      "doi": "10.1016/j.matchemphys.2020.123798",
+      "score": 0.3818,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 46,
+      "rid": "r0008",
+      "title": "High Moisture Stability for Enhanced Quality Perovskite Solar Cells Induced by Front and Back Layer Synergistic Passivation of Perovskite",
+      "year": 2022,
+      "doi": "10.1002/solr.202200487",
+      "score": 0.3809,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 47,
+      "rid": "r0043",
+      "title": "Natural passivation of the perovskite layer by oxygen in ambient air to improve the efficiency and stability of perovskite solar cells simultaneously",
+      "year": 2021,
+      "doi": "10.1016/j.orgel.2020.106007",
+      "score": 0.3803,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 48,
+      "rid": "r0033",
+      "title": "Enhancing the performance and stability of carbon-based CsPbI2Br perovskite solar cells via tetrabutylammonium iodide surface passivation",
+      "year": 2021,
+      "doi": "10.1016/j.solener.2021.10.074",
+      "score": 0.3808,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 49,
+      "rid": "r0045",
+      "title": "Organic compound passivation for perovskite solar cells with improving stability and photoelectric performance",
+      "year": 2022,
+      "doi": "10.1016/j.solener.2021.11.075",
+      "score": 0.3811,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 50,
+      "rid": "r0038",
+      "title": "Improving the efficiency and stability of perovskite solar cell through tetrabutylammonium hexafluorophosphate post-treatment assisted top surface defect passivation",
+      "year": 2022,
+      "doi": "10.1016/j.solmat.2022.112011",
+      "score": 0.3809,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 51,
+      "rid": "r0086",
+      "title": "Enhanced stability and efficiency of perovskite solar cells via bifunctional group passivation with thiosalicylic acid",
+      "year": 2020,
+      "doi": "10.1016/j.orgel.2020.105681",
+      "score": 0.3795,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 52,
+      "rid": "r0020",
+      "title": "A review of stability and progress in tin halide perovskite solar cell",
+      "year": 2021,
+      "doi": "10.1016/j.solener.2020.12.065",
+      "score": 0.3671,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 53,
+      "rid": "r0021",
+      "title": "Advancing perovskite solar cell performance: Enhanced efficiency and stability through superimposed PbS QDs",
+      "year": 2023,
+      "doi": "10.1016/j.solener.2023.112152",
+      "score": 0.3657,
+      "winning_round": "feedback",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 54,
+      "rid": "r0036",
+      "title": "Improved efficiency and stability of organic-inorganic hybrid perovskite solar cell via dithizone surface passivation effect",
+      "year": 2022,
+      "doi": "10.1016/j.orgel.2022.106604",
+      "score": 0.3776,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 55,
+      "rid": "r0025",
+      "title": "Clues to perovskite solar cell stability revealed",
+      "year": 2019,
+      "doi": "10.1016/j.mattod.2018.12.017",
+      "score": 0.3571,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 56,
+      "rid": "r0016",
+      "title": "Perovskite solar cell stability and performance improved by optimizing buffer layers",
+      "year": 2020,
+      "doi": "10.1063/10.0001010",
+      "score": 0.363,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        1,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 57,
+      "rid": "r0031",
+      "title": "Effective passivation of TiO2/Si by interlayer SiOx controlled by scanning zone annealing for perovskite/Si tandem solar cell",
+      "year": 2022,
+      "doi": "10.1016/j.solener.2022.03.056",
+      "score": 0.2589,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 58,
+      "rid": "r0029",
+      "title": "Defects passivation in chloride-iodide perovskite solar cell with chlorobenzylammonium halides",
+      "year": 2024,
+      "doi": "10.1016/j.solener.2024.112968",
+      "score": 0.2634,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 59,
+      "rid": "r0022",
+      "title": "Ambient-air fabrication of efficient and stable carbon-based inorganic perovskite solar cell based on CsPbIBr2 film via organic salt passivation",
+      "year": 2022,
+      "doi": "10.1016/j.solener.2022.09.022",
+      "score": 0.2604,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 60,
+      "rid": "r0026",
+      "title": "Construction of 1D perovskite nanowires by Urotropin passivation towards efficient and stable perovskite solar cell",
+      "year": 2021,
+      "doi": "10.1016/j.solmat.2021.111119",
+      "score": 0.2605,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        2
+      ],
+      "graph_edge": null
+    },
+    {
+      "rank": 61,
+      "rid": "r0050",
+      "title": "Fixed charge passivation in perovskite solar cells",
+      "year": 2023,
+      "doi": "10.1038/s41560-023-01392-8",
+      "score": 0.2532,
+      "winning_round": "expanded_faceted",
+      "facets_covered": [
+        0,
+        2
+      ],
+      "graph_edge": null
+    }
+  ],
+  "screening": {
+    "records_ingested_raw": 100,
+    "records_after_dedup": 88,
+    "excluded_by_year_filter": [
+      {
+        "rid": "r0001",
+        "title": "Bulk Passivation of Perovskite Films With Phthalocyanine Derivative for Enhanced Perovskite Solar Cells Efficiency and Stability",
+        "reason": "year 2025 after 2024"
+      },
+      {
+        "rid": "r0003",
+        "title": "Effect of Perovskite Defect Passivation on Solar Cell Performance",
+        "reason": "year 2026 after 2024"
+      },
+      {
+        "rid": "r0005",
+        "title": "Enhanced solar cell stability by hygroscopic polymer passivation of metal halide perovskite thin film",
+        "reason": "year 2018 before 2019"
+      },
+      {
+        "rid": "r0006",
+        "title": "Enhancing Reverse-Bias Stability of Efficient Perovskite Solar Cells via PEACl Passivation",
+        "reason": "year 2026 after 2024"
+      },
+      {
+        "rid": "r0007",
+        "title": "Excellent Stability of Perovskite Solar Cells by Passivation Engineering",
+        "reason": "year 2018 before 2019"
+      },
+      {
+        "rid": "r0017",
+        "title": "Surface Passivation of Perovskite Films via Iodide Salt Coatings for Enhanced Stability of Organic Lead Halide Perovskite Solar Cells",
+        "reason": "year 2018 before 2019"
+      },
+      {
+        "rid": "r0028",
+        "title": "Defects Passivation for Perovskite Solar Cells: Bulk Passivation and Interfacial Passivation for Perovskite Solar Cells: Which One is More Effective? (Adv. Mater. Interfaces 9/2021)",
+        "reason": "issue cover / erratum record, not a research article"
+      },
+      {
+        "rid": "r0030",
+        "title": "Double-edged sword effects of cation rotation and additive passivation on perovskite solar cell performance: an ab initio investigation",
+        "reason": "year 2018 before 2019"
+      },
+      {
+        "rid": "r0032",
+        "title": "Enhanced stability of perovskite CsPbBr3 nanocrystals via dual passivation with Al(acac)3 and commercial polymer for solar cell encapsulation application",
+        "reason": "year 2026 after 2024"
+      },
+      {
+        "rid": "r0034",
+        "title": "Excellent Stability of Perovskite Solar Cells by Passivation Engineering (Solar RRL 8∕2018)",
+        "reason": "year 2018 before 2019"
+      },
+      {
+        "rid": "r0039",
+        "title": "Interface passivation and stability in perovskite–silicon tandem solar cells",
+        "reason": "year 2026 after 2024"
+      },
+      {
+        "rid": "r0044",
+        "title": "Optimizing the ABX3 Perovskite/Transport Layer Interface in the Perovskite Solar Cell: Interfacial Layer Selection for Tripartite Heterostructures through Defect Passivation",
+        "reason": "year 2026 after 2024"
+      },
+      {
+        "rid": "r0046",
+        "title": "Perovskite film passivation with amino and fluorine containing small molecule for enhanced solar cell performance",
+        "reason": "year 2026 after 2024"
+      },
+      {
+        "rid": "r0048",
+        "title": "The mechanism study on the enhancement of inverted perovskite solar cell performance by synergistic passivation strategy",
+        "reason": "year 2025 after 2024"
+      },
+      {
+        "rid": "r0049",
+        "title": "Correction to “Comparative Study of Different Passivation Layers for n‐i‐P Perovskite Solar Cell for Indoor Applications”",
+        "reason": "year 2025 after 2024"
+      },
+      {
+        "rid": "r0052",
+        "title": "A Biopolymer Heparin Sodium Interlayer Anchoring TiO2 and MAPbI3 Enhances Trap Passivation and Device Stability in Perovskite Solar Cells",
+        "reason": "year 2018 before 2019"
+      },
+      {
+        "rid": "r0059",
+        "title": "Dual Surface Passivation Strategy for Enhanced Performance and Stability of Perovskite Solar Cells",
+        "reason": "year 2025 after 2024"
+      },
+      {
+        "rid": "r0061",
+        "title": "Enhanced Stability and Bendability of Perovskite Solar Cells by Dual Interlayer Passivation",
+        "reason": "year 2025 after 2024"
+      },
+      {
+        "rid": "r0064",
+        "title": "Enhancing Efficiency and Stability of Perovskite Solar Cells via Mixed Cation Passivation with GAI/BDAI on the 3D Perovskite Layer",
+        "reason": "year 2025 after 2024"
+      },
+      {
+        "rid": "r0066",
+        "title": "Enhancing Stability of Perovskite Solar Cells to Moisture by the Facile Hydrophobic Passivation",
+        "reason": "year 2015 before 2019"
+      },
+      {
+        "rid": "r0069",
+        "title": "General Nondestructive Passivation by 4‐Fluoroaniline for Perovskite Solar Cells with Improved Performance and Stability",
+        "reason": "year 2018 before 2019"
+      },
+      {
+        "rid": "r0070",
+        "title": "Hydrophobic Polystyrene Passivation Layer for Simultaneously Improved Efficiency and Stability in Perovskite Solar Cells",
+        "reason": "year 2018 before 2019"
+      },
+      {
+        "rid": "r0071",
+        "title": "Improved Stability in Perovskite Solar Cells by Solution-Processed Fluorocarbon Passivation",
+        "reason": "year 2018 before 2019"
+      },
+      {
+        "rid": "r0075",
+        "title": "Interfacial Passivation for Enhanced Moisture Stability of Perovskite Solar Cells: Ammonium or Sulfonium?",
+        "reason": "year 2025 after 2024"
+      },
+      {
+        "rid": "r0081",
+        "title": "Thermal Stability-Enhanced and High-Efficiency Planar Perovskite Solar Cells with Interface Passivation",
+        "reason": "year 2017 before 2019"
+      },
+      {
+        "rid": "r0082",
+        "title": "TiO 2 passivation for improved efficiency and stability of ZnO nanorods based perovskite solar cells",
+        "reason": "year 2016 before 2019"
+      },
+      {
+        "rid": "r0084",
+        "title": "Accelerated electron extraction and improved UV stability of TiO2 based perovskite solar cells by SnO2 based surface passivation",
+        "reason": "year 2018 before 2019"
+      }
+    ],
+    "excluded_count": 27,
+    "below_top_k": 78,
+    "decision_rule": "score ranking; hard year filter only; duplicates merged before ranking"
+  },
+  "deduplication": {
+    "merges": 12,
+    "merge_log": [
+      {
+        "merged_title": "Bulk Passivation of Perovskite Films With Phthalocyanine Derivative for Enhanced Perovskite Solar Cells Efficiency and Stability",
+        "into_title": "Bulk Passivation of Perovskite Films With Phthalocyanine Derivative for Enhanced Perovskite Solar Cells Efficiency and Stability",
+        "reason": "doi",
+        "sources": [
+          "openalex"
+        ],
+        "completeness_before": 6,
+        "completeness_after": 6
+      },
+      {
+        "merged_title": "Defect Passivation through (α-Methylguanido)acetic Acid in Perovskite Solar Cell for High Operational Stability",
+        "into_title": "Defect Passivation through (α-Methylguanido)acetic Acid in Perovskite Solar Cell for High Operational Stability",
+        "reason": "doi",
+        "sources": [
+          "openalex"
+        ],
+        "completeness_before": 5,
+        "completeness_after": 6
+      },
+      {
+        "merged_title": "Defect‐Passivation Using Organic Dyes for Enhanced Efficiency and Stability of Perovskite Solar Cells",
+        "into_title": "Defect‐Passivation Using Organic Dyes for Enhanced Efficiency and Stability of Perovskite Solar Cells",
+        "reason": "title_year_author",
+        "sources": [
+          "openalex"
+        ],
+        "completeness_before": 6,
+        "completeness_after": 6
+      },
+      {
+        "merged_title": "Double‐Side Passivation of Perovskite Solar Cells for High Performance and Stability",
+        "into_title": "Double‐Side Passivation of Perovskite Solar Cells for High Performance and Stability",
+        "reason": "doi",
+        "sources": [
+          "openalex"
+        ],
+        "completeness_before": 6,
+        "completeness_after": 6
+      },
+      {
+        "merged_title": "Enhanced solar cell stability by hygroscopic polymer passivation of metal halide perovskite thin film",
+        "into_title": "Enhanced solar cell stability by hygroscopic polymer passivation of metal halide perovskite thin film",
+        "reason": "doi",
+        "sources": [
+          "openalex"
+        ],
+        "completeness_before": 6,
+        "completeness_after": 6
+      },
+      {
+        "merged_title": "Excellent Stability of Perovskite Solar Cells by Passivation Engineering",
+        "into_title": "Excellent Stability of Perovskite Solar Cells by Passivation Engineering",
+        "reason": "doi",
+        "sources": [
+          "openalex"
+        ],
+        "completeness_before": 6,
+        "completeness_after": 6
+      },
+      {
+        "merged_title": "Improved efficiency and stability of inverse perovskite solar cells via passivation cleaning",
+        "into_title": "Improved efficiency and stability of inverse perovskite solar cells via passivation cleaning",
+        "reason": "doi",
+        "sources": [
+          "openalex"
+        ],
+        "completeness_before": 6,
+        "completeness_after": 6
+      },
+      {
+        "merged_title": "Interface passivation and stability in perovskite–silicon tandem solar cells",
+        "into_title": "Interface passivation and stability in perovskite–silicon tandem solar cells",
+        "reason": "doi",
+        "sources": [
+          "openalex"
+        ],
+        "completeness_before": 5,
+        "completeness_after": 6
+      },
+      {
+        "merged_title": "Passivation Effect of CsPbI3 Quantum Dots on the Performance and Stability of Perovskite Solar Cells",
+        "into_title": "Passivation Effect of CsPbI3 Quantum Dots on the Performance and Stability of Perovskite Solar Cells",
+        "reason": "doi",
+        "sources": [
+          "openalex"
+        ],
+        "completeness_before": 6,
+        "completeness_after": 6
+      },
+      {
+        "merged_title": "Surface Passivation of Perovskite Films via Iodide Salt Coatings for Enhanced Stability of Organic Lead Halide Perovskite Solar Cells",
+        "into_title": "Surface Passivation of Perovskite Films via Iodide Salt Coatings for Enhanced Stability of Organic Lead Halide Perovskite Solar Cells",
+        "reason": "doi",
+        "sources": [
+          "openalex"
+        ],
+        "completeness_before": 6,
+        "completeness_after": 6
+      },
+      {
+        "merged_title": "Graphene dispersion as a passivation layer for the enhancement of perovskite solar cell stability",
+        "into_title": "Graphene dispersion as a passivation layer for the enhancement of perovskite solar cell stability",
+        "reason": "doi",
+        "sources": [
+          "openalex"
+        ],
+        "completeness_before": 5,
+        "completeness_after": 5
+      },
+      {
+        "merged_title": "Natural passivation of the perovskite layer by oxygen in ambient air to improve the efficiency and stability of perovskite solar cells simultaneously",
+        "into_title": "Natural passivation of the perovskite layer by oxygen in ambient air to improve the efficiency and stability of perovskite solar cells simultaneously",
+        "reason": "doi",
+        "sources": [
+          "openalex"
+        ],
+        "completeness_before": 5,
+        "completeness_after": 5
+      }
+    ],
+    "keys": [
+      "DOI (normalised, lower-case)",
+      "title similarity >= 0.93 with year within 1"
+    ],
+    "source_priority": "peer-reviewed metadata sources > local PDFs > free text"
+  },
+  "coverage": {
+    "facets": [
+      {
+        "facet": "钙钛矿太阳电池界面钝化",
+        "terms": [
+          "heterojunction",
+          "interfac",
+          "interfacial",
+          "halide perovskit",
+          "perovskit",
+          "passivat",
+          "passivation",
+          "passivator"
+        ],
+        "covered": true,
+        "best_rank": 1
+      },
+      {
+        "facet": "长期稳定性",
+        "terms": [
+          "degradation",
+          "durability",
+          "long-term stability",
+          "operational stability",
+          "stability"
+        ],
+        "covered": true,
+        "best_rank": 1
+      },
+      {
+        "facet": "界面钝化或器件长期稳定性",
+        "terms": [
+          "devic",
+          "optoelectronic devic",
+          "heterojunction",
+          "interfac",
+          "interfacial",
+          "degradation",
+          "durability",
+          "long-term stability",
+          "operational stability",
+          "stability",
+          "passivat",
+          "passivation"
+        ],
+        "covered": true,
+        "best_rank": 1
+      }
+    ],
+    "facet_coverage": 1.0,
+    "top_k": 10,
+    "returned": 10,
+    "unique_records_available": 88,
+    "gaps": [],
+    "year_filter": {
+      "from": 2019,
+      "to": 2024
+    }
+  },
+  "limitations": [
+    "Retrieval is confined to the case corpus by design (source-bound case); no live API was queried, so coverage beyond the supplied snapshot is unknown rather than claimed.",
+    "A year filter was applied (2019..2024)."
+  ],
+  "metadata_summary": {
+    "complete_rate": 1.0,
+    "doi_coverage": 1.0,
+    "missing_by_field": {
+      "authors": 0,
+      "year": 0,
+      "venue": 0,
+      "doi": 0
+    },
+    "verification": "DOI syntax and cross-source agreement checked; live DOI resolution only when network is available"
+  },
+  "sources_status": [
+    {
+      "source": "crossref",
+      "reachable": false,
+      "attempted": false,
+      "detail": "live mode off",
+      "role": "DOI metadata"
+    },
+    {
+      "source": "europepmc",
+      "reachable": false,
+      "attempted": false,
+      "detail": "live mode off",
+      "role": "life sciences"
+    },
+    {
+      "source": "openalex",
+      "reachable": false,
+      "attempted": false,
+      "detail": "live mode off",
+      "role": "cross-domain"
+    }
+  ],
+  "metrics": {
+    "candidates_returned": 10,
+    "metadata_complete": 10,
+    "metadata_complete_rate": 1.0,
+    "doi_coverage": 1.0,
+    "facet_coverage": 1.0,
+    "query_rounds": 3,
+    "records_ingested": 100,
+    "duplicates_merged": 12,
+    "note": "Descriptive run metrics only; no gold answer set is available to this Skill, so no P@k/R@k is claimed."
+  },
+  "summary": "Case perovskite-passivation-2019-2024: 10 ranked candidate(s) from 88 unique record(s) (100 raw) assembled from 2 file(s). Query plan: 3 rounds, 15 base terms, 6 expanded concepts. Facet coverage 100%; metadata complete for 10/10. Top result: Enhanced Thermal Stability of Planar Perovskite Solar Cells Through Triphenylphosphine Interface Passivation.",
+  "run": {
+    "tool": "litsearch",
+    "version": "1.0.0",
+    "deterministic": true,
+    "python": "stdlib only",
+    "corpus_stats": {
+      "files_scanned": 3,
+      "files_used": 2,
+      "by_kind": {
+        "json": 100
+      },
+      "errors": []
+    }
+  },
+  "change_log": [
+    {
+      "version": "1.0.0",
+      "date": "2026-12-09",
+      "change": "initial public release"
+    }
+  ],
+  "contract_report": {
+    "contract_pointer": "/output_contract",
+    "declared_fields": [
+      "case_id",
+      "status",
+      "research_question",
+      "query_plan",
+      "ranked_results",
+      "evidence",
+      "uncertainty"
+    ],
+    "filled_from_run_data": [
+      "case_id",
+      "evidence",
+      "query_plan",
+      "ranked_results",
+      "research_question",
+      "status",
+      "uncertainty"
+    ],
+    "unmapped_fields": [],
+    "note": "unmapped fields are emitted as null on purpose; this run has no data for them"
+  }
+}

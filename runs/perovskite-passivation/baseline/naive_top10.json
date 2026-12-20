@@ -1,0 +1,156 @@
+[
+  {
+    "source": "crossref",
+    "title": "Improve Perovskite Solar Cell Stability and Efficiency via Multifunctional Multiple‐Ring Aromatic Dopant Passivation",
+    "abstract": "Organic–inorganic perovskite solar cells, as a representative of the new generation of solar cells, have made satisfactory advancements in development over the past few years. However, the low carrier transport characteristics and energy loss brought on by defects severely restrict its development. This study develops a new liquid crystal material 1‐naphthalene acetic acid potassium salt (C 12 H 9 KO 2 , K‐NAA) as a dopant into the MA 0.6 FA 0.4 PbI 3− x  Cl x  material. The presence of free K +  ions in K‐NAA modifies the perovskite lattice gap, and the CO structure can efficiently passivate the Pb 2+  defect caused by the absence of coordination. Therefore, the grain boundaries, which serve as points of moisture penetration become blurred, hence suppressing charge trapping/recombination centers and enhancing the film quality and stability. The naphthalene in K‐NAA has a conjugated multiple‐ring aromatic structure. The abundant  π ‐electron delocalization present in the conjugated structure of the benzene ring may provide an electron‐rich environment outside the connected crystal structure, resulting in field‐effect passivation and effectively enhancing carrier transport performance. Hence, the devices deliver a champion power conversion efficiency (PCE) of 19.86%. After 700 h under the dark at 25 °C and 30% humidity, the optimized unencapsulated device PCE maintains at 92% of its initial efficiency.",
+    "year": 2023,
+    "doi": "10.1002/solr.202300163",
+    "venue": "Solar RRL",
+    "authors": [
+      "Mudan Ren",
+      "Chunyang Chen",
+      "Yizhe Tang",
+      "Husheng Yang",
+      "Hao Wang",
+      "Jin Huang",
+      "Dan Zhang"
+    ]
+  },
+  {
+    "source": "crossref",
+    "title": "Construction of 1D perovskite nanowires by Urotropin passivation towards efficient and stable perovskite solar cell",
+    "abstract": "",
+    "year": 2021,
+    "doi": "10.1016/j.solmat.2021.111119",
+    "venue": "Solar Energy Materials and Solar Cells",
+    "authors": [
+      "Parisa Zardari",
+      "Ali Rostami"
+    ]
+  },
+  {
+    "source": "crossref",
+    "title": "Synergistic Passivation of Bulk and Interfacial Defects Improves Efficiency and Stability of Inverted Perovskite Solar Cells",
+    "abstract": "Defects both in bulk and at the interfaces serve as charge trapping sites for nonradiative recombination and as ion migration pathways, resulting in degradation of perovskite solar cell efficiency and stability. In this work, a strategy for simultaneous passivation of both bulk and interfacial defects is reported. For bulk passivation polystyrene (PS) is used as an additive in the perovskite precursor which reduces the structural defects by forming larger defect‐free grains. While the F‐PEAI cation is used to passivate the interfacial defects, present at both perovskite HTL/ETL interfaces. Furthermore, by conducting control measurements with just bulk modification (PS), just interface modification (F‐PEAI), and a combination of both, the role of individual defect passivation strategies is decoupled. As a result of simultaneous bulk as well as interfacial passivation, the modified perovskite solar cell shows the highest efficiency of 22.32% with a high\n                     V \n                     oc \n                    of 1.14 V and fill factor of 80%. Moreover, the cells have excellent stability retaining 92% and 99% of their initial efficiency after 1008 h and 560 h under ISOS‐ D1 and D2 storage conditions. These results highlight the importance of simultaneous bulk and interfacial passivation for improving solar cell efficiency and stability.",
+    "year": 2024,
+    "doi": "10.1002/solr.202400658",
+    "venue": "Solar RRL",
+    "authors": [
+      "Saikiran S. Khamgaonkar",
+      "Anny Leudjo Taka",
+      "Vivek Maheshwari"
+    ]
+  },
+  {
+    "source": "crossref",
+    "title": "Enhanced Perovskite Solar Cell Stability and Efficiency via Multi‐Functional Quaternary Ammonium Bromide Passivation",
+    "abstract": "Abstract  The Achilles heel of the perovskite solar cells (PSCs) is the long‐term stability under working condition which restricts the commercialization. There are many causes for the poor stability including intrinsic defects in perovskite and humidity‐induced degradation. This work systematically investigates the synergistic working mechanism of defect passivation and humidity erosion protection on organic‐inorganic metal‐halide perovskite with benzyldodecyldimethylammonium bromide (BDDAB). The functionalized parts of halogen anions (Br − ) can simultaneously passivate defects and improve the resistance of the humidity erosion by repairing [PbI 6 ] 4−  octahedron defects as well as providing hydrophobicity. Moreover, the benzene ring in BDDAB tends to form π–π stacking with the benzene ring in the hole transport layer, which increases the intermolecular interaction. Thus, the highest efficiency of 22.08% is obtained by BDDAB‐modified PSCs, and 93.29% initial efficiency is retained after aging for 500 h at 80% relative humidity.",
+    "year": 2022,
+    "doi": "10.1002/admi.202201497",
+    "venue": "Advanced Materials Interfaces",
+    "authors": [
+      "Yunjuan Niu",
+      "Dingchao He",
+      "Xianxi Zhang",
+      "Linhua Hu",
+      "Yang Huang"
+    ]
+  },
+  {
+    "source": "crossref",
+    "title": "Improving the efficiency and stability in a MAPbI3 perovskite solar cell using dimensionally engineered PbS quantum dot passivation layer",
+    "abstract": "",
+    "year": 2023,
+    "doi": "10.1016/j.rio.2023.100461",
+    "venue": "Results in Optics",
+    "authors": [
+      "Arati Dikhit",
+      "Sarata Beriha",
+      "Sukanta Kumar Tripathy"
+    ]
+  },
+  {
+    "source": "crossref",
+    "title": "Improving the efficiency and stability of perovskite solar cell through tetrabutylammonium hexafluorophosphate post-treatment assisted top surface defect passivation",
+    "abstract": "",
+    "year": 2022,
+    "doi": "10.1016/j.solmat.2022.112011",
+    "venue": "Solar Energy Materials and Solar Cells",
+    "authors": [
+      "Ziyang Xia",
+      "Jinwei Meng",
+      "Cheng Chen",
+      "Haoxin Wang",
+      "Mengmeng Zheng",
+      "Xiaowen Zhou",
+      "Xingdong Ding",
+      "Yawei Miao",
+      "Mengde Zhai",
+      "Ming Cheng"
+    ]
+  },
+  {
+    "source": "crossref",
+    "title": "Carboxyl functional group-assisted defects passivation strategy for efficient air-processed perovskite solar cells with excellent ambient stability",
+    "abstract": "",
+    "year": 2021,
+    "doi": "10.1016/j.solmat.2021.111242",
+    "venue": "Solar Energy Materials and Solar Cells",
+    "authors": [
+      "Yaxin Deng",
+      "Xin Li",
+      "Rui Wang"
+    ]
+  },
+  {
+    "source": "crossref",
+    "title": "Enhancing the performance and stability of carbon-based CsPbI2Br perovskite solar cells via tetrabutylammonium iodide surface passivation",
+    "abstract": "",
+    "year": 2021,
+    "doi": "10.1016/j.solener.2021.10.074",
+    "venue": "Solar Energy",
+    "authors": [
+      "Shenshen Zheng",
+      "Haobin Wang",
+      "Peng Wei",
+      "Huamei Chen",
+      "Yahong Xie"
+    ]
+  },
+  {
+    "source": "crossref",
+    "title": "Graphene dispersion as a passivation layer for the enhancement of perovskite solar cell stability",
+    "abstract": "",
+    "year": 2021,
+    "doi": "10.1016/j.matchemphys.2020.123798",
+    "venue": "Materials Chemistry and Physics",
+    "authors": [
+      "N.F. Ramli",
+      "P.N.A. Fahsyar",
+      "N.A. Ludin",
+      "M.A.M. Teridi",
+      "M.A. Ibrahim",
+      "Suhaila Sepeai"
+    ]
+  },
+  {
+    "source": "crossref",
+    "title": "High Moisture Stability for Enhanced Quality Perovskite Solar Cells Induced by Front and Back Layer Synergistic Passivation of Perovskite",
+    "abstract": "Moisture stability is one of the key factors that hinders the commercialization of perovskite solar cells (PSCs). Herein, a new method of front and back layer synergistic passivation of perovskite is investigated. On the front layer, porous PbI 2  nanostructures are induced by  N ‐ tert ‐butyl‐2‐benzothiazolesulfenamide (TBBS), which is added into PbI 2  precursor solution and thermally decomposed to  tert ‐butylamine (TBA) and 2‐mercaptobenzothiazole (2‐MBT) during annealing process. TBA volatilization leaves voids to induce porous PbI 2 , promoting diffusion of organic salts, facilitating crystallization of perovskite. Thickness of perovskite with TBBS doping increases from 527.7 to 561.2 nm, and the champion power conversion efficiency (PCE) increases from 19.71% to 20.97%. On the back layer, hydrophobic hole transport material PTAA is introduced onto perovskite surface to fill cation vacancies. Eventually, the highest efficiency of 22.35% with outstanding moisture stability is achieved after front and back layer synergistic passivation, which can maintain 71.14% of its initial efficiency after 7 days under high relative humidity (RH = 65 ± 2%) in ambient conditions without any encapsulation, while the control one can only remain 12.38%.",
+    "year": 2022,
+    "doi": "10.1002/solr.202200487",
+    "venue": "Solar RRL",
+    "authors": [
+      "Xiaoli Gong",
+      "Haimin Li",
+      "Xingchong Liu",
+      "Hanyu Wang",
+      "Yafei Ni",
+      "Yue Lei",
+      "Ruonan Zhou",
+      "Wenjing Zou",
+      "Yanling Tang",
+      "Shuqian Liu"
+    ]
+  }
+]

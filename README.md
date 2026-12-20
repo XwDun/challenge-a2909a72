@@ -2,9 +2,10 @@
 >
 > - 作品名称：源约束文献检索（source-bound-literature-retrieval）
 > - 赛题：学术文献检索（challenge-a2909a72）
-> - 参评 Attempt ID：**154235**（平台独立评测 **77.00 / 100**）
-> - 作品版本：v1.4.0，对应本仓库标签 [`attempt-154235`](https://github.com/XwDun/challenge-a2909a72/tree/attempt-154235)，功能文件与提交 bundle 一致
-> - 实测材料：见 [`evaluation/`](evaluation/)，含 8 次提交记录、本地回归测试 T1–T8、示例运行结果
+> - 作品版本：**v1.5.0**（本次提交 Attempt **172726**，评测中）；平台评测版本 v1.4.0，Attempt **154235**，独立评测 **77.00 / 100**
+> - 版本标签：[`v1.5.0`](https://github.com/XwDun/challenge-a2909a72/tree/v1.5.0)（本次提交）· [`attempt-154235`](https://github.com/XwDun/challenge-a2909a72/tree/attempt-154235)（77.00 评测版本）
+> - 真实检索任务与对照：`tasks/perovskite-passivation/`（真实 Crossref + OpenAlex 快照，100 条）、`runs/perovskite-passivation/`（Skill 与裸检索的实际输出）、`tools/`（取数、对照、回查脚本）、`figures/`
+> - 提交与评测材料：见 [`evaluation/`](evaluation/)，含 9 次提交记录、本地回归测试 T1–T8、示例运行结果
 
 # litsearch — source-bound academic literature retrieval
 
@@ -29,7 +30,7 @@ supplied bibliographic corpus into a ranked, traceable candidate set.
 SKILL.md                  agent-facing instructions (YAML frontmatter)
 README.md                 this file
 scripts/
-  litsearch.py            CLI: run | probe | summary | selfcheck | demo
+  litsearch.py            CLI: run | ask | probe | summary | selfcheck | demo | baseline
   lit_case.py             case.json accessors (question, constraints, contract, graph)
   lit_ingest.py           file discovery, format parsing, record normalisation
   lit_dedup.py            identity resolution (DOI + guarded title/author/year match)
@@ -48,7 +49,46 @@ examples/
   example_case.json       synthetic case (clearly labelled, DOI prefix 10.5555)
   materials/              synthetic Crossref/Europe PMC responses
   example_run.md          real command output on the synthetic case
+tasks/
+  perovskite-passivation/ a real task: task.md, case.json, materials/ (100 real records)
+tools/
+  fetch_snapshot.mjs      fetch the Crossref + OpenAlex snapshot used by the task
+  baseline_naive.py       the "without the skill" baseline on the same files
+  verify_artifacts.py     follow every source_locator back into materials/
+  make_figures.py         draw figures/fig1_pipeline.png and fig2_effect.png
+runs/
+  perovskite-passivation/ skill/ (result.json, report.md, evidence/) and baseline/
+figures/
+  fig1_pipeline.png       pipeline and record counts for the real task
+  fig2_effect.png         naive retrieval vs the skill on the real task
+evaluation/
+  attempts.md             every submission attempt and its score
+  local_regression_tests.txt, demo_run.txt, selfcheck.txt, example_result.json
 ```
+
+## Real task (perovskite passivation, 2019–2024)
+
+`tasks/perovskite-passivation` holds a reproducible task built from two real
+API responses fetched on 2026-12-20: 50 Crossref journal articles and 50
+OpenAlex records. The question asks for the 10 most relevant 2019–2024 papers on
+interface passivation or long-term stability of perovskite solar cells.
+
+```bash
+python3 scripts/litsearch.py run --case tasks/perovskite-passivation/case.json \
+        --out runs/perovskite-passivation/skill --live off
+python3 tools/baseline_naive.py tasks/perovskite-passivation/materials \
+        runs/perovskite-passivation/baseline
+python3 tools/verify_artifacts.py tasks/perovskite-passivation \
+        runs/perovskite-passivation/skill/result.json   # resolved 10/10
+```
+
+| | naive retrieval | this skill |
+|---|---|---|
+| top-10 sources | Crossref 10, OpenAlex 0 | Crossref 4, OpenAlex 6 |
+| duplicates | 6 duplicate DOIs left in the 69-record pool | 12 merged, 88 unique |
+| exclusions | not recorded | 26 by year, 1 issue cover, each with a reason |
+| file + JSON pointer | 0/10 | 10/10 |
+| verbatim quote | 0/10 | 10/10 |
 
 ## Install
 
@@ -81,6 +121,11 @@ python3 scripts/litsearch.py selfcheck --case /input/case.json --result /app/out
 
 # run the bundled synthetic example
 python3 scripts/litsearch.py demo --out /tmp/litsearch-demo
+
+# everyday use: a question over a folder, no case.json needed
+python3 scripts/litsearch.py ask \
+  --question "perovskite passivation stability, 2019-2024" \
+  --roots ./materials --out ./out --top-k 10
 ```
 
 ## What the pipeline does

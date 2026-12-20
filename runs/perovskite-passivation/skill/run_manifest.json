@@ -1,0 +1,55 @@
+{
+  "tool": "litsearch",
+  "version": "1.0.0",
+  "generated_at_utc": "2026-12-20T10:48:24Z",
+  "case_path": "C:\\Users\\phrixa\\Desktop\\第五期\\科研3\\bohrium\\tasks\\perovskite-passivation\\case.json",
+  "case_sha256": "c9f787f32302d57f5d3434670503be3439f70c5724d5bcd19d982c9dda354438",
+  "out_dir": "C:\\Users\\phrixa\\Desktop\\第五期\\科研3\\bohrium\\runs\\perovskite-passivation\\skill",
+  "argv": [
+    "submission\\scripts\\litsearch.py",
+    "run",
+    "--case",
+    "tasks\\perovskite-passivation\\case.json",
+    "--out",
+    "runs\\perovskite-passivation\\skill",
+    "--live",
+    "off"
+  ],
+  "python": "3.14.7",
+  "elapsed_s": 0.2,
+  "result_sha256": "316d7258488045a2a0348dafe164ffd267dadb6c832b94cb77d67999ddf73b99",
+  "counts": {
+    "raw_records": 100,
+    "unique_records": 88,
+    "candidates": 10,
+    "merges": 12
+  },
+  "live": {
+    "mode": "off",
+    "log": [],
+    "sources": [
+      {
+        "source": "crossref",
+        "reachable": false,
+        "attempted": false,
+        "detail": "live mode off",
+        "role": "DOI metadata"
+      },
+      {
+        "source": "europepmc",
+        "reachable": false,
+        "attempted": false,
+        "detail": "live mode off",
+        "role": "life sciences"
+      },
+      {
+        "source": "openalex",
+        "reachable": false,
+        "attempted": false,
+        "detail": "live mode off",
+        "role": "cross-domain"
+      }
+    ]
+  },
+  "notes": []
+}

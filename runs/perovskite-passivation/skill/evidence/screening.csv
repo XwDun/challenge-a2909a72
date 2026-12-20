@@ -1,0 +1,62 @@
+rank,decision,score,year,doi,title,reason
+1,included,0.9348,2022,10.1002/cssc.202102189,Enhanced Thermal Stability of Planar Perovskite Solar Cells Through Triphenylphosphine Interface Passivation,lexical
+2,included,0.9258,2019,10.1016/j.solener.2018.12.014,ITIC-based bulk heterojunction perovskite film boosting the power conversion efficiency and stability of the perovskite solar cell,lexical
+3,included,0.8907,2024,10.1002/solr.202400658,Synergistic Passivation of Bulk and Interfacial Defects Improves Efficiency and Stability of Inverted Perovskite Solar Cells,lexical
+4,included,0.6873,2024,10.1002/anie.202418763,Ligand Assisted Hydrogen Bonding: A Game‐Changer in Lead Passivation and Stability in Perovskite Solar Cells,expanded_faceted
+5,included,0.6434,2023,10.1002/adfm.202307640,Double‐Side Passivation of Perovskite Solar Cells for High Performance and Stability,expanded_faceted
+6,included,0.6426,2021,10.1016/j.cej.2021.129375,Interfacial defect passivation and stress release by multifunctional KPF6 modification for planar perovskite solar cells with enhanced efficiency and stability,expanded_faceted
+7,included,0.6421,2022,10.1021/acsaem.1c03402,Improving the Performance and Stability of Perovskite Solar Cells through Buried Interface Passivation Using Potassium Hydroxide,expanded_faceted
+8,included,0.6086,2022,10.1002/admi.202201497,Enhanced Perovskite Solar Cell Stability and Efficiency via Multi‐Functional Quaternary Ammonium Bromide Passivation,expanded_faceted
+9,included,0.6086,2020,10.1021/acsami.9b19908,Dimensionality-Controlled Surface Passivation for Enhancing Performance and Stability of Perovskite Solar Cells via Triethylenetetramine Vapor,expanded_faceted
+10,included,0.5943,2019,10.1021/acsaem.9b00486,Enhancing Efficiency and Stability of Hot Casting p–i–n Perovskite Solar Cell via Dipolar Ion Passivation,expanded_faceted
+11,ranked_below_top_k,0.5846,2023,10.1002/cplu.202300367,Surface Passivation of Perovskite Solar Cells with Oxalic Acid: Increased Efficiency and Device Stability,expanded_faceted
+12,ranked_below_top_k,0.5848,2022,10.3390/nano12050823,In Situ Ethanolamine ZnO Nanoparticle Passivation for Perovskite Interface Stability and Highly Efficient Solar Cells,expanded_faceted
+13,ranked_below_top_k,0.5758,2021,10.1002/aenm.202101454,Fluoroethylamine Engineering for Effective Passivation to Attain 23.4% Efficiency Perovskite Solar Cells with Superior Stability,expanded_faceted
+14,ranked_below_top_k,0.5817,2020,10.1002/adfm.202002861,Defect Passivation in Perovskite Solar Cells by Cyano‐Based π‐Conjugated Molecules for Improved Performance and Stability,expanded_faceted
+15,ranked_below_top_k,0.5889,2019,10.1007/s40820-019-0282-0,Surface Passivation of Perovskite Solar Cells Toward Improved Efficiency and Stability,expanded_faceted
+16,ranked_below_top_k,0.5663,2022,10.1063/5.0097939,Surface ion exchange and targeted passivation with cesium fluoride for enhancing the efficiency and stability of perovskite solar cells,expanded_faceted
+17,ranked_below_top_k,0.5294,2023,10.1016/j.matlet.2023.134689,RETRACTED: Interfacial passivation by Mono-ethanolamine in planar perovskite solar-cell,expanded_faceted
+18,ranked_below_top_k,0.5389,2024,10.1149/ma2024-02191758mtgabs,Improving Stability and Efficiency of Perovskite Solar Cells with Creatine-Based Passivation Methods,expanded_faceted
+19,ranked_below_top_k,0.5294,2020,10.1557/jmr.2020.202,Interface passivation strategy improves the efficiency and stability of organic–inorganic hybrid metal halide perovskite solar cells,expanded_faceted
+20,ranked_below_top_k,0.5278,2020,10.1002/smll.202005216,Dual Defect‐Passivation Using Phthalocyanine for Enhanced Efficiency and Stability of Perovskite Solar Cells,feedback
+21,ranked_below_top_k,0.5227,2023,10.1039/d2ta08488k,Stability and efficiency improvement of perovskite solar cells by surface hydroxyl defect passivation of SnO 2 layer with 4-fluorothiophenol,expanded_faceted
+22,ranked_below_top_k,0.5318,2020,10.7536/pc190603,Interface Passivation Strategy: Improving the Stability of Perovskite Solar Cells,expanded_faceted
+23,ranked_below_top_k,0.5159,2021,10.3390/photonics9010003,Passivation Effect of CsPbI3 Quantum Dots on the Performance and Stability of Perovskite Solar Cells,expanded_faceted
+24,ranked_below_top_k,0.519,2021,10.1021/acsaem.1c01973,Dual-Passivation Strategy for Improved Ambient Stability of Perovskite Solar Cells,expanded_faceted
+25,ranked_below_top_k,0.51,2020,10.1002/aenm.202002882,2D Cs2PbI2Cl2 Nanosheets for Holistic Passivation of Inorganic CsPbI2Br Perovskite Solar Cells for Improved Efficiency and Stability,expanded_faceted
+26,ranked_below_top_k,0.5061,2022,10.1002/aenm.202200812,Ultrathin Plasma Polymer Passivation of Perovskite Solar Cells for Improved Stability and Reproducibility,expanded_faceted
+27,ranked_below_top_k,0.5037,2021,10.1002/solr.202000732,Improving Performance and Stability of Planar Perovskite Solar Cells Through Passivation Effect with Green Additives,expanded_faceted
+28,ranked_below_top_k,0.4978,2021,10.1002/advs.202101367,Enhanced Efficiency and Stability of All‐Inorganic CsPbI 2 Br Perovskite Solar Cells by Organic and Ionic Mixed Passivation,expanded_faceted
+29,ranked_below_top_k,0.5232,2020,10.1002/solr.201900529,Defect‐Passivation Using Organic Dyes for Enhanced Efficiency and Stability of Perovskite Solar Cells,expanded_faceted
+30,ranked_below_top_k,0.4999,2023,10.1002/solr.202300163,Improve Perovskite Solar Cell Stability and Efficiency via Multifunctional Multiple‐Ring Aromatic Dopant Passivation,expanded_faceted
+31,ranked_below_top_k,0.487,2020,10.1039/d0tc04186f,Crystallization control and multisite passivation of perovskites with amino acid to boost the efficiency and stability of perovskite solar cells,feedback
+32,ranked_below_top_k,0.4786,2022,10.1021/acsomega.2c03802,Enhancing Performance and Stability of Perovskite Solar Cells through Surface Defect Passivation with Organic Bidentate Lewis Bases,expanded_faceted
+33,ranked_below_top_k,0.467,2019,10.1002/admi.201901716,In Situ Defect Passivation with Silica Oligomer for Enhanced Performance and Stability of Perovskite Solar Cells,expanded_faceted
+34,ranked_below_top_k,0.4526,2019,10.1002/solr.201900078,Improving Performance and Stability of Planar Perovskite Solar Cells through Grain Boundary Passivation with Block Copolymers,expanded_faceted
+35,ranked_below_top_k,0.4256,2022,10.1021/acsami.2c00231,Defect Passivation through (α-Methylguanido)acetic Acid in Perovskite Solar Cell for High Operational Stability,expanded_faceted
+36,ranked_below_top_k,0.4153,2022,10.1016/j.matt.2022.05.039,Interface passivation for perovskite solar cell: A good or bad strategy?,expanded_faceted
+37,ranked_below_top_k,0.3816,2024,10.1016/j.solener.2024.113043,An extensive study of the impact of graphene passivation on HTLs (PTAA and NiO) in MAPBI3 and Cs3Bi2I9-based inverted perovskite solar cells for thermal stability in SCAPS 1D framework,expanded_faceted
+38,ranked_below_top_k,0.3811,2021,10.1016/j.solmat.2021.111242,Carboxyl functional group-assisted defects passivation strategy for efficient air-processed perovskite solar cells with excellent ambient stability,expanded_faceted
+39,ranked_below_top_k,0.4023,2024,10.1088/1674-4926/24040033,Improved efficiency and stability of inverse perovskite solar cells via passivation cleaning,feedback
+40,ranked_below_top_k,0.3821,2023,10.1016/j.rio.2023.100461,Improving the efficiency and stability in a MAPbI3 perovskite solar cell using dimensionally engineered PbS quantum dot passivation layer,expanded_faceted
+41,ranked_below_top_k,0.3907,2021,10.1039/d1ee00062d,Passivation and process engineering approaches of halide perovskite films for high efficiency and stability perovskite solar cells,expanded_faceted
+42,ranked_below_top_k,0.3827,2022,10.1016/j.jechem.2022.03.028,Enhanced efficiency and stability in Sn-based perovskite solar cells by trimethylsilyl halide surface passivation,expanded_faceted
+43,ranked_below_top_k,0.3905,2024,10.1039/d4ee01073f,Film-forming polymer nanoparticle strategy for improving the passivation and stability of perovskite solar cells,expanded_faceted
+44,ranked_below_top_k,0.3801,2021,10.1016/j.solener.2021.03.016,Naphthylmethylamine post-treatment of MAPbI3 perovskite solar cells with simultaneous defect passivation and stability improvement,expanded_faceted
+45,ranked_below_top_k,0.3818,2021,10.1016/j.matchemphys.2020.123798,Graphene dispersion as a passivation layer for the enhancement of perovskite solar cell stability,expanded_faceted
+46,ranked_below_top_k,0.3809,2022,10.1002/solr.202200487,High Moisture Stability for Enhanced Quality Perovskite Solar Cells Induced by Front and Back Layer Synergistic Passivation of Perovskite,expanded_faceted
+47,ranked_below_top_k,0.3803,2021,10.1016/j.orgel.2020.106007,Natural passivation of the perovskite layer by oxygen in ambient air to improve the efficiency and stability of perovskite solar cells simultaneously,expanded_faceted
+48,ranked_below_top_k,0.3808,2021,10.1016/j.solener.2021.10.074,Enhancing the performance and stability of carbon-based CsPbI2Br perovskite solar cells via tetrabutylammonium iodide surface passivation,expanded_faceted
+49,ranked_below_top_k,0.3811,2022,10.1016/j.solener.2021.11.075,Organic compound passivation for perovskite solar cells with improving stability and photoelectric performance,expanded_faceted
+50,ranked_below_top_k,0.3809,2022,10.1016/j.solmat.2022.112011,Improving the efficiency and stability of perovskite solar cell through tetrabutylammonium hexafluorophosphate post-treatment assisted top surface defect passivation,expanded_faceted
+51,ranked_below_top_k,0.3795,2020,10.1016/j.orgel.2020.105681,Enhanced stability and efficiency of perovskite solar cells via bifunctional group passivation with thiosalicylic acid,expanded_faceted
+52,ranked_below_top_k,0.3671,2021,10.1016/j.solener.2020.12.065,A review of stability and progress in tin halide perovskite solar cell,expanded_faceted
+53,ranked_below_top_k,0.3657,2023,10.1016/j.solener.2023.112152,Advancing perovskite solar cell performance: Enhanced efficiency and stability through superimposed PbS QDs,feedback
+54,ranked_below_top_k,0.3776,2022,10.1016/j.orgel.2022.106604,Improved efficiency and stability of organic-inorganic hybrid perovskite solar cell via dithizone surface passivation effect,expanded_faceted
+55,ranked_below_top_k,0.3571,2019,10.1016/j.mattod.2018.12.017,Clues to perovskite solar cell stability revealed,expanded_faceted
+56,ranked_below_top_k,0.363,2020,10.1063/10.0001010,Perovskite solar cell stability and performance improved by optimizing buffer layers,expanded_faceted
+57,ranked_below_top_k,0.2589,2022,10.1016/j.solener.2022.03.056,Effective passivation of TiO2/Si by interlayer SiOx controlled by scanning zone annealing for perovskite/Si tandem solar cell,expanded_faceted
+58,ranked_below_top_k,0.2634,2024,10.1016/j.solener.2024.112968,Defects passivation in chloride-iodide perovskite solar cell with chlorobenzylammonium halides,expanded_faceted
+59,ranked_below_top_k,0.2604,2022,10.1016/j.solener.2022.09.022,Ambient-air fabrication of efficient and stable carbon-based inorganic perovskite solar cell based on CsPbIBr2 film via organic salt passivation,expanded_faceted
+60,ranked_below_top_k,0.2605,2021,10.1016/j.solmat.2021.111119,Construction of 1D perovskite nanowires by Urotropin passivation towards efficient and stable perovskite solar cell,expanded_faceted
+61,ranked_below_top_k,0.2532,2023,10.1038/s41560-023-01392-8,Fixed charge passivation in perovskite solar cells,expanded_faceted

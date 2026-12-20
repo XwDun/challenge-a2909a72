@@ -39,6 +39,16 @@ python3 "$SKILL_DIR/scripts/run_case.py"   # 无参数：读 /input/case.json，
 python3 "$SKILL_DIR/scripts/litsearch.py" run --case /input/case.json --out /app/output
 ```
 
+日常使用（没有 `case.json`，只有一个问题和一文件夹材料时）：
+
+```bash
+python3 "$SKILL_DIR/scripts/litsearch.py" ask \
+  --question "钙钛矿太阳电池界面钝化与稳定性，2019–2024 年有哪些关键论文？" \
+  --roots ./materials --out ./out --top-k 10
+```
+
+`ask` 会按语义解析问题里的年份、top-k 等限定，在 `--roots` 指向的文件夹（JSON、CSV、BibTeX、RIS、PDF、HTML、JATS 等）上完成同样的检索、去重、排序与证据抽取，输出同样结构的 `result.json`。
+
 若 Skill 不在 `/skills/weekly-skill`，先定位（常见的三个位置都查一遍）：
 
 ```bash
@@ -116,6 +126,7 @@ done
 | `output_contract` 有脚本没有的字段 | 输出 `null` 并列入 `unmapped_fields` | 明确告知用户该字段无数据，不要补造 |
 | live API 不可达 / 限流 | 单次探测后转离线，记录状态 | 说明召回受语料边界限制 |
 | 问题与语料语言不匹配 | `vocabulary_match_degraded=true`，退化为元数据/时效排序 | 明确标注低置信，不要声称完成了语义检索 |
+| 语料混入期号封面、勘误（如标题含 `(Adv. Mater. Interfaces 9/2021)` 且无摘要） | 自动排除，原因写入 `screening`（`issue cover / erratum record`） | 无需处理；如被问起，可在 `screening` 中核对 |
 
 退出码：`0` 成功（含诚实的空结果）；`1` 未预期错误；`2` 仅在 `--strict` 且结果为空时。
 
@@ -138,6 +149,9 @@ done
 --live-budget SEC    # 单案例联网预算，默认 45 秒
 --roots DIR ...      # 额外语料目录
 --glossary PATH      # 自定义术语表（默认 assets/glossary.json）
+
+# ask 子命令（无需 case.json）
+litsearch.py ask --question "..." --roots DIR [DIR ...] --out DIR --top-k N
 ```
 
 默认 `auto` 的理由：本题案例是 source-bound，随附语料就是检索范围；联网只作为“案例几乎没给材料”时的兜底。正式评测中不建议改成 `on`，否则会引入语料外记录、稀释精确率。
@@ -149,7 +163,7 @@ done
 - `references/`：方法、接口、运维、评测说明。
 - `examples/`：合成示例案例与示例输出（非正式答案）。
 - 外部工具：`pdftotext`（poppler）或 `pypdf`，二者都缺失时 PDF 会被标记为不可解析。
-- 版本：1.0.0；Python ≥ 3.9。
+- 版本：1.5.0（结果 schema 1.0.0）；Python ≥ 3.9。
 
 ## 11. 自查清单（提交前）
 

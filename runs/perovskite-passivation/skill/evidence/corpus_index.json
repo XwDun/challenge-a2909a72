@@ -1,0 +1,882 @@
+[
+  {
+    "rid": "r0001",
+    "title": "Bulk Passivation of Perovskite Films With Phthalocyanine Derivative for Enhanced Perovskite Solar Cells Efficiency and Stability",
+    "year": 2025,
+    "doi": "10.1002/adfm.202425443",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/44",
+    "sources": 2
+  },
+  {
+    "rid": "r0002",
+    "title": "Double‐Side Passivation of Perovskite Solar Cells for High Performance and Stability",
+    "year": 2023,
+    "doi": "10.1002/adfm.202307640",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/48",
+    "sources": 2
+  },
+  {
+    "rid": "r0003",
+    "title": "Effect of Perovskite Defect Passivation on Solar Cell Performance",
+    "year": 2026,
+    "doi": "10.1002/cnma.70372",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/27",
+    "sources": 1
+  },
+  {
+    "rid": "r0004",
+    "title": "Enhanced Perovskite Solar Cell Stability and Efficiency via Multi‐Functional Quaternary Ammonium Bromide Passivation",
+    "year": 2022,
+    "doi": "10.1002/admi.202201497",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/5",
+    "sources": 1
+  },
+  {
+    "rid": "r0005",
+    "title": "Enhanced solar cell stability by hygroscopic polymer passivation of metal halide perovskite thin film",
+    "year": 2018,
+    "doi": "10.1039/c8ee01101j",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/8",
+    "sources": 2
+  },
+  {
+    "rid": "r0006",
+    "title": "Enhancing Reverse-Bias Stability of Efficient Perovskite Solar Cells via PEACl Passivation",
+    "year": 2026,
+    "doi": "10.56028/aetr.17.1.1742.2026",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/17",
+    "sources": 1
+  },
+  {
+    "rid": "r0007",
+    "title": "Excellent Stability of Perovskite Solar Cells by Passivation Engineering",
+    "year": 2018,
+    "doi": "10.1002/solr.201800088",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/3",
+    "sources": 2
+  },
+  {
+    "rid": "r0008",
+    "title": "High Moisture Stability for Enhanced Quality Perovskite Solar Cells Induced by Front and Back Layer Synergistic Passivation of Perovskite",
+    "year": 2022,
+    "doi": "10.1002/solr.202200487",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/15",
+    "sources": 1
+  },
+  {
+    "rid": "r0009",
+    "title": "Improve Perovskite Solar Cell Stability and Efficiency via Multifunctional Multiple‐Ring Aromatic Dopant Passivation",
+    "year": 2023,
+    "doi": "10.1002/solr.202300163",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/0",
+    "sources": 1
+  },
+  {
+    "rid": "r0010",
+    "title": "Improved efficiency and stability of inverse perovskite solar cells via passivation cleaning",
+    "year": 2024,
+    "doi": "10.1088/1674-4926/24040033",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/18",
+    "sources": 2
+  },
+  {
+    "rid": "r0011",
+    "title": "Improving Performance and Stability of Planar Perovskite Solar Cells Through Passivation Effect with Green Additives",
+    "year": 2021,
+    "doi": "10.1002/solr.202000732",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/37",
+    "sources": 1
+  },
+  {
+    "rid": "r0012",
+    "title": "Improving Stability and Efficiency of Perovskite Solar Cells with Creatine-Based Passivation Methods",
+    "year": 2024,
+    "doi": "10.1149/ma2024-02191758mtgabs",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/24",
+    "sources": 1
+  },
+  {
+    "rid": "r0013",
+    "title": "In Situ Ethanolamine ZnO Nanoparticle Passivation for Perovskite Interface Stability and Highly Efficient Solar Cells",
+    "year": 2022,
+    "doi": "10.3390/nano12050823",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/46",
+    "sources": 1
+  },
+  {
+    "rid": "r0014",
+    "title": "Interface passivation strategy improves the efficiency and stability of organic–inorganic hybrid metal halide perovskite solar cells",
+    "year": 2020,
+    "doi": "10.1557/jmr.2020.202",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/47",
+    "sources": 1
+  },
+  {
+    "rid": "r0015",
+    "title": "Passivation Effect of CsPbI3 Quantum Dots on the Performance and Stability of Perovskite Solar Cells",
+    "year": 2021,
+    "doi": "10.3390/photonics9010003",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/26",
+    "sources": 2
+  },
+  {
+    "rid": "r0016",
+    "title": "Perovskite solar cell stability and performance improved by optimizing buffer layers",
+    "year": 2020,
+    "doi": "10.1063/10.0001010",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/42",
+    "sources": 1
+  },
+  {
+    "rid": "r0017",
+    "title": "Surface Passivation of Perovskite Films via Iodide Salt Coatings for Enhanced Stability of Organic Lead Halide Perovskite Solar Cells",
+    "year": 2018,
+    "doi": "10.1002/solr.201800282",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/12",
+    "sources": 2
+  },
+  {
+    "rid": "r0018",
+    "title": "Surface Passivation of Perovskite Solar Cells with Oxalic Acid: Increased Efficiency and Device Stability",
+    "year": 2023,
+    "doi": "10.1002/cplu.202300367",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/30",
+    "sources": 1
+  },
+  {
+    "rid": "r0019",
+    "title": "Synergistic Passivation of Bulk and Interfacial Defects Improves Efficiency and Stability of Inverted Perovskite Solar Cells",
+    "year": 2024,
+    "doi": "10.1002/solr.202400658",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/4",
+    "sources": 1
+  },
+  {
+    "rid": "r0020",
+    "title": "A review of stability and progress in tin halide perovskite solar cell",
+    "year": 2021,
+    "doi": "10.1016/j.solener.2020.12.065",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/39",
+    "sources": 1
+  },
+  {
+    "rid": "r0021",
+    "title": "Advancing perovskite solar cell performance: Enhanced efficiency and stability through superimposed PbS QDs",
+    "year": 2023,
+    "doi": "10.1016/j.solener.2023.112152",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/33",
+    "sources": 1
+  },
+  {
+    "rid": "r0022",
+    "title": "Ambient-air fabrication of efficient and stable carbon-based inorganic perovskite solar cell based on CsPbIBr2 film via organic salt passivation",
+    "year": 2022,
+    "doi": "10.1016/j.solener.2022.09.022",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/40",
+    "sources": 1
+  },
+  {
+    "rid": "r0023",
+    "title": "An extensive study of the impact of graphene passivation on HTLs (PTAA and NiO) in MAPBI3 and Cs3Bi2I9-based inverted perovskite solar cells for thermal stability in SCAPS 1D framework",
+    "year": 2024,
+    "doi": "10.1016/j.solener.2024.113043",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/36",
+    "sources": 1
+  },
+  {
+    "rid": "r0024",
+    "title": "Carboxyl functional group-assisted defects passivation strategy for efficient air-processed perovskite solar cells with excellent ambient stability",
+    "year": 2021,
+    "doi": "10.1016/j.solmat.2021.111242",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/11",
+    "sources": 1
+  },
+  {
+    "rid": "r0025",
+    "title": "Clues to perovskite solar cell stability revealed",
+    "year": 2019,
+    "doi": "10.1016/j.mattod.2018.12.017",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/41",
+    "sources": 1
+  },
+  {
+    "rid": "r0026",
+    "title": "Construction of 1D perovskite nanowires by Urotropin passivation towards efficient and stable perovskite solar cell",
+    "year": 2021,
+    "doi": "10.1016/j.solmat.2021.111119",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/1",
+    "sources": 1
+  },
+  {
+    "rid": "r0027",
+    "title": "Defect Passivation through (α-Methylguanido)acetic Acid in Perovskite Solar Cell for High Operational Stability",
+    "year": 2022,
+    "doi": "10.1021/acsami.2c00231",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/19",
+    "sources": 2
+  },
+  {
+    "rid": "r0028",
+    "title": "Defects Passivation for Perovskite Solar Cells: Bulk Passivation and Interfacial Passivation for Perovskite Solar Cells: Which One is More Effective? (Adv. Mater. Interfaces 9/2021)",
+    "year": 2021,
+    "doi": "10.1002/admi.202170051",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/16",
+    "sources": 1
+  },
+  {
+    "rid": "r0029",
+    "title": "Defects passivation in chloride-iodide perovskite solar cell with chlorobenzylammonium halides",
+    "year": 2024,
+    "doi": "10.1016/j.solener.2024.112968",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/21",
+    "sources": 1
+  },
+  {
+    "rid": "r0030",
+    "title": "Double-edged sword effects of cation rotation and additive passivation on perovskite solar cell performance: an ab initio investigation",
+    "year": 2018,
+    "doi": "10.1016/j.solmat.2018.07.011",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/45",
+    "sources": 1
+  },
+  {
+    "rid": "r0031",
+    "title": "Effective passivation of TiO2/Si by interlayer SiOx controlled by scanning zone annealing for perovskite/Si tandem solar cell",
+    "year": 2022,
+    "doi": "10.1016/j.solener.2022.03.056",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/22",
+    "sources": 1
+  },
+  {
+    "rid": "r0032",
+    "title": "Enhanced stability of perovskite CsPbBr3 nanocrystals via dual passivation with Al(acac)3 and commercial polymer for solar cell encapsulation application",
+    "year": 2026,
+    "doi": "10.1016/j.optmat.2026.117925",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/9",
+    "sources": 1
+  },
+  {
+    "rid": "r0033",
+    "title": "Enhancing the performance and stability of carbon-based CsPbI2Br perovskite solar cells via tetrabutylammonium iodide surface passivation",
+    "year": 2021,
+    "doi": "10.1016/j.solener.2021.10.074",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/13",
+    "sources": 1
+  },
+  {
+    "rid": "r0034",
+    "title": "Excellent Stability of Perovskite Solar Cells by Passivation Engineering (Solar RRL 8∕2018)",
+    "year": 2018,
+    "doi": "10.1002/solr.201870194",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/7",
+    "sources": 1
+  },
+  {
+    "rid": "r0035",
+    "title": "Graphene dispersion as a passivation layer for the enhancement of perovskite solar cell stability",
+    "year": 2021,
+    "doi": "10.1016/j.matchemphys.2020.123798",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/14",
+    "sources": 2
+  },
+  {
+    "rid": "r0036",
+    "title": "Improved efficiency and stability of organic-inorganic hybrid perovskite solar cell via dithizone surface passivation effect",
+    "year": 2022,
+    "doi": "10.1016/j.orgel.2022.106604",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/23",
+    "sources": 1
+  },
+  {
+    "rid": "r0037",
+    "title": "Improving the efficiency and stability in a MAPbI3 perovskite solar cell using dimensionally engineered PbS quantum dot passivation layer",
+    "year": 2023,
+    "doi": "10.1016/j.rio.2023.100461",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/6",
+    "sources": 1
+  },
+  {
+    "rid": "r0038",
+    "title": "Improving the efficiency and stability of perovskite solar cell through tetrabutylammonium hexafluorophosphate post-treatment assisted top surface defect passivation",
+    "year": 2022,
+    "doi": "10.1016/j.solmat.2022.112011",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/10",
+    "sources": 1
+  },
+  {
+    "rid": "r0039",
+    "title": "Interface passivation and stability in perovskite–silicon tandem solar cells",
+    "year": 2026,
+    "doi": "10.33545/26647575.2026.v8.i1e.91841",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/35",
+    "sources": 2
+  },
+  {
+    "rid": "r0040",
+    "title": "Interface passivation for perovskite solar cell: A good or bad strategy?",
+    "year": 2022,
+    "doi": "10.1016/j.matt.2022.05.039",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/32",
+    "sources": 1
+  },
+  {
+    "rid": "r0041",
+    "title": "ITIC-based bulk heterojunction perovskite film boosting the power conversion efficiency and stability of the perovskite solar cell",
+    "year": 2019,
+    "doi": "10.1016/j.solener.2018.12.014",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/25",
+    "sources": 1
+  },
+  {
+    "rid": "r0042",
+    "title": "Naphthylmethylamine post-treatment of MAPbI3 perovskite solar cells with simultaneous defect passivation and stability improvement",
+    "year": 2021,
+    "doi": "10.1016/j.solener.2021.03.016",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/20",
+    "sources": 1
+  },
+  {
+    "rid": "r0043",
+    "title": "Natural passivation of the perovskite layer by oxygen in ambient air to improve the efficiency and stability of perovskite solar cells simultaneously",
+    "year": 2021,
+    "doi": "10.1016/j.orgel.2020.106007",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/28",
+    "sources": 2
+  },
+  {
+    "rid": "r0044",
+    "title": "Optimizing the ABX3 Perovskite/Transport Layer Interface in the Perovskite Solar Cell: Interfacial Layer Selection for Tripartite Heterostructures through Defect Passivation",
+    "year": 2026,
+    "doi": "10.1134/s1063782625604728",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/38",
+    "sources": 1
+  },
+  {
+    "rid": "r0045",
+    "title": "Organic compound passivation for perovskite solar cells with improving stability and photoelectric performance",
+    "year": 2022,
+    "doi": "10.1016/j.solener.2021.11.075",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/34",
+    "sources": 1
+  },
+  {
+    "rid": "r0046",
+    "title": "Perovskite film passivation with amino and fluorine containing small molecule for enhanced solar cell performance",
+    "year": 2026,
+    "doi": "10.1016/j.solener.2025.114228",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/31",
+    "sources": 1
+  },
+  {
+    "rid": "r0047",
+    "title": "RETRACTED: Interfacial passivation by Mono-ethanolamine in planar perovskite solar-cell",
+    "year": 2023,
+    "doi": "10.1016/j.matlet.2023.134689",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/29",
+    "sources": 1
+  },
+  {
+    "rid": "r0048",
+    "title": "The mechanism study on the enhancement of inverted perovskite solar cell performance by synergistic passivation strategy",
+    "year": 2025,
+    "doi": "10.1016/j.mtcomm.2025.111505",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/49",
+    "sources": 1
+  },
+  {
+    "rid": "r0049",
+    "title": "Correction to “Comparative Study of Different Passivation Layers for n‐i‐P Perovskite Solar Cell for Indoor Applications”",
+    "year": 2025,
+    "doi": "10.1002/solr.202500286",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/2",
+    "sources": 1
+  },
+  {
+    "rid": "r0050",
+    "title": "Fixed charge passivation in perovskite solar cells",
+    "year": 2023,
+    "doi": "10.1038/s41560-023-01392-8",
+    "source": "crossref",
+    "path": "materials\\crossref_items.json",
+    "pointer": "/message/items/43",
+    "sources": 1
+  },
+  {
+    "rid": "r0051",
+    "title": "2D Cs2PbI2Cl2 Nanosheets for Holistic Passivation of Inorganic CsPbI2Br Perovskite Solar Cells for Improved Efficiency and Stability",
+    "year": 2020,
+    "doi": "10.1002/aenm.202002882",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/47",
+    "sources": 1
+  },
+  {
+    "rid": "r0052",
+    "title": "A Biopolymer Heparin Sodium Interlayer Anchoring TiO2 and MAPbI3 Enhances Trap Passivation and Device Stability in Perovskite Solar Cells",
+    "year": 2018,
+    "doi": "10.1002/adma.201706924",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/11",
+    "sources": 1
+  },
+  {
+    "rid": "r0053",
+    "title": "Crystallization control and multisite passivation of perovskites with amino acid to boost the efficiency and stability of perovskite solar cells",
+    "year": 2020,
+    "doi": "10.1039/d0tc04186f",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/15",
+    "sources": 1
+  },
+  {
+    "rid": "r0054",
+    "title": "Defect Passivation in Perovskite Solar Cells by Cyano‐Based π‐Conjugated Molecules for Improved Performance and Stability",
+    "year": 2020,
+    "doi": "10.1002/adfm.202002861",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/9",
+    "sources": 1
+  },
+  {
+    "rid": "r0055",
+    "title": "Defect‐Passivation Using Organic Dyes for Enhanced Efficiency and Stability of Perovskite Solar Cells",
+    "year": 2020,
+    "doi": "10.1002/solr.201900529",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/40",
+    "sources": 2
+  },
+  {
+    "rid": "r0056",
+    "title": "Dimensionality-Controlled Surface Passivation for Enhancing Performance and Stability of Perovskite Solar Cells via Triethylenetetramine Vapor",
+    "year": 2020,
+    "doi": "10.1021/acsami.9b19908",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/38",
+    "sources": 1
+  },
+  {
+    "rid": "r0057",
+    "title": "Dual Defect‐Passivation Using Phthalocyanine for Enhanced Efficiency and Stability of Perovskite Solar Cells",
+    "year": 2020,
+    "doi": "10.1002/smll.202005216",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/8",
+    "sources": 1
+  },
+  {
+    "rid": "r0058",
+    "title": "Dual-Passivation Strategy for Improved Ambient Stability of Perovskite Solar Cells",
+    "year": 2021,
+    "doi": "10.1021/acsaem.1c01973",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/25",
+    "sources": 1
+  },
+  {
+    "rid": "r0059",
+    "title": "Dual Surface Passivation Strategy for Enhanced Performance and Stability of Perovskite Solar Cells",
+    "year": 2025,
+    "doi": "10.1109/pvsc59419.2025.11133049",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/42",
+    "sources": 1
+  },
+  {
+    "rid": "r0060",
+    "title": "Enhanced Efficiency and Stability of All‐Inorganic CsPbI 2 Br Perovskite Solar Cells by Organic and Ionic Mixed Passivation",
+    "year": 2021,
+    "doi": "10.1002/advs.202101367",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/34",
+    "sources": 1
+  },
+  {
+    "rid": "r0061",
+    "title": "Enhanced Stability and Bendability of Perovskite Solar Cells by Dual Interlayer Passivation",
+    "year": 2025,
+    "doi": "10.1002/adfm.202516536",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/21",
+    "sources": 1
+  },
+  {
+    "rid": "r0062",
+    "title": "Enhanced Thermal Stability of Planar Perovskite Solar Cells Through Triphenylphosphine Interface Passivation",
+    "year": 2022,
+    "doi": "10.1002/cssc.202102189",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/23",
+    "sources": 1
+  },
+  {
+    "rid": "r0063",
+    "title": "Enhancing Efficiency and Stability of Hot Casting p–i–n Perovskite Solar Cell via Dipolar Ion Passivation",
+    "year": 2019,
+    "doi": "10.1021/acsaem.9b00486",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/39",
+    "sources": 1
+  },
+  {
+    "rid": "r0064",
+    "title": "Enhancing Efficiency and Stability of Perovskite Solar Cells via Mixed Cation Passivation with GAI/BDAI on the 3D Perovskite Layer",
+    "year": 2025,
+    "doi": "10.1021/acsaem.4c02404",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/29",
+    "sources": 1
+  },
+  {
+    "rid": "r0065",
+    "title": "Enhancing Performance and Stability of Perovskite Solar Cells through Surface Defect Passivation with Organic Bidentate Lewis Bases",
+    "year": 2022,
+    "doi": "10.1021/acsomega.2c03802",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/32",
+    "sources": 1
+  },
+  {
+    "rid": "r0066",
+    "title": "Enhancing Stability of Perovskite Solar Cells to Moisture by the Facile Hydrophobic Passivation",
+    "year": 2015,
+    "doi": "10.1021/acsami.5b04490",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/0",
+    "sources": 1
+  },
+  {
+    "rid": "r0067",
+    "title": "Film-forming polymer nanoparticle strategy for improving the passivation and stability of perovskite solar cells",
+    "year": 2024,
+    "doi": "10.1039/d4ee01073f",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/14",
+    "sources": 1
+  },
+  {
+    "rid": "r0068",
+    "title": "Fluoroethylamine Engineering for Effective Passivation to Attain 23.4% Efficiency Perovskite Solar Cells with Superior Stability",
+    "year": 2021,
+    "doi": "10.1002/aenm.202101454",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/33",
+    "sources": 1
+  },
+  {
+    "rid": "r0069",
+    "title": "General Nondestructive Passivation by 4‐Fluoroaniline for Perovskite Solar Cells with Improved Performance and Stability",
+    "year": 2018,
+    "doi": "10.1002/smll.201803350",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/3",
+    "sources": 1
+  },
+  {
+    "rid": "r0070",
+    "title": "Hydrophobic Polystyrene Passivation Layer for Simultaneously Improved Efficiency and Stability in Perovskite Solar Cells",
+    "year": 2018,
+    "doi": "10.1021/acsami.8b04776",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/13",
+    "sources": 1
+  },
+  {
+    "rid": "r0071",
+    "title": "Improved Stability in Perovskite Solar Cells by Solution-Processed Fluorocarbon Passivation",
+    "year": 2018,
+    "doi": "10.1109/led.2018.2828501",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/20",
+    "sources": 1
+  },
+  {
+    "rid": "r0072",
+    "title": "Improving Performance and Stability of Planar Perovskite Solar Cells through Grain Boundary Passivation with Block Copolymers",
+    "year": 2019,
+    "doi": "10.1002/solr.201900078",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/27",
+    "sources": 1
+  },
+  {
+    "rid": "r0073",
+    "title": "Improving the Performance and Stability of Perovskite Solar Cells through Buried Interface Passivation Using Potassium Hydroxide",
+    "year": 2022,
+    "doi": "10.1021/acsaem.1c03402",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/46",
+    "sources": 1
+  },
+  {
+    "rid": "r0074",
+    "title": "In Situ Defect Passivation with Silica Oligomer for Enhanced Performance and Stability of Perovskite Solar Cells",
+    "year": 2019,
+    "doi": "10.1002/admi.201901716",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/22",
+    "sources": 1
+  },
+  {
+    "rid": "r0075",
+    "title": "Interfacial Passivation for Enhanced Moisture Stability of Perovskite Solar Cells: Ammonium or Sulfonium?",
+    "year": 2025,
+    "doi": "10.1002/admi.202400956",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/31",
+    "sources": 1
+  },
+  {
+    "rid": "r0076",
+    "title": "Ligand Assisted Hydrogen Bonding: A Game‐Changer in Lead Passivation and Stability in Perovskite Solar Cells",
+    "year": 2024,
+    "doi": "10.1002/anie.202418763",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/19",
+    "sources": 1
+  },
+  {
+    "rid": "r0077",
+    "title": "Passivation and process engineering approaches of halide perovskite films for high efficiency and stability perovskite solar cells",
+    "year": 2021,
+    "doi": "10.1039/d1ee00062d",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/1",
+    "sources": 1
+  },
+  {
+    "rid": "r0078",
+    "title": "Stability and efficiency improvement of perovskite solar cells by surface hydroxyl defect passivation of SnO 2 layer with 4-fluorothiophenol",
+    "year": 2023,
+    "doi": "10.1039/d2ta08488k",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/24",
+    "sources": 1
+  },
+  {
+    "rid": "r0079",
+    "title": "Surface ion exchange and targeted passivation with cesium fluoride for enhancing the efficiency and stability of perovskite solar cells",
+    "year": 2022,
+    "doi": "10.1063/5.0097939",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/44",
+    "sources": 1
+  },
+  {
+    "rid": "r0080",
+    "title": "Surface Passivation of Perovskite Solar Cells Toward Improved Efficiency and Stability",
+    "year": 2019,
+    "doi": "10.1007/s40820-019-0282-0",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/4",
+    "sources": 1
+  },
+  {
+    "rid": "r0081",
+    "title": "Thermal Stability-Enhanced and High-Efficiency Planar Perovskite Solar Cells with Interface Passivation",
+    "year": 2017,
+    "doi": "10.1021/acsami.7b10994",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/18",
+    "sources": 1
+  },
+  {
+    "rid": "r0082",
+    "title": "TiO 2 passivation for improved efficiency and stability of ZnO nanorods based perovskite solar cells",
+    "year": 2016,
+    "doi": "10.1039/c6ra12126h",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/16",
+    "sources": 1
+  },
+  {
+    "rid": "r0083",
+    "title": "Ultrathin Plasma Polymer Passivation of Perovskite Solar Cells for Improved Stability and Reproducibility",
+    "year": 2022,
+    "doi": "10.1002/aenm.202200812",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/6",
+    "sources": 1
+  },
+  {
+    "rid": "r0084",
+    "title": "Accelerated electron extraction and improved UV stability of TiO2 based perovskite solar cells by SnO2 based surface passivation",
+    "year": 2018,
+    "doi": "10.1016/j.orgel.2018.05.008",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/43",
+    "sources": 1
+  },
+  {
+    "rid": "r0085",
+    "title": "Enhanced efficiency and stability in Sn-based perovskite solar cells by trimethylsilyl halide surface passivation",
+    "year": 2022,
+    "doi": "10.1016/j.jechem.2022.03.028",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/28",
+    "sources": 1
+  },
+  {
+    "rid": "r0086",
+    "title": "Enhanced stability and efficiency of perovskite solar cells via bifunctional group passivation with thiosalicylic acid",
+    "year": 2020,
+    "doi": "10.1016/j.orgel.2020.105681",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/36",
+    "sources": 1
+  },
+  {
+    "rid": "r0087",
+    "title": "Interface Passivation Strategy: Improving the Stability of Perovskite Solar Cells",
+    "year": 2020,
+    "doi": "10.7536/pc190603",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/45",
+    "sources": 1
+  },
+  {
+    "rid": "r0088",
+    "title": "Interfacial defect passivation and stress release by multifunctional KPF6 modification for planar perovskite solar cells with enhanced efficiency and stability",
+    "year": 2021,
+    "doi": "10.1016/j.cej.2021.129375",
+    "source": "openalex",
+    "path": "materials\\openalex_page.json",
+    "pointer": "/results/12",
+    "sources": 1
+  }
+]

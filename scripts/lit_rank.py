@@ -318,9 +318,35 @@ class Index:
 # --------------------------------------------------------------------------
 
 FACET_SPLIT = re.compile(
-    r"[;；。？?！!\n]|\b(?:and|versus|vs\.?|compared (?:with|to)|in contrast to|as well as)\b|、|与|和|及|以及",
+    r"[;；。？?！!\n，,]|\b(?:and|versus|vs\.?|compared (?:with|to)|in contrast to|as well as)\b|、|与|和|及|以及",
     re.I,
 )
+
+# Words that describe the request itself, not its subject.  They are removed
+# before a clause is kept as a coverage facet, so that "请从随附的 Crossref
+# 检索结果中找出 2019–2024 年发表的论文" does not become a facet of its own.
+REQUEST_WORDS_RE = re.compile(
+    r"(我在写|我想写|笔者|请从|请帮|请给出|随附|检索结果|检索到|返回的|找出|列出|给出|按相关性|排序依据|"
+    r"最相关的|直接相关的|相关的|论文|文献|综述|筛选|排除|说明|要求|任务|验收|发表|一篇|关于|针对|围绕|"
+    r"Crossref|OpenAlex|Europe\s*PMC|PubMed|Scopus|Web\s*of\s*Science|Google\s*Scholar|DOI|https?://\S+)",
+    re.I,
+)
+YEAR_OR_COUNT_RE = re.compile(r"\b(?:19[5-9]\d|20[0-3]\d)\b|\d+")
+
+
+def _facet_body_terms(clause: str) -> str:
+    body = REQUEST_WORDS_RE.sub(" ", clause)
+    body = YEAR_OR_COUNT_RE.sub(" ", body)
+    body = re.sub(r"\s+", " ", body).strip(" 的")
+    return body
+
+
+def _facet_has_substance(body: str) -> bool:
+    cjk = re.findall(r"[\u4e00-\u9fff]", body)
+    latin = [w for w in re.findall(r"[A-Za-z][A-Za-z0-9-]{2,}", body)]
+    if len(cjk) >= 4:
+        return True
+    return len(latin) >= 1 and len(cjk) >= 0 and len(body) >= 4
 
 INSTRUCTION_RE = re.compile(
     r"^\s*(?:请|please|给出|give|provide|返回|return|检索|search|find|identify|list|列出|输出|output|"
@@ -354,12 +380,17 @@ def split_facets(question: str) -> List[str]:
             continue
         if INSTRUCTION_RE.match(part):
             continue
+        # drop clauses that only describe the request (source names, years,
+        # counts, "please give me the 10 most relevant papers")
+        body = _facet_body_terms(part)
+        if not _facet_has_substance(body):
+            continue
         # drop clauses that are only years / counts (no content at all)
-        stripped = re.sub(r"\b(19[5-9]\d|20[0-3]\d)\b|\d+", "", part)
+        stripped = re.sub(r"\b(19[5-9]\d|20[0-3]\d)\b|\d+", "", body)
         if len(re.findall(r"[\u4e00-\u9fff]|[A-Za-z]{3,}", stripped)) < 1:
             continue
-        if content_tokens(part):
-            facets.append(part)
+        if content_tokens(body):
+            facets.append(body)
     if not facets:
         facets = [question or ""]
     return facets
@@ -367,6 +398,15 @@ def split_facets(question: str) -> List[str]:
 
 CJK_PARTICLES = "的了在中与和及对为是等请把被从到将其该这那有无可以于而或给更具各每"
 CJK_PARTICLE_RE = re.compile("[" + CJK_PARTICLES + "]")
+
+# Source names and URL fragments appear in task statements ("from Crossref and
+# OpenAlex") but are not topical terms; keeping them would score every record
+# from that source a little higher.
+SOURCE_TOKENS = {
+    "crossref", "openalex", "europepmc", "pubmed", "pmc", "scopus", "wos",
+    "webofscience", "scholar", "google", "doi", "http", "https", "www",
+    "org", "com", "json", "jsonl", "csv", "pdf", "xml", "html",
+}
 
 
 def cjk_segments(text: str) -> List[str]:
@@ -412,6 +452,8 @@ def collect_query_terms(question: str, glossary: Glossary, constraints: Dict[str
         st = stem(raw)
         if _is_cjk(st) or st in STOPWORDS or st in WEAK_TERMS:
             continue
+        if st in SOURCE_TOKENS or st.isdigit():
+            continue
         push(raw)
 
     quoted: List[str] = []
@@ -425,7 +467,7 @@ def collect_query_terms(question: str, glossary: Glossary, constraints: Dict[str
     expansion: Dict[str, Set[str]] = {}
     glossary_hits = glossary.match_in_text(question or "")
     for hit in sorted(glossary_hits):
-        raw_exps = [t.strip().lower() for t in glossary.expand(hit) if t]
+        raw_exps = [t.strip().lower() for t in sorted(glossary.expand(hit)) if t]
         exps = {stem(t) for t in raw_exps}
         expansion[stem(hit)] = exps
         if cjk_mode:
@@ -467,10 +509,10 @@ def collect_query_terms(question: str, glossary: Glossary, constraints: Dict[str
         for tok in tokenize(facet_text):
             if _is_cjk(tok):
                 continue
-            if tok not in WEAK_TERMS:
+            if tok not in WEAK_TERMS and tok not in SOURCE_TOKENS and not tok.isdigit():
                 fpush(tok)
         for hit in sorted(glossary.match_in_text(facet_text)):
-            for en in glossary.expand(hit):
+            for en in sorted(glossary.expand(hit)):
                 if not _is_cjk(en):
                     fpush(en)
         if cjk_mode:
@@ -487,7 +529,7 @@ def collect_query_terms(question: str, glossary: Glossary, constraints: Dict[str
         for f in explicit:
             terms = [stem(t) for t in tokenize(str(f)) if not _is_cjk(t) and t not in STOPWORDS]
             for hit in glossary.match_in_text(str(f)):
-                terms += [stem(e) for e in glossary.expand(hit) if not _is_cjk(e)]
+                terms += [stem(e) for e in sorted(glossary.expand(hit)) if not _is_cjk(e)]
             if terms:
                 made.append({"text": str(f)[:300], "terms": terms})
         if made:
@@ -826,6 +868,8 @@ def rank_records(
             reason = f"year {year} before {y_from}"
         elif y_to is not None and isinstance(year, int) and year > y_to:
             reason = f"year {year} after {y_to}"
+        elif _is_issue_cover(rec):
+            reason = "issue cover / erratum record, not a research article"
         if reason:
             excluded.append({"rid": rec.get("rid"), "title": rec.get("title"), "reason": reason})
             continue
@@ -848,6 +892,26 @@ def rank_records(
         "year_filter": {"from": y_from, "to": y_to},
         "degraded": degraded,
     }
+
+
+NON_ARTICLE_TITLE_RE = re.compile(
+    r"\((?:[A-Z][A-Za-z.&]{1,40}(?:\s[A-Za-z.&]{1,20}){0,4}\s\d{1,2}/\d{4})\)\s*$"
+    r"|\b(?:frontispiece|cover picture|cover image|issue cover|erratum|corrigendum|correction to|retraction note)\b",
+    re.I,
+)
+
+
+def _is_issue_cover(rec: Dict[str, Any]) -> bool:
+    """Issue covers and errata share titles with papers but are not papers.
+
+    Crossref indexes them as ``journal-article``; they carry an issue marker
+    such as "(Adv. Mater. Interfaces 9/2021)" in the title and usually no
+    abstract.  Returning one as a top hit is a classic false positive.
+    """
+    title = rec.get("title") or ""
+    if not NON_ARTICLE_TITLE_RE.search(title):
+        return False
+    return not (rec.get("abstract") or "").strip()
 
 
 def _record_prior(rec: Dict[str, Any]) -> float:

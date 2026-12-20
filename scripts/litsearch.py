@@ -46,6 +46,28 @@ DEFAULT_SKILL_ROOT = os.path.dirname(HERE)
 # helpers
 # --------------------------------------------------------------------------
 
+def _previous_output_dirs(root: str) -> List[str]:
+    """Directories inside the case tree that already hold a litsearch run.
+
+    A case whose output directory sits next to its materials would otherwise
+    ingest its own earlier result.json on the next run.  Anything that carries
+    our run_manifest.json marker is treated as output, never as evidence.
+    """
+    found: List[str] = []
+    for dirpath, dirnames, filenames in os.walk(root):
+        dirnames[:] = [d for d in dirnames if d not in {".git", "node_modules", "__pycache__"}]
+        if "run_manifest.json" not in filenames:
+            continue
+        try:
+            with open(os.path.join(dirpath, "run_manifest.json"), encoding="utf-8") as fh:
+                manifest = json.load(fh)
+        except (OSError, ValueError):
+            continue
+        if isinstance(manifest, dict) and manifest.get("tool") == "litsearch":
+            found.append(os.path.abspath(dirpath))
+    return found
+
+
 def _find_case(explicit: Optional[str]) -> Optional[str]:
     candidates = []
     if explicit:
@@ -179,6 +201,7 @@ def run_pipeline(args: argparse.Namespace) -> int:
     # never ingest our own outputs; the skill tree is excluded only when the
     # case does not live inside it (the bundled example does)
     exclude = [out_dir]
+    exclude.extend(_previous_output_dirs(base_dir))
     if not os.path.abspath(case_path).startswith(os.path.abspath(DEFAULT_SKILL_ROOT) + os.sep):
         exclude.append(DEFAULT_SKILL_ROOT)
     records, corpus_stats = lit_ingest.load_corpus(case, base_dir, roots, notes, exclude=exclude)
@@ -449,6 +472,39 @@ def cmd_selfcheck(args: argparse.Namespace) -> int:
     return 0 if report["ok"] else 2
 
 
+def cmd_ask(args: argparse.Namespace) -> int:
+    """Ad-hoc question over a folder, without writing a case.json by hand.
+
+    ``ask`` builds a minimal case in a temporary directory (the question, the
+    top-k) and runs the same pipeline the harness would run, with the given
+    folders as corpus roots.  It is the entry point for everyday use outside
+    the challenge: ``litsearch.py ask --question "..." --roots ./materials``.
+    """
+    import tempfile
+
+    question = (args.question or "").strip()
+    if not question:
+        print("[litsearch] ask: --question is required", file=sys.stderr)
+        return 2
+    roots = [os.path.abspath(r) for r in (args.roots or []) if os.path.isdir(r)]
+    if not roots:
+        print("[litsearch] ask: --roots must name at least one existing directory", file=sys.stderr)
+        return 2
+    tmp = tempfile.mkdtemp(prefix="litsearch-ask-")
+    case = {
+        "case_id": args.case_id or "adhoc",
+        "question": question,
+        "constraints": ({"top_k": args.top_k} if args.top_k else {"top_k": 10}),
+    }
+    case_path = os.path.join(tmp, "case.json")
+    with open(case_path, "w", encoding="utf-8") as fh:
+        json.dump(case, fh, ensure_ascii=False, indent=2)
+    args.case = case_path
+    args.roots = roots
+    args.command = "run"
+    return run_pipeline(args)
+
+
 def cmd_demo(args: argparse.Namespace) -> int:
     example = os.path.join(DEFAULT_SKILL_ROOT, "examples", "example_case.json")
     if not os.path.isfile(example):
@@ -515,6 +571,18 @@ def build_parser() -> argparse.ArgumentParser:
     demo.add_argument("--live-budget", type=float, default=0.0)
     demo.add_argument("--strict", action="store_true")
     demo.set_defaults(func=cmd_demo)
+
+    ask = sub.add_parser("ask", help="ask a question over folders, no case.json needed")
+    ask.add_argument("--question", required=True, help="research question in any language")
+    ask.add_argument("--roots", nargs="+", required=True, help="folders/files that hold records or PDFs")
+    ask.add_argument("--out", help="output directory (default: ./output)")
+    ask.add_argument("--glossary", default=os.path.join(DEFAULT_SKILL_ROOT, "assets", "glossary.json"))
+    ask.add_argument("--top-k", type=int, default=10)
+    ask.add_argument("--case-id", default=None)
+    ask.add_argument("--live", choices=["auto", "on", "off"], default="off")
+    ask.add_argument("--live-budget", type=float, default=0.0)
+    ask.add_argument("--strict", action="store_true")
+    ask.set_defaults(func=cmd_ask)
     return p
 
 

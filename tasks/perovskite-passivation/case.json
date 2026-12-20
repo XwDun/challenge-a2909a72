@@ -1,0 +1,32 @@
+{
+  "case_id": "perovskite-passivation-2019-2024",
+  "title": "钙钛矿太阳电池界面钝化与长期稳定性文献检索",
+  "question": "我在写一篇关于钙钛矿太阳电池界面钝化与长期稳定性的综述，请从随附的 Crossref 与 OpenAlex 检索结果中，找出 2019–2024 年发表、与界面钝化或器件长期稳定性直接相关的论文，给出最相关的 10 篇，按相关性排序，并说明排序依据。",
+  "constraints": {
+    "year_from": 2019,
+    "year_to": 2024,
+    "top_k": 10
+  },
+  "materials": {
+    "files": [
+      "materials/crossref_items.json",
+      "materials/openalex_page.json"
+    ],
+    "note": "两份响应均为 2026-12-20 从公开接口获取的原始快照；Crossref 限定 type:journal-article，OpenAlex 未限定类型。"
+  },
+  "output_contract": {
+    "case_id": "string",
+    "status": "completed | partial | empty",
+    "research_question": "string",
+    "query_plan": "object, facets, expansion terms and the rounds actually run",
+    "ranked_results": "list of candidate records with metadata, source locator and relevance evidence",
+    "evidence": "object, pointers to the query log and per-record provenance",
+    "uncertainty": "list of strings, explicit gaps and limitations"
+  },
+  "acceptance": [
+    "10 条结果全部在 2019–2024 年范围内，且没有重复 DOI",
+    "每条结果都能回指到 materials/ 中的文件与 JSON 指针",
+    "相关性依据必须引用标题或摘要原文，不得引用语料之外的内容",
+    "排除记录与检索局限需在结果中写明"
+  ]
+}
