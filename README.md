@@ -2,8 +2,8 @@
 >
 > - 作品名称：源约束文献检索（source-bound-literature-retrieval）
 > - 赛题：学术文献检索（challenge-a2909a72）
-> - 作品版本：**v1.5.0**（本次提交 Attempt **172726**，评测中）；平台评测版本 v1.4.0，Attempt **154235**，独立评测 **77.00 / 100**
-> - 版本标签：[`v1.5.0`](https://github.com/XwDun/challenge-a2909a72/tree/v1.5.0)（本次提交）· [`attempt-154235`](https://github.com/XwDun/challenge-a2909a72/tree/attempt-154235)（77.00 评测版本）
+> - 作品版本：**v1.5.0**（参评 Attempt **172726**，平台独立评测 **80.00 / 100**）；上一版 v1.4.0，Attempt **154235**，**77.00 / 100**
+> - 版本标签：[`v1.5.0`](https://github.com/XwDun/challenge-a2909a72/tree/v1.5.0)（参评版本，80.00）· [`attempt-154235`](https://github.com/XwDun/challenge-a2909a72/tree/attempt-154235)（上一版，77.00）
 > - 真实检索任务与对照：`tasks/perovskite-passivation/`（真实 Crossref + OpenAlex 快照，100 条）、`runs/perovskite-passivation/`（Skill 与裸检索的实际输出）、`tools/`（取数、对照、回查脚本）、`figures/`
 > - 提交与评测材料：见 [`evaluation/`](evaluation/)，含 9 次提交记录、本地回归测试 T1–T8、示例运行结果
 

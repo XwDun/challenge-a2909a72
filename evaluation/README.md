@@ -7,16 +7,17 @@
 
 | 项目 | 结果 |
 |---|---|
-| 本次提交版本 | v1.5.0（Attempt 172726，评测中；本仓库 `v1.5.0` 标签） |
-| 平台评测版本 | v1.4.0（Attempt 154235，本仓库 `attempt-154235` 标签） |
-| 平台独立评测 | **77.00 / 100**（Harbor 外部评测器，3 个固定案例 × 3 次重复，DeepSeek Harness） |
-| 历史提交 | 6 次有效评分：64.33、72.67、64.67、63.67、72.33、**77.00** |
+| 参评版本 | v1.5.0（Attempt 172726，本仓库 `v1.5.0` 标签） |
+| 上一版 | v1.4.0（Attempt 154235，本仓库 `attempt-154235` 标签） |
+| 平台独立评测 | **80.00 / 100**（Harbor 外部评测器，3 个固定案例 × 3 次重复，DeepSeek Harness） |
+| 历史提交 | 7 次有效评分：64.33、72.67、64.67、63.67、72.33、77.00、**80.00** |
 | 同题公开分布（查分时） | 前 100 名区间 70.33–80，中位数 73.67，P25 72，P75 76 |
 | 真实检索任务 | `tasks/perovskite-passivation/`（100 条真实记录）：10/10 可回查，对照见 `perovskite-task.md` |
 
 平台评测分数由 `playground` 命令行读取 `https://play.bohrium.com/api/attempts/<id>`
-得到，原始返回中的 `scoringDetails` 字段为
-`{"harbor_reward":0.77,"playground_score":77.00,"source":"harbor_worker","total_score":77.00,"trace_factor":1}`。
+得到。参评 Attempt 172726 的 `scoringDetails` 为
+`{"harbor_reward":0.8,"playground_score":80,"source":"harbor_worker","total_score":80}`；
+上一版 154235 为 `{"harbor_reward":0.77,"playground_score":77.00,"total_score":77.00}`。
 
 ## 文件说明
 
